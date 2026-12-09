@@ -1,0 +1,52 @@
+# Channel setup pack: Ruin & Revenue
+
+Everything to enter in YouTube Studio. Brand files are in `brand/out/`.
+
+## Customization, then Profile
+
+- **Name:** Ruin & Revenue
+- **Handle:** @RuinAndRevenue (if taken: @RuinAndRevenueHQ, then @RuinRevenue)
+- **Description:**
+
+> How do the companies you know actually make money, and how do they lose it?
+>
+> Ruin & Revenue tells the stories of real businesses through their own numbers: annual reports, regulatory filings, earnings calls and public data. Every week, one case study: the rise and fall of a familiar brand, the economics of a business model, or how a company really earns its money.
+>
+> Every figure on screen comes from a named source, listed in each video's description. When a popular explanation doesn't hold up, we show you the number that breaks it.
+>
+> How the videos are made: research, scripts and charts are produced with AI tools and checked against the original sources before publishing. The narration is an AI voice.
+>
+> Education only. Nothing on this channel is investment advice.
+>
+> New case study every week.
+
+- **Picture:** `brand/out/avatar_800.png`
+- **Banner:** `brand/out/banner_2560x1440.png` (all text sits in YouTube's 1546x423 safe area)
+- **Video watermark:** `brand/out/watermark_150.png`, display time: entire video
+
+## Settings, then Channel
+
+- **Country of residence:** the owner's real legal country. AdSense later verifies identity and bank details against it.
+- **Keywords:** business case study, business documentary, company history, rise and fall, why companies fail, business explained, economics explained, corporate history, business strategy, annual report
+- **Advanced settings:** audience "No, set this channel as not made for kids".
+
+## Settings, then Upload defaults
+
+- **Category:** Education
+- **Language:** English
+- **Description template:**
+
+```
+[One-paragraph summary of the episode]
+
+Chapters
+[added per video]
+
+Sources
+[every source from fact_sheet.json, one per line]
+
+How this video was made: research, script and charts made with AI tools and checked against the sources above. AI narration.
+Education only, not investment advice.
+```
+
+- **Altered or synthetic content:** decided per video by the QA gate. Turn it on whenever a video contains realistic AI-generated people, places or events.

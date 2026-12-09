@@ -17,3 +17,6 @@ out/
 node_modules/
 __pycache__/
 .venv/
+
+# Brand assets are kept in git
+!brand/out/*.png
