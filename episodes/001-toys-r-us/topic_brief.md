@@ -2,6 +2,8 @@
 
 - **Company / subject:** Toys "R" Us (U.S. parent, Toys "R" Us, Inc.), 2000–2018
 - **Topic family:** rise-and-fall
+- **Chosen title (owner, 2026-12-10):** Amazon Didn't Kill Toys R Us. This Number Did.
+- **Editor credit:** Ehsan
 - **Working title (3 options):**
   1. Toys R Us Made $460 Million. It Owed $457 Million.
   2. Amazon Didn't Kill Toys R Us. This Number Did.
