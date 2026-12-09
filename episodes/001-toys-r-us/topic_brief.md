@@ -12,7 +12,7 @@
 - **Open loop (question answered at the end):** Toys "R" Us once handed its entire website to Amazon. Did that decision matter more than the debt?
 - **Myth vs number:** Myth: "Amazon killed Toys R Us." Number: fiscal 2016 operating earnings of $460M [F006] against interest expense of $457M [F007], and capital expenditure of only $252M [F009].
 - **Structure (from the channel bible):** The fork in the road, adapted. One decision (the 2005 buyout), what happened, and a counterfactual of the same business without the interest bill. The Amazon alliance (2000–2006) is the second fork, held back as the open loop.
-- **Target length:** 13–15 minutes
+- **Target length:** about 10 minutes (script came out tight; no padding)
 - **Demand evidence:** vidIQ keyword research on 2026-12-09: "toys r us" about 322K monthly searches, trend +36%. Small channels in this niche break out (Big Lots video 66x from a 1.6K-subscriber channel).
 - **Main sources to pull:** Toys "R" Us 10-K for fiscal 2016 and fiscal 2015 (SEC EDGAR, CIK 1005414); 2005 merger 8-Ks; fiscal 2005 10-K on the Amazon alliance; Chapter 11 case 17-34665 (E.D. Va.) first-day declaration and the March 15, 2018 wind-down motion.
 - **Risks:**
