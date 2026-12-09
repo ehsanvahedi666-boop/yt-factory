@@ -13,7 +13,7 @@
 *.webp
 episodes/*/audio/
 episodes/*/visuals/
-out/
+/out/
 node_modules/
 __pycache__/
 .venv/
