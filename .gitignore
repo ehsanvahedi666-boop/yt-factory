@@ -1,0 +1,19 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Media and build output (too large for git; kept in the workspace or cloud storage)
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.png
+*.jpg
+*.webp
+episodes/*/audio/
+episodes/*/visuals/
+out/
+node_modules/
+__pycache__/
+.venv/

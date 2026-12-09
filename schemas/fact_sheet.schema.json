@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Episode fact sheet",
+  "description": "Every number used in an episode, each with a primary source. Scripts cite facts by id.",
+  "type": "object",
+  "required": ["episode", "company", "facts"],
+  "additionalProperties": false,
+  "properties": {
+    "episode": { "type": "string", "pattern": "^[0-9]{3}-[a-z0-9-]+$" },
+    "company": { "type": "string", "minLength": 1 },
+    "facts": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "claim", "value", "unit", "period", "source"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string", "pattern": "^F[0-9]{3}$" },
+          "claim": { "type": "string", "minLength": 1, "description": "The fact in one plain sentence." },
+          "value": { "type": ["number", "string"] },
+          "unit": { "type": "string", "description": "e.g. USD millions, stores, percent" },
+          "period": { "type": "string", "description": "e.g. FY2021, Q4 2022, 1997" },
+          "source": {
+            "type": "object",
+            "required": ["title", "url", "locator", "kind"],
+            "additionalProperties": false,
+            "properties": {
+              "title": { "type": "string" },
+              "url": { "type": "string", "format": "uri" },
+              "locator": { "type": "string", "description": "Page, section, table or timestamp where the number appears." },
+              "kind": { "type": "string", "enum": ["filing", "company_report", "earnings_call", "government_data", "news", "book", "other"] }
+            }
+          },
+          "second_source": {
+            "type": "object",
+            "description": "Required by QA when the primary source is news or other.",
+            "required": ["title", "url"],
+            "properties": {
+              "title": { "type": "string" },
+              "url": { "type": "string", "format": "uri" }
+            }
+          },
+          "verified_by_qa": { "type": "boolean", "default": false }
+        }
+      }
+    }
+  }
+}
