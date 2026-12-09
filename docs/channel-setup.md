@@ -5,7 +5,9 @@ Everything to enter in YouTube Studio. Brand files are in `brand/out/`.
 ## Customization, then Profile
 
 - **Name:** Ruin & Revenue
-- **Handle:** @RuinAndRevenue (if taken: @RuinAndRevenueHQ, then @RuinRevenue)
+- **Handle:** @TheRuinAndRevenue (live 2026-12-10; channel ID UCrs17O6I_Kt1t-vvylAqBzA, owner account ehsanvahedi666@gmail.com)
+- **Applied 2026-12-10:** name, handle, description, banner, profile picture, watermark (entire video). Verified on the public page; screenshot in `brand/out/channel_live.png`.
+- **Account check:** before any change in YouTube Studio, confirm the signed-in account is ehsanvahedi666@gmail.com and the channel ID above. Chrome may default to another Google account.
 - **Description:**
 
 > How do the companies you know actually make money, and how do they lose it?

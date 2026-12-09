@@ -5,7 +5,7 @@
 | Element | Decision | Evidence |
 | --- | --- | --- |
 | Name | **Ruin & Revenue** | 10 names checked in vidIQ; 7 were taken by channels in this niche (Footnote, Margin Notes, Paper Trail, The Ledger Room, The Last Quarter, Profit Autopsy, Margin of Ruin). This one is free and covers both topic families: collapses ("ruin") and how money is made ("revenue"). |
-| Handle | `@RuinAndRevenue` (fallbacks: `@RuinAndRevenueHQ`, `@RuinRevenue`) | Final availability is shown by YouTube Studio when it is set. |
+| Handle | `@TheRuinAndRevenue` (live since 2026-12-10, channel ID `UCrs17O6I_Kt1t-vvylAqBzA`) | `@RuinAndRevenue` and `@RuinRevenue` were taken. |
 | Tagline | The numbers behind the business | |
 | Palette | Deep ink `#042C53` (backgrounds), ink `#0C447C` (brand blue), amber `#EF9F27` (annotations and key numbers only), cream `#F1EFE8` (text on dark) | Contrast test: amber on ink 4.53:1 (passes WCAG AA, 4.5); the alternatives scored 4.07 (fail) and 1.15 against YouTube's light background. |
 | Typography | Lora Bold for titles and the wordmark; Inter for all other text and chart labels | Both SIL Open Font License, free for commercial use. |
