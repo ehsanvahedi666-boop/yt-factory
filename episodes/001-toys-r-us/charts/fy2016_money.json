@@ -1,0 +1,35 @@
+{
+  "title": "Fiscal 2016: where the money went",
+  "subtitle": "Toys \"R\" Us, USD millions",
+  "bars": [
+    {
+      "label": "Operating earnings",
+      "value": 460,
+      "colour": "cream"
+    },
+    {
+      "label": "Interest on debt",
+      "value": 457,
+      "colour": "amber"
+    },
+    {
+      "label": "Invested in stores and technology",
+      "value": 252,
+      "colour": "blue"
+    }
+  ],
+  "max": 520,
+  "seconds": 7,
+  "callout": {
+    "at": 4.0,
+    "x_value": 460,
+    "gap_label": "$3M left",
+    "text": "99 cents of every operating dollar went to interest"
+  },
+  "source": "Source: Toys \"R\" Us, Inc. Form 10-K, fiscal year ended January 28, 2017",
+  "facts": [
+    "F006",
+    "F007",
+    "F009"
+  ]
+}
