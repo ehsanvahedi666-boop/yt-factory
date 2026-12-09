@@ -5,7 +5,7 @@
 - **Chosen title (owner, 2026-12-10):** Amazon Didn't Kill Toys R Us. This Number Did.
 - **Editor credit:** Ehsan
 - **Working title (3 options):**
-  1. Toys R Us Made $460 Million. It Paid $457 Million in Interest. (corrected: interest was paid, not owed)
+  1. Toys R Us Made $460 Million. Its Interest Bill Was $457 Million. ($457M is interest expense, not cash paid)
   2. Amazon Didn't Kill Toys R Us. This Number Did.
   3. The $6.6 Billion Deal That Killed Toys R Us
 - **Thesis in one sentence (counter-intuitive):** In its last full year, Toys "R" Us still made an operating profit, but almost every dollar of it went to interest on the 2005 buyout debt, so the company could not invest its way out of decline.

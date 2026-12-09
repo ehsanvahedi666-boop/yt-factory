@@ -1,9 +1,9 @@
 # Description draft: 001-toys-r-us (finalise after QA and the rough cut)
 
-**Title:** Amazon Didn't Kill Toys R Us. This Number Did.
+**Title:** pending the owner's choice (see QA report, title options)
 
 ```
-In its last full year before bankruptcy, Toys "R" Us made $460 million from its operations and paid $457 million in interest. This is the story of the 2005 buyout that put that bill on the company, the Amazon deal that came before it, and why a business that was still profitable at the store level ran out of road.
+In its last full year before bankruptcy, Toys "R" Us made $460 million in operating profit and had a $457 million interest bill. This is the story of the 2005 buyout that more than tripled that bill, the Amazon deal that came before it, and why a business that still made an operating profit ran out of road.
 
 Chapters
 (added after the edit)
@@ -24,7 +24,7 @@ Courthouse News, Amazon settlement, 2009: https://courthousenews.com/amazon-to-p
 Entrepreneur, March 2018: https://www.entrepreneur.com/article/310479
 AP via ABC6, March 15, 2018: https://abc6onyourside.com/news/nation-world/without-toys-r-us-30000-jobs-a-black-hole-for-toy-makers-03-15-2018-224849083
 
-Calculations marked "our arithmetic" use only the numbers above. The "without the interest" scenario is our model, not history.
+Calculations marked "our arithmetic" use only the numbers above. The "pre-buyout interest level" scenario is our model, not history.
 
 Edited by Ehsan.
 How this video was made: research, script and charts made with AI tools and checked against the sources above. AI narration.

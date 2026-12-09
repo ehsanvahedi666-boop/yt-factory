@@ -44,20 +44,17 @@ def variant_a():
     img, d = base()
     tag(d)
     f_word, f_num = inter(96, "Bold"), inter(170, "ExtraBold")
-    for y, word, num, colour in ((175, "MADE", "$460M", CREAM), (410, "PAID", "$457M", AMBER)):
+    for y, word, num, colour in ((175, "PROFIT", "$460M", CREAM), (410, "INTEREST", "$457M", AMBER)):
         d.text((56, y + 52), word, font=f_word, fill=colour)
         d.text((56 + d.textlength(word + " ", font=f_word) + 10, y), num, font=f_num, fill=colour)
     return img
 
 
 def variant_b():
-    """The myth crossed out."""
+    """Not just Amazon."""
     img, d = base()
     tag(d)
-    f = inter(150, "ExtraBold")
-    d.text((56, 170), "AMAZON?", font=f, fill=CREAM)
-    w = d.textlength("AMAZON?", font=f)
-    d.line([(46, 265), (56 + w + 10, 245)], fill=AMBER, width=22)
+    d.text((56, 190), "NOT JUST AMAZON.", font=inter(110, "ExtraBold"), fill=CREAM)
     d.text((56, 380), "THE DEBT.", font=inter(170, "ExtraBold"), fill=AMBER)
     return img
 
@@ -67,15 +64,16 @@ def variant_c():
     img, d = base()
     tag(d)
     d.text((56, 150), "99%", font=inter(220, "ExtraBold"), fill=AMBER)
-    d.text((60, 395), "went to interest", font=lora(64), fill=CREAM)
+    d.text((60, 395), "interest vs.", font=lora(60), fill=CREAM)
+    d.text((60, 465), "operating profit", font=lora(60), fill=CREAM)
     left, right = 640, 1210
     d.rounded_rectangle([left, 200, right, 300], radius=8, fill=CREAM)
     d.rounded_rectangle([left, 340, right - 4, 440], radius=8, fill=AMBER)
     d.line([(right + 6, 180), (right + 6, 460)], fill=AMBER, width=8)
-    d.text((left, 150), "PROFIT", font=inter(40, "Bold"), fill=CREAM)
+    d.text((left, 150), "OPERATING PROFIT", font=inter(40, "Bold"), fill=CREAM)
     d.text((left, 450), "INTEREST", font=inter(40, "Bold"), fill=AMBER)
-    d.rounded_rectangle([56, 560, 56 + 360, 640], radius=8, outline=CREAM, width=3)
-    d.text((80, 574), "Fiscal 2016", font=inter(44, "SemiBold"), fill=CREAM)
+    d.rounded_rectangle([56, 575, 56 + 360, 655], radius=8, outline=CREAM, width=3)
+    d.text((80, 589), "Fiscal 2016", font=inter(44, "SemiBold"), fill=CREAM)
     return img
 
 

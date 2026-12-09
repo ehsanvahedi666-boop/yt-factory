@@ -13,7 +13,8 @@
         "url": "https://www.sec.gov/Archives/edgar/data/0001005414/000119312505057772/dex991.htm",
         "locator": "Headline and first paragraph",
         "kind": "filing"
-      }
+      },
+      "verified_by_qa": true
     },
     {
       "id": "F002",
@@ -26,11 +27,12 @@
         "url": "https://www.sec.gov/Archives/edgar/data/0001005414/000119312505057772/d8k.htm",
         "locator": "Item 1.01, Merger Agreement",
         "kind": "filing"
-      }
+      },
+      "verified_by_qa": true
     },
     {
       "id": "F003",
-      "claim": "The acquisition was completed and the company became private on July 21, 2005.",
+      "claim": "The acquisition by the Bain Capital, KKR and Vornado investment group was completed on July 21, 2005; the three investors held equal stakes.",
       "value": "2005-07-21",
       "unit": "date",
       "period": "2005",
@@ -39,7 +41,8 @@
         "url": "https://www.sec.gov/Archives/edgar/data/0001005414/000119312505150100/dex991.htm",
         "locator": "First paragraph",
         "kind": "filing"
-      }
+      },
+      "verified_by_qa": true
     },
     {
       "id": "F004",
@@ -52,7 +55,8 @@
         "url": "https://www.sec.gov/Archives/edgar/data/0001005414/000119312505116686/dex992.htm",
         "locator": "Section on Toys \"R\" Us-Delaware, Inc.: 'will increase substantially the amount of their debt'",
         "kind": "filing"
-      }
+      },
+      "verified_by_qa": true
     },
     {
       "id": "F005",
@@ -65,7 +69,8 @@
         "url": "https://sec.gov/Archives/edgar/data/1005414/000100541417000011/tru201610k.htm",
         "locator": "Item 8, Consolidated Statements of Operations, Net sales",
         "kind": "filing"
-      }
+      },
+      "verified_by_qa": true
     },
     {
       "id": "F006",
@@ -78,7 +83,8 @@
         "url": "https://sec.gov/Archives/edgar/data/1005414/000100541417000011/tru201610k.htm",
         "locator": "Item 8, Consolidated Statements of Operations, Operating earnings",
         "kind": "filing"
-      }
+      },
+      "verified_by_qa": true
     },
     {
       "id": "F007",
@@ -91,7 +97,8 @@
         "url": "https://sec.gov/Archives/edgar/data/1005414/000100541417000011/tru201610k.htm",
         "locator": "Item 8, Consolidated Statements of Operations, Interest expense",
         "kind": "filing"
-      }
+      },
+      "verified_by_qa": true
     },
     {
       "id": "F008",
@@ -104,7 +111,8 @@
         "url": "https://sec.gov/Archives/edgar/data/1005414/000100541417000011/tru201610k.htm",
         "locator": "Item 1, Overview; Item 8, Consolidated Statements of Operations",
         "kind": "filing"
-      }
+      },
+      "verified_by_qa": true
     },
     {
       "id": "F009",
@@ -117,7 +125,8 @@
         "url": "https://sec.gov/Archives/edgar/data/1005414/000100541417000011/tru201610k.htm",
         "locator": "Item 8, Consolidated Statements of Cash Flows, Capital expenditures",
         "kind": "filing"
-      }
+      },
+      "verified_by_qa": true
     },
     {
       "id": "F010",
@@ -130,7 +139,8 @@
         "url": "https://sec.gov/Archives/edgar/data/1005414/000100541417000011/tru201610k.htm",
         "locator": "Item 8, Consolidated Balance Sheets, Long-term debt and Current portion of long-term debt",
         "kind": "filing"
-      }
+      },
+      "verified_by_qa": true
     },
     {
       "id": "F011",
@@ -143,7 +153,8 @@
         "url": "https://sec.gov/Archives/edgar/data/1005414/000100541417000011/tru201610k.htm",
         "locator": "Item 7, Contractual Obligations table, Long-term debt row",
         "kind": "filing"
-      }
+      },
+      "verified_by_qa": true
     },
     {
       "id": "F012",
@@ -156,7 +167,8 @@
         "url": "https://sec.gov/Archives/edgar/data/1005414/000100541417000011/tru201610k.htm",
         "locator": "Item 1, Geographic Distribution of Domestic Stores and of International Stores",
         "kind": "filing"
-      }
+      },
+      "verified_by_qa": true
     },
     {
       "id": "F013",
@@ -169,7 +181,8 @@
         "url": "https://www.sec.gov/Archives/edgar/data/0001005414/000100541416000080/tru201510k-ex12.htm",
         "locator": "Exhibit 12, Interest expense row; QA must confirm the column order (most recent year first)",
         "kind": "filing"
-      }
+      },
+      "verified_by_qa": true
     },
     {
       "id": "F014",
@@ -182,7 +195,8 @@
         "url": "https://www.sec.gov/Archives/edgar/data/0001005414/000119312506093096/d10k.htm",
         "locator": "Item 1, Internet operations",
         "kind": "filing"
-      }
+      },
+      "verified_by_qa": true
     },
     {
       "id": "F015",
@@ -195,7 +209,8 @@
         "url": "https://www.sec.gov/Archives/edgar/data/0001005414/000119312506093096/d10k.htm",
         "locator": "Item 1 / Legal proceedings, Amazon.com litigation",
         "kind": "filing"
-      }
+      },
+      "verified_by_qa": true
     },
     {
       "id": "F016",
@@ -212,7 +227,8 @@
       "second_source": {
         "title": "Courthouse News, 'Amazon to Pay $51M to Settle Toys R Us Dispute'",
         "url": "https://courthousenews.com/amazon-to-pay-51m-to-settle-toys-r-us-dispute/"
-      }
+      },
+      "verified_by_qa": true
     },
     {
       "id": "F017",
@@ -229,7 +245,8 @@
       "second_source": {
         "title": "Fortune, 'Toys R Us bankruptcy chapter 11', September 19, 2017",
         "url": "https://fortune.com/2017/09/19/toys-us-bankruptcy-chapter-11/"
-      }
+      },
+      "verified_by_qa": true
     },
     {
       "id": "F018",
@@ -240,30 +257,60 @@
       "source": {
         "title": "Debtors' omnibus motion to wind down U.S. operations, Case 17-34665-KLP, Doc 2050, filed 03/15/18 (E.D. Va.)",
         "url": "https://cdn-cf.cfo.com/content/uploads/2018/03/188032167822-rep-1503121920.pdf",
-        "locator": "Preliminary Statement; QA to confirm the 735 figure in the motion text",
+        "locator": "Preliminary Statement: 'liquidate the existing inventory in all of the Debtors' 735 remaining U.S. stores'; also '2017 U.S. holiday sales came in well below worst case projections'",
         "kind": "filing"
       },
       "second_source": {
         "title": "Entrepreneur, 'Toys R Us Will Close or Sell All of its U.S. Stores'",
         "url": "https://www.entrepreneur.com/article/310479"
-      }
+      },
+      "verified_by_qa": true
     },
     {
       "id": "F019",
-      "claim": "About 33,000 U.S. employees were affected by the liquidation.",
-      "value": 33000,
-      "unit": "employees (approximate)",
-      "period": "2018-03",
+      "claim": "At the March 2018 wind-down motion, the U.S. stores and distribution centres employed approximately 30,000 people, plus over 1,100 at the headquarters (Global Resource Center).",
+      "value": 30000,
+      "unit": "employees (approximate, stores and distribution centres)",
+      "period": "2018-03-15",
       "source": {
-        "title": "Entrepreneur, 'Toys R Us Will Close or Sell All of its U.S. Stores' (citing USA Today)",
-        "url": "https://www.entrepreneur.com/article/310479",
-        "locator": "Paragraph on 33,000 workers",
-        "kind": "news"
+        "title": "Debtors' omnibus motion to wind down U.S. operations, Case 17-34665-KLP, Doc 2050, filed 03/15/18 (E.D. Va.)",
+        "url": "https://cdn-cf.cfo.com/content/uploads/2018/03/188032167822-rep-1503121920.pdf",
+        "locator": "Footnote 13 ('approximately 30,000 employees'; Global Resource Center 'over 1,100'). USA Today via Entrepreneur gives 33,000 including headquarters.",
+        "kind": "filing"
       },
       "second_source": {
-        "title": "AP via ABC6, 'Without Toys R Us, 30,000 jobs, a black hole for toy makers' (gives about 30,000)",
+        "title": "AP via ABC6, 'Without Toys R Us, 30,000 jobs, a black hole for toy makers'",
         "url": "https://abc6onyourside.com/news/nation-world/without-toys-r-us-30000-jobs-a-black-hole-for-toy-makers-03-15-2018-224849083"
-      }
+      },
+      "verified_by_qa": true
+    },
+    {
+      "id": "F020",
+      "claim": "Interest expense was $130 million in fiscal 2004 (the last full year before the buyout) and $394 million in fiscal 2005; the company attributed the increase primarily to the substantially increased borrowings from the Merger.",
+      "value": 130,
+      "unit": "USD millions (FY2004); FY2005 = 394",
+      "period": "FY2004-FY2005",
+      "source": {
+        "title": "Toys \"R\" Us, Inc. Form 10-K for fiscal 2005 (filed 2006)",
+        "url": "https://www.sec.gov/Archives/edgar/data/0001005414/000119312506093096/d10k.htm",
+        "locator": "Item 7 MD&A, Interest Expense",
+        "kind": "filing"
+      },
+      "verified_by_qa": true
+    },
+    {
+      "id": "F021",
+      "claim": "Toys \"R\" Us described itself as the leading global specialty retailer of toys and baby products as measured by net sales.",
+      "value": "leading global specialty retailer",
+      "unit": "text",
+      "period": "FY2016",
+      "source": {
+        "title": "Toys \"R\" Us, Inc. Form 10-K for fiscal year ended January 28, 2017",
+        "url": "https://sec.gov/Archives/edgar/data/1005414/000100541417000011/tru201610k.htm",
+        "locator": "Item 1, Business overview",
+        "kind": "filing"
+      },
+      "verified_by_qa": true
     }
   ]
 }

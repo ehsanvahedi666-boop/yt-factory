@@ -1,5 +1,5 @@
 {
-  "title": "Fiscal 2016: where the money went",
+  "title": "Fiscal 2016: operating profit vs. the interest bill",
   "subtitle": "Toys \"R\" Us, USD millions",
   "bars": [
     {
@@ -8,12 +8,12 @@
       "colour": "cream"
     },
     {
-      "label": "Interest on debt",
+      "label": "Interest expense",
       "value": 457,
       "colour": "amber"
     },
     {
-      "label": "Invested in stores and technology",
+      "label": "Capital expenditure",
       "value": 252,
       "colour": "blue"
     }
@@ -23,8 +23,8 @@
   "callout": {
     "at": 4.0,
     "x_value": 460,
-    "gap_label": "$3M left",
-    "text": "99 cents of every operating dollar went to interest"
+    "gap_label": "$3M gap",
+    "text": "Interest expense = 99% of operating earnings"
   },
   "source": "Source: Toys \"R\" Us, Inc. Form 10-K, fiscal year ended January 28, 2017",
   "facts": [

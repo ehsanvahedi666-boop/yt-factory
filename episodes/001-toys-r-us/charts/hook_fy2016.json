@@ -1,0 +1,30 @@
+{
+  "title": "Fiscal 2016: operating profit vs. the interest bill",
+  "subtitle": "Toys \"R\" Us, USD millions",
+  "bars": [
+    {
+      "label": "Operating earnings",
+      "value": 460,
+      "colour": "cream"
+    },
+    {
+      "label": "Interest expense",
+      "value": 457,
+      "colour": "amber"
+    }
+  ],
+  "max": 520,
+  "seconds": 6,
+  "callout": {
+    "at": 3.2,
+    "x_value": 460,
+    "gap_label": "$3M gap",
+    "text": "Interest expense = 99% of operating earnings"
+  },
+  "source": "Source: Toys \"R\" Us, Inc. Form 10-K, fiscal year ended January 28, 2017",
+  "facts": [
+    "F006",
+    "F007",
+    "F009"
+  ]
+}

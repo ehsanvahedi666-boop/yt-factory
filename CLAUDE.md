@@ -44,3 +44,7 @@ only after QA has passed where QA is required.
 | 9. Analytics | Analytics agent (weekly) | YouTube data via vidIQ | `reports/weekly-YYYY-MM-DD.md` |
 
 Templates for each file are in `templates/`.
+
+## Process rule (2026-12-10)
+
+Only the QA agent sets `verified_by_qa` in a fact sheet. The orchestrator set it on two rewritten facts in episode 001; QA flagged it and re-verified both.
