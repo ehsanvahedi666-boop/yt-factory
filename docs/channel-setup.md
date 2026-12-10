@@ -61,3 +61,14 @@ Education only, not investment advice.
 - Not yet: phone verification (owner) for intermediate features (custom thumbnails, videos over 15 minutes); home tab sections and trailer (after the first video).
 - Studio note: Chrome auto-translates Studio into Persian, so some fields show stale text after a change. Check values with the DOM (aria-selected), not the visible label. Open Studio with ?authuser=1; the default Google account in this Chrome is someone else's.
 - Logo B (monogram) published 2026-12-10 (picture, banner, watermark); verified on the public page (`brand/out/channel_live_b.png`).
+
+## Tooling decision (2026-12-10)
+
+- Connected and kept: vidIQ (research; free plan), Claude in Chrome (YouTube Studio tasks), Google Drive, Docs, Sheets and Slides (harmless, not needed).
+- To do, all free:
+  1. Allow these network domains in claude.ai Settings > Capabilities: api.elevenlabs.io (voice), www.sec.gov and efts.sec.gov (primary filings), commons.wikimedia.org and upload.wikimedia.org (licensed photos).
+  2. ElevenLabs Starter: the API key goes only into `.env`, restricted to Text to Speech with a credit limit. Do not use the ElevenLabs directory connector; it manages voice agents, not narration.
+  3. Connect the YouTube channel to vidIQ for analytics (retention, A/B tests, weekly report). Use the ehsanvahedi666 Google account only.
+- Not installed, because they duplicate what we have or don't fit: TubeAlfred, YouTube Transcriber, Arcmira (vidIQ already covers transcripts); Exa (WebSearch covers search); equity-research, market-researcher, Distilla, Financial Datasets (built for live public stocks, while our cases rely on SEC primary filings); Canva and Figma; Zapier and Windsor.ai (paid duplicates); Gmail and Calendar.
+- Project skills (research, script, packaging): build them after episode 001 has gone end to end, from the process that actually worked, not before.
+- Revisit later: Distilla or Financial Datasets if pillar 2 covers live companies; a paid vidIQ plan only if the free credits block weekly research.
