@@ -176,3 +176,23 @@ The owner chose concept B "Monogram" (R&R over a rise-and-fall bar row) over the
 - **Length:** 12-18 min is where the strongest comparable channel (JunkBondInvestor) wins. Episode 001 at about 16 min fits. We do not copy the 60-minute volume model.
 - **Unproven on our side:** production polish (voice and visuals) and consistency over time. These are the real risks now.
 - **Visual style:** keep the in-video illustrations stylised. If any photoreal AI image of a real place or event is used, turn on YouTube's altered or synthetic content disclosure.
+
+## Visual style decision (2026-12-11, replaces "keep illustrations stylised")
+- Owner goal: the film must look at least as good as the AI breakout channels. Their look is photoreal AI period scenes with one small callout, paper document cards with one highlighted phrase, and calm camera moves.
+- Our film uses six shot types: AI still, document card, chart, number card, map or timeline, and a callout over a still (see `episodes/001-toys-r-us/storyboard.md`). The picture changes at least every 8 seconds, and the same shot type never runs three times in a row.
+- AI stills: no faces, no real people, no logos, no readable text from the model, no identifiable real building. A small "AI illustration" tag goes on any still that stands for a dated, real moment.
+- YouTube's altered or synthetic content disclosure is ON for every episode that uses photoreal AI stills, and the description says so.
+- Style frame: `episodes/001-toys-r-us/visuals/ep001_style_sample.mp4`.
+
+## QA gate 2: competitor-level checklist (added 2026-12-11)
+The QA agent checks the rough cut against all of these. One fail = FAIL.
+1. Promise: the thumbnail number ($4.9B for ep001) is on screen by 0:10 and the title numbers by 0:20.
+2. Pace: no shot is held longer than 8 seconds, except chart builds and the planned silence.
+3. Variety: the same shot type is never used three times in a row.
+4. Every number on screen matches its fact ID and has a source line, either on screen or in the description.
+5. Document cards quote only words that appear in the cited source.
+6. AI stills: no faces, no logos, no readable or garbled model text, no visible artefacts (melted objects, extra wheels and so on) at full size.
+7. Audio: narration peaks at about -1 dBTP and averages about -14 LUFS; music sits at least 12 dB under the voice; no clicks; the planned silence is present.
+8. Captions: the SRT matches the final narration word for word.
+9. The end screen has 20 seconds free for YouTube's end-screen elements.
+10. Disclosure: the synthetic-content setting is planned in `publish_package.md` whenever AI stills are used.
