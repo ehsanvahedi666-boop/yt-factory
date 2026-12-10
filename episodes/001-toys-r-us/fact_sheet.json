@@ -311,6 +311,236 @@
         "kind": "filing"
       },
       "verified_by_qa": true
+    },
+    {
+      "id": "F022",
+      "claim": "Founder Charles Lazarus opened a baby furniture store, Children's Bargain Town, in Washington D.C. in 1948.",
+      "value": 1948,
+      "unit": "year",
+      "period": "1948",
+      "source": {
+        "title": "Toys \"R\" Us, Inc. 2002 Annual Report (Exhibit 13 to Form 10-K filed 2003)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1005414/000089109203000881/e14603ex13.txt",
+        "kind": "filing",
+        "locator": "Company history section"
+      },
+      "verified_by_qa": false
+    },
+    {
+      "id": "F023",
+      "claim": "In 1957 Lazarus introduced a supermarket-style toy store and the Toys \"R\" Us name, with a backward R.",
+      "value": 1957,
+      "unit": "year",
+      "period": "1957",
+      "source": {
+        "title": "Toys \"R\" Us, Inc. 2002 Annual Report (Exhibit 13 to Form 10-K filed 2003)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1005414/000089109203000881/e14603ex13.txt",
+        "kind": "filing",
+        "locator": "Company history section"
+      },
+      "verified_by_qa": false
+    },
+    {
+      "id": "F024",
+      "claim": "The company opened its first international stores, in Canada and Singapore, in 1984; the 1980s were described as a time of major expansion.",
+      "value": 1984,
+      "unit": "year",
+      "period": "1984",
+      "source": {
+        "title": "Toys \"R\" Us, Inc. 2002 Annual Report (Exhibit 13 to Form 10-K filed 2003)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1005414/000089109203000881/e14603ex13.txt",
+        "kind": "filing",
+        "locator": "Company history section"
+      },
+      "verified_by_qa": false
+    },
+    {
+      "id": "F025",
+      "claim": "U.S. Toys \"R\" Us stores grew from 581 (fiscal year ended Jan 29, 1994) to a peak of 710 (Jan 29, 2000 and Feb 3, 2001), then fell to 681 (Feb 1, 2003).",
+      "value": 710,
+      "unit": "stores (peak)",
+      "period": "FY1993-FY2002",
+      "source": {
+        "title": "Toys \"R\" Us, Inc. 2002 Annual Report (Exhibit 13 to Form 10-K filed 2003)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1005414/000089109203000881/e14603ex13.txt",
+        "kind": "filing",
+        "locator": "Ten-year financial summary, store counts"
+      },
+      "verified_by_qa": false
+    },
+    {
+      "id": "F026",
+      "claim": "Net sales were $11,038 million in fiscal 1997 and $11,100 million in fiscal 2004: essentially flat for seven years.",
+      "value": "11038 / 11100",
+      "unit": "USD millions",
+      "period": "FY1997, FY2004",
+      "source": {
+        "title": "Toys \"R\" Us, Inc. 2002 Annual Report (Exhibit 13 to Form 10-K filed 2003)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1005414/000089109203000881/e14603ex13.txt",
+        "kind": "filing",
+        "locator": "Ten-year financial summary, net sales (FY1997)"
+      },
+      "second_source": {
+        "title": "Toys \"R\" Us, Inc. Form 10-K for fiscal 2005 (filed 2006)",
+        "url": "https://www.sec.gov/Archives/edgar/data/0001005414/000119312506093096/d10k.htm"
+      },
+      "verified_by_qa": false
+    },
+    {
+      "id": "F027",
+      "claim": "The company reported a net loss of $132 million in fiscal 1998 (year ended Jan 30, 1999).",
+      "value": -132,
+      "unit": "USD millions",
+      "period": "FY1998",
+      "source": {
+        "title": "Toys \"R\" Us, Inc. 2002 Annual Report (Exhibit 13 to Form 10-K filed 2003)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1005414/000089109203000881/e14603ex13.txt",
+        "kind": "filing",
+        "locator": "Ten-year financial summary, net earnings/(loss)"
+      },
+      "verified_by_qa": false
+    },
+    {
+      "id": "F028",
+      "claim": "Wal-Mart passed Toys \"R\" Us as the biggest U.S. toy retailer in 1998: 17.4% of the market versus 16.8%, according to NPD Group data (Toys \"R\" Us had 18.3% in 1997).",
+      "value": "17.4 vs 16.8",
+      "unit": "percent of U.S. toy sales",
+      "period": "1998",
+      "source": {
+        "title": "AP via Deseret News, 'Toys R Us dethroned as nation's biggest toy retailer by Wal-Mart' (Mar 30, 1999)",
+        "url": "https://www.deseret.com/1999/3/30/19437221/toys-r-us-dethroned-as-nation-s-biggest-toy-retailer-by-wal-mart/",
+        "locator": "Paragraphs 1-2 (NPD Group data)",
+        "kind": "news"
+      },
+      "second_source": {
+        "title": "Southeast Missourian business memo (Apr 12, 1999), citing NPD Group",
+        "url": "https://www.semissourian.com/business/business-memo-new-toy-sales-leader-2745739"
+      },
+      "verified_by_qa": false
+    },
+    {
+      "id": "F029",
+      "claim": "In November 2003 the company announced it would close all 146 free-standing Kids \"R\" Us stores and 36 free-standing Imaginarium stores; Office Depot agreed to buy 124 former Kids \"R\" Us stores for $197 million.",
+      "value": 146,
+      "unit": "stores",
+      "period": "Nov 2003 - Mar 2004",
+      "source": {
+        "title": "Toys \"R\" Us press release, Exhibit 99.1 to Form 8-K (Mar 3, 2004)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1005414/000100541404000003/toyex99-1_03032004.htm",
+        "locator": "Opening paragraphs",
+        "kind": "filing"
+      },
+      "verified_by_qa": false
+    },
+    {
+      "id": "F030",
+      "claim": "On August 11, 2004 the board decided to pursue separating the global toy business from Babies \"R\" Us, including exploring a sale of the toy business.",
+      "value": "2004-08-11",
+      "unit": "date",
+      "period": "Aug 2004",
+      "source": {
+        "title": "Toys \"R\" Us press release, Exhibit 99.1 to Form 8-K (Aug 11, 2004)",
+        "url": "https://www.sec.gov/Archives/edgar/data/0001005414/000100541404000012/toyex99-1_081104.htm",
+        "locator": "First paragraph",
+        "kind": "filing"
+      },
+      "second_source": {
+        "title": "Toys \"R\" Us Form 10-Q, Q2 fiscal 2004, Subsequent events",
+        "url": "https://www.sec.gov/Archives/edgar/data/0001005414/000100541404000017/toy10q_q2-04.htm"
+      },
+      "verified_by_qa": false
+    },
+    {
+      "id": "F031",
+      "claim": "Net earnings were $252 million in fiscal 2004, the last full year before the buyout, and a net loss of $384 million in fiscal 2005.",
+      "value": 252,
+      "unit": "USD millions (FY2004); FY2005 = -384",
+      "period": "FY2004-FY2005",
+      "source": {
+        "title": "Toys \"R\" Us, Inc. Form 10-K for fiscal 2005 (filed 2006)",
+        "url": "https://www.sec.gov/Archives/edgar/data/0001005414/000119312506093096/d10k.htm",
+        "kind": "filing",
+        "locator": "Item 6 Selected Financial Data"
+      },
+      "verified_by_qa": false
+    },
+    {
+      "id": "F032",
+      "claim": "In November 2004 the CEO described the company as 'maintaining an exceptionally strong balance sheet, ample liquidity and significant financial flexibility'.",
+      "value": "quote",
+      "unit": "text",
+      "period": "Nov 22, 2004",
+      "source": {
+        "title": "Toys \"R\" Us press release, Exhibit 99.1 to Form 8-K (Nov 22, 2004)",
+        "url": "https://www.sec.gov/Archives/edgar/data/0001005414/000100541404000029/toyex99-1_112204.htm",
+        "locator": "CEO quote, third-quarter results",
+        "kind": "filing"
+      },
+      "verified_by_qa": false
+    },
+    {
+      "id": "F033",
+      "claim": "The company's own filing said mass merchandisers, primarily Wal-Mart and Target, had expanded their toy market share and used aggressive pricing and enlarged holiday toy areas to build traffic for other store departments.",
+      "value": "qualitative",
+      "unit": "text",
+      "period": "FY2005 10-K",
+      "source": {
+        "title": "Toys \"R\" Us, Inc. Form 10-K for fiscal 2005 (filed 2006)",
+        "url": "https://www.sec.gov/Archives/edgar/data/0001005414/000119312506093096/d10k.htm",
+        "locator": "Item 1, Market and Competition",
+        "kind": "filing"
+      },
+      "verified_by_qa": false
+    },
+    {
+      "id": "F034",
+      "claim": "Lazarus switched from baby furniture to toys to get customers to return more often.",
+      "value": "qualitative",
+      "unit": "text",
+      "period": "1950s",
+      "source": {
+        "title": "Bloomberg via Fortune, 'Toys R Us Founder Charles Lazarus Dies at 94' (Mar 22, 2018)",
+        "url": "https://fortune.com/2018/03/22/charles-lazarus-toys-r-us-founder-dies",
+        "locator": "Paragraph on 1948 and the switch to toys",
+        "kind": "news"
+      },
+      "second_source": {
+        "title": "AP via Albuquerque Journal, 'Toys R Us founder was a superhero in toy biz' (Mar 25, 2018)",
+        "url": "https://www.pressreader.com/usa/albuquerque-journal/20180325/282492889241327"
+      },
+      "verified_by_qa": false
+    },
+    {
+      "id": "F035",
+      "claim": "In May 2010 Toys \"R\" Us filed to go public again, registering up to $800 million of shares and saying it intended to use the proceeds primarily to repay existing debt; long-term debt was $5,034 million at January 30, 2010.",
+      "value": 800,
+      "unit": "USD millions (maximum offering); long-term debt 5,034",
+      "period": "May 2010",
+      "source": {
+        "title": "Toys \"R\" Us, Inc. Form S-1 Registration Statement (filed May 27, 2010)",
+        "url": "https://www.sec.gov/Archives/edgar/data/0001005414/000095013010000277/ds1.htm",
+        "locator": "Fee table; The Offering, Use of proceeds; Selected financial data",
+        "kind": "filing"
+      },
+      "verified_by_qa": false
+    },
+    {
+      "id": "F036",
+      "claim": "On March 29, 2013 Toys \"R\" Us withdrew its IPO registration, after postponing the offering in 2011.",
+      "value": "2013-03-29",
+      "unit": "date",
+      "period": "2011-2013",
+      "source": {
+        "title": "Fortune, 'Toys R Us cancels IPO' (Mar 29, 2013)",
+        "url": "https://fortune.com/2013/03/29/toys-r-us-cancels-ipo/",
+        "locator": "Opening paragraphs",
+        "kind": "news"
+      },
+      "second_source": {
+        "title": "The Toy Book, 'Toys R Us Withdraws Proposal for IPO' (2013)",
+        "url": "https://toybook.com/toys-r-us-withdraws-proposal-for-ipo"
+      },
+      "verified_by_qa": false
     }
   ]
 }
