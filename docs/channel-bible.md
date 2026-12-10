@@ -107,3 +107,14 @@ The owner chose concept B "Monogram" (R&R over a rise-and-fall bar row) over the
 - Promise rule: the number on the thumbnail must pay off in the first 30 seconds. Episode 001 shows $4.9B (F017), so the hook must open on it before $460M vs $457M. This goes into the script extension and the QA re-run.
 - No misleading symbols: no stock-chart arrows for companies that were private (Toys R Us was private after 2005).
 - Recurring character: not in episode 001. Design one original, non-human character (working idea: a raven "auditor" with a green visor) and test it from episode 2 as a thumbnail A/B variant (with vs without). Keep it only if the data supports it. It never narrates, never gives advice, and never poses as a human expert (YouTube "AI personas on sensitive topics" rule).
+
+### Character spec: "The Auditor" (raven), draft 2026-12-10, not yet tested
+- Role: a forensic auditor who checks the myth against the numbers. Never a scavenger: it must not look like it enjoys the ruin (real jobs were lost).
+- Never speaks, never narrates, never gives advice, never appears human. No public name until tested; avoid "Ledger" (crypto-wallet brand) and "Crow" (existing crypto YouTuber).
+- Silhouette keys: oversized head, green banker's visor, round brass glasses, red pencil. Feathers near-black with navy #042C53 sheen, amber #EF9F27 eyes and rim light (so it does not vanish on dark thumbnails), small navy waistcoat.
+- Must not resemble: Scrooge McDuck, the Disney crows, Heckle and Jeckle, the Baltimore Ravens logo, Angry Birds. No horror or spooky styling.
+- Thumbnail use: at most about 30% of the frame, never bottom-right, eyes toward the number, cream outline for separation, one expression.
+- Video use: only in the "myth vs number" segment (5-8 s, stamp cue), animated as a still cut-out in Remotion.
+- Consistency: one approved master sheet, every new pose generated with it as a reference, approved poses kept in brand/character/.
+- Ownership: purely AI images are not copyrightable in the US; if the character wins its tests, commission a human illustrator to redraw the master.
+- Test: thumbnail A/B (with vs without) from episode 2; keep if it wins or ties in 2 of the first 3 tests.
