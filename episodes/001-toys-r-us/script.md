@@ -1,4 +1,4 @@
-# Script: 001-toys-r-us (v3.2, QA re-check fixes applied; needs final QA check)
+# Script: 001-toys-r-us (v3.2, QA gate 1 PASS 2026-12-10)
 
 Title: Amazon Didn't Kill Toys R Us Alone. This Number Did the Rest. (owner, 2026-12-10; vidIQ score 96)
 Thumbnail: "$4.9B IN DEBT" over a closing store. Promise rule: $4.9B is paid off in the first 15 seconds.
@@ -69,7 +69,7 @@ scene 05 extended with the 2004 strategic review, scene 03 of v2 moved to scene 
   Here's the part that matters. A deal like this is called a leveraged buyout. The buyers put in some money of their own, and borrow much of the rest. And the borrowing doesn't stay with the buyers. It is placed on the company they bought.
   A 2005 company filing put it plainly: because of how the deal would be financed, Toys "R" Us would increase substantially the amount of its debt [F004].
   You can see it in the next year's numbers. Interest expense went from one hundred and thirty million dollars in fiscal 2004 to three hundred and ninety-four million in fiscal 2005 [F020]. The company itself put the jump down mainly to the borrowing for the merger [F020].
-- **Visual:** a calendar page "Aug 11, 2004 · Strategic review", then the CEO quote as a typed card (text only, no photo of the person), source "Form 8-K, Nov 2004". Card: "FY2004 · interest expense $130M". Illustration of a storefront with two coin stacks, "Buyers' money" and "Borrowed", drawn without implied scale; the borrowed stack slides onto the store. Card: "$26.75 per share · $6.6B · closed July 21, 2005", source "Form 8-K, 2005". Then two bars: interest expense FY2004 $130M, FY2005 $394M.
+- **Visual:** a calendar page "Aug 11, 2004 · Strategic review", then the CEO quote as a typed card showing the full sentence, ending "among Toys "R" Us Inc.'s highest priorities" (text only, no photo of the person), source "Form 8-K, Nov 2004". Card: "FY2004 · interest expense $130M". Illustration of a storefront with two coin stacks, "Buyers' money" and "Borrowed", drawn without implied scale; the borrowed stack slides onto the store. Card: "$26.75 per share · $6.6B · closed July 21, 2005", source "Form 8-K, 2005". Then two bars: interest expense FY2004 $130M, FY2005 $394M.
 - **Facts:** F030, F032, F020, F001, F002, F003, F004
 
 ## Scene 06 (6:26) The way out that never opened

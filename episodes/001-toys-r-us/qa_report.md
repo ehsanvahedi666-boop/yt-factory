@@ -1,3 +1,44 @@
+# QA gate 1, script v3.2 final check (2026-12-10)
+
+Result: **PASS**
+
+- QA agent: independent (did not write the script). Narrow check of the v3.2 changes only (commit 4635ebd against v3.1). Inputs: `script.md` v3.2, `fact_sheet.json`, `CLAUDE.md`, the two previous QA sections.
+- Every source behind a changed claim was opened again with WebFetch.
+- `pipeline/validate.py episodes/001-toys-r-us`: OK after QA's edits.
+
+## Changed items
+
+| # | Item | Result | Evidence |
+| --- | --- | --- | --- |
+| 1 | Scene 10 court sentence, F015 | **Resolved** | "Both sides had a point worth hearing" is gone. FY2005 10-K, Item 3 Legal Proceedings: Amazon's counterclaim of June 25, 2004 alleged a breach relating to "inventory and selection requirements". Mar 1, 2006: the opinion is "granting our request for termination of the agreement and denying Amazon.com's request for relief on its counterclaim". Mar 31, 2006: "a final order in our favor terminating the strategic alliance agreement". "In March 2006, a New Jersey court ruled for Toys "R" Us: it ended the alliance and rejected Amazon's counterclaim" matches. Amazon's accusation is now followed by the court's answer. |
+| 2 | Scene 03, F034 second source | **Resolved** | Gale, *Business Leader Profiles for Students*, "Lazarus, Charles" (encyclopedia.com): "Customers then started asking for toys for their babies as well, so Lazarus began to stock toys" and "Lazarus realized that toys were the better business." The AP primary (Albuquerque Journal) says "He began selling toys after a couple of years when customers began asking for them" and "toys were a more lucrative business than furniture". Each half now has two sources. |
+| 3a | F026 claim | **Verified** | 2002 Annual Report ten-year summary: $11,038M for the year ended Jan 31, 1998 (FY1997). FY2005 10-K MD&A: $11,100M for 2004. That is +0.56%, so "about the same seven years later" is accurate. It no longer implies the years in between were flat. |
+| 3b | F032 claim | **Verified** | 8-K Ex. 99.1 (Nov 22, 2004, John Eyler, Chairman and CEO): "Maintaining an exceptionally strong balance sheet, ample liquidity and significant financial flexibility continue to be among Toys "R" Us Inc.'s highest priorities." The quoted part of the claim is verbatim and the paraphrase is faithful. |
+| 4a | Scene 03 "In 1957, he went further." | **Resolved** | It no longer implies he left furniture, so F023 needs no new source. |
+| 4b | Scene 04 "Seven years, and about the same sales." | **Resolved** | It can no longer be heard as another seven years. |
+| 4c | Scene 12 bridge | **Resolved** | "Next week: Bed Bath and Beyond. A very different collapse." It makes no factual claim that needs episode 002's fact sheet, and it matches the bible (episode 002 = Bed Bath & Beyond). |
+| 5a | F037 second source | **Confirmed** | It is now the Courthouse News URL. QA reopened it: the 10-year period, exclusive rights, other toy retailers, "Toys R Us failed to keep items in stock", and "A New Jersey court ruled against Amazon in 2006". |
+| 5b | F036 period | **Confirmed** | "2011-2013" is now "May 2010 - Mar 2013". |
+| 5c | F035 locator | **Confirmed** | It now reads "...; Summary Historical Financial and Other Data". |
+
+## Remaining issues
+
+None blocking. Advisory record fixes for Research (no effect on the narration):
+
+- **F015 `locator`** says "Item 1 / Legal proceedings". Item 1 has only a short summary that refers to Item 3. The counterclaim denial is in **Item 3, Legal Proceedings**.
+  - The claim also puts the counterclaim denial on Mar 31. It was in the Mar 1 opinion, and the Mar 31 order made it final. The narration says "March 2006", which is correct either way.
+- **F032 `claim`** cuts the quote at "continue to be" and paraphrases the rest as "priorities". The full sentence ends "among Toys "R" Us Inc.'s highest priorities". Use the full sentence on the typed card in Scene 05.
+- **F037 `locator`** still does not say that the 10-Q supports only the exclusivity element. The `second_source` title names NBC News (Mar 2006) but gives no URL for it.
+  - The Courthouse News page now shows a site date of Apr 23, 2025, while the record's title says Jun 2009. Do not take a date from that page.
+- **F026 `second_source`** has no locator. It should be "MD&A, net sales (FY2004)".
+- **Scene 12, "Next week"** is a schedule promise. The owner should confirm the release date of episode 002 before publishing.
+
+## Fact verification (this review)
+
+`verified_by_qa` was set to true for **F015, F026, F032, F034** (4 facts). No other field was changed. Every fact in the sheet is now verified by QA.
+
+---
+
 # QA gate 1, script v3.1 re-check (2026-12-10)
 
 Result: **FAIL**

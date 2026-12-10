@@ -207,10 +207,10 @@
       "source": {
         "title": "Toys \"R\" Us, Inc. Form 10-K for fiscal 2005 (filed 2006)",
         "url": "https://www.sec.gov/Archives/edgar/data/0001005414/000119312506093096/d10k.htm",
-        "locator": "Item 1 / Legal proceedings, Amazon.com litigation",
+        "locator": "Item 3, Legal Proceedings (Mar 1, 2006 opinion; final order Mar 31, 2006)",
         "kind": "filing"
       },
-      "verified_by_qa": false
+      "verified_by_qa": true
     },
     {
       "id": "F016",
@@ -381,10 +381,10 @@
         "locator": "Ten-year financial summary, net sales (FY1997)"
       },
       "second_source": {
-        "title": "Toys \"R\" Us, Inc. Form 10-K for fiscal 2005 (filed 2006)",
+        "title": "Toys \"R\" Us, Inc. Form 10-K for fiscal 2005 (filed 2006) — MD&A, net sales (FY2004)",
         "url": "https://www.sec.gov/Archives/edgar/data/0001005414/000119312506093096/d10k.htm"
       },
-      "verified_by_qa": false
+      "verified_by_qa": true
     },
     {
       "id": "F027",
@@ -476,7 +476,7 @@
         "locator": "CEO quote, third-quarter results",
         "kind": "filing"
       },
-      "verified_by_qa": false
+      "verified_by_qa": true
     },
     {
       "id": "F033",
@@ -508,7 +508,7 @@
         "title": "Gale, Business Leader Profiles for Students: Charles Lazarus (encyclopedia.com)",
         "url": "https://www.encyclopedia.com/education/economics-magazines/lazarus-charles"
       },
-      "verified_by_qa": false
+      "verified_by_qa": true
     },
     {
       "id": "F035",
@@ -551,11 +551,11 @@
       "source": {
         "title": "Toys \"R\" Us Form 10-Q, Q1 fiscal 2004, Recent Developments",
         "url": "https://www.sec.gov/Archives/edgar/data/0001005414/000100541404000009/toy10q_q1-04.htm",
-        "locator": "Recent Developments (lawsuit filed to protect exclusivity rights)",
+        "locator": "Recent Developments (supports the exclusivity point only; other elements from the second source)",
         "kind": "filing"
       },
       "second_source": {
-        "title": "Courthouse News, 'Amazon to Pay $51M to Settle Toys R Us Dispute' (Jun 2009); also NBC News (Mar 2006)",
+        "title": "Courthouse News, 'Amazon to Pay $51M to Settle Toys R Us Dispute' (story from Jun 2009)",
         "url": "https://courthousenews.com/amazon-to-pay-51m-to-settle-toys-r-us-dispute/"
       },
       "verified_by_qa": true
