@@ -1,8 +1,8 @@
-# Script: 001-toys-r-us (v3.1, QA gate 1 v3 fixes applied; needs QA re-check)
+# Script: 001-toys-r-us (v3.2, QA re-check fixes applied; needs final QA check)
 
 Title: Amazon Didn't Kill Toys R Us Alone. This Number Did the Rest. (owner, 2026-12-10; vidIQ score 96)
 Thumbnail: "$4.9B IN DEBT" over a closing store. Promise rule: $4.9B is paid off in the first 15 seconds.
-Target length: about 15.5 minutes (about 2,060 narration words at 145 wpm, plus about 1.5 minutes of chart pauses). Owner rule: never pad to reach a length.
+Target length: about 15 to 15.5 minutes (about 1,970 narration words at 145 wpm, plus about 1.5 minutes of chart pauses). Owner rule: never pad to reach a length.
 Narrator: AI voice "Brian". Editor: Ehsan. No raven in this episode.
 
 Every number carries its fact id in square brackets. Numbers marked "our arithmetic" are
@@ -36,7 +36,7 @@ scene 05 extended with the 2004 strategic review, scene 03 of v2 moved to scene 
   But to understand the fall, you have to see how high it climbed.
   In 1948, in Washington D.C., Charles Lazarus opened a baby furniture store called Children's Bargain Town [F022].
   Then customers started asking him for toys. He noticed something: toys were a better business than furniture [F034].
-  In 1957, he went all the way. He laid out a toy store like a supermarket, and gave it a new name, with the R written backwards: Toys "R" Us [F023].
+  In 1957, he went further. He laid out a toy store like a supermarket, and gave it a new name, with the R written backwards: Toys "R" Us [F023].
   The formula travelled. The 1980s were the company's great expansion. In 1984 it opened its first stores outside the United States, in Canada and Singapore [F024].
   At home, it kept building. In early 1994 it ran five hundred and eighty-one American toy stores. By early 2000, seven hundred and ten [F025].
   For a generation of kids, it wasn't a shop. It was the destination.
@@ -52,7 +52,7 @@ scene 05 extended with the 2004 strategic review, scene 03 of v2 moved to scene 
   For a toy specialist, that's a nightmare. Your whole business is someone else's bait.
   In 1998 it happened. According to data from the NPD Group, Wal-Mart sold more toys in America than Toys "R" Us: seventeen point four percent of the market, against sixteen point eight [F028]. Only a year earlier, Toys "R" Us had held eighteen point three percent [F028]. Analysts said it was the first time in more than a decade that Toys "R" Us had lost the top spot [F028].
   That same fiscal year, Toys "R" Us reported a net loss of one hundred and thirty-two million dollars [F027].
-  And look at the sales line. In fiscal 1997, the company sold about eleven billion dollars [F026]. Seven years later, in fiscal 2004, it sold about eleven point one billion [F026]. Seven more years, and essentially the same sales.
+  And look at the sales line. In fiscal 1997, the company sold about eleven billion dollars [F026]. Seven years later, in fiscal 2004, it sold about eleven point one billion [F026]. Seven years, and about the same sales.
   The company started cutting. In late 2003 it announced it would close all one hundred and forty-six of its stand-alone Kids "R" Us stores, and thirty-six Imaginarium stores [F029].
   This is a company under pressure. But notice what's missing: so far, debt isn't the story. That part comes next.
 - **Visual:** a discount store front illustration with a red "TOYS" banner pulling arrows of shoppers away from a Toys "R" Us store. Market-share bars for 1997 and 1998 (TRU 18.3% → 16.8%; Wal-Mart 16.3% → 17.4%), the crossing point marked in amber, source "NPD Group via AP, 1999". Two net-sales points only, FY1997 $11.0B and FY2004 $11.1B, joined by a dashed line labelled "7 years later" (no in-between years drawn). A row of 146 small store icons fading out: "Kids "R" Us closed, 2003-04".
@@ -128,7 +128,7 @@ scene 05 extended with the 2004 strategic review, scene 03 of v2 moved to scene 
 - **Narration:**
   Back to the marker we left at the year 2000.
   In 2000, during the dot-com era, Toys "R" Us entered a strategic alliance with Amazon and launched a co-branded online toy store [F014]. For years, if you shopped for Toys "R" Us online, you were shopping through a store built with Amazon.
-  It was meant to last ten years [F037]. It didn't end well. In May 2004, Toys "R" Us sued Amazon [F015]. Its complaint was about exclusivity: it believed it had the sole right to sell toys, games and baby products on Amazon's site, and said Amazon was letting other sellers in [F037]. Amazon's answer was that Toys "R" Us hadn't kept enough of the right toys in stock [F037]. Both sides had a point worth hearing. In March 2006, a New Jersey court ended the alliance [F015]. In 2009, Amazon agreed to pay fifty-one million dollars to settle the dispute [F016].
+  It was meant to last ten years [F037]. It didn't end well. In May 2004, Toys "R" Us sued Amazon [F015]. Its complaint was about exclusivity: it believed it had the sole right to sell toys, games and baby products on Amazon's site, and said Amazon was letting other sellers in [F037]. Amazon's answer was that Toys "R" Us hadn't kept enough of the right toys in stock [F037]. In March 2006, a New Jersey court ruled for Toys "R" Us: it ended the alliance and rejected Amazon's counterclaim [F015]. In 2009, Amazon agreed to pay fifty-one million dollars to settle the dispute [F016].
   So did that decision kill Toys "R" Us? No. But it meant the company spent the early years of online shopping inside someone else's store, and then had to build its own just as the buyout financing had substantially increased its debt [F003] [F004].
   Two decisions, five years apart. The first left it without a store of its own in the early years of online shopping [F014]. The second took much of the money it needed to catch up [F007].
 - **Visual:** timeline: 2000 "Alliance with Amazon", 2004 "Lawsuit filed", 2006 "Court ends alliance", 2009 "$51M settlement". The 2005 buyout marker lights up in amber between them.
@@ -150,6 +150,6 @@ scene 05 extended with the 2004 strategic review, scene 03 of v2 moved to scene 
   It's simpler. A business can survive a strong competitor. It can survive a fixed bill. What it struggles to survive is both at once, because the bill takes the money it needs to fight.
   Toys "R" Us had already lost its crown to Wal-Mart in 1998 [F028]. It survived that. What it couldn't survive was fighting on with a four hundred and fifty-seven million dollar interest bill [F007], against four hundred and sixty million of operating profit [F006].
   Now, your turn. Which company from your childhood do you think failed for a different reason than the one everyone repeats? Tell us in the comments, and we might pull its numbers next.
-  Next week: Bed Bath and Beyond. A very different collapse, and a very different choice about what to do with its cash.
+  Next week: Bed Bath and Beyond. A very different collapse.
 - **Visual:** the hook chart returns, smaller. End screen with the next-episode card and subscribe button. Description credit: "Edited by Ehsan."
 - **Facts:** F028, F007, F006

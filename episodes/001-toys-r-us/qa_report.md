@@ -1,3 +1,148 @@
+# QA gate 1, script v3.1 re-check (2026-12-10)
+
+Result: **FAIL**
+
+- QA agent: independent (did not write the script). Inputs: `script.md` v3.1, `fact_sheet.json` (F028, F034, F036 revised; F037 new), `docs/channel-bible.md`, `templates/qa_checklist.md`, `CLAUDE.md`.
+- Every revised or new source, including each second source, was opened with WebFetch. The exception is the ABC News copy of the AP story (F037): it needed an approval that nobody answered, so it was not retried. Substitutes are listed below.
+- `pipeline/validate.py episodes/001-toys-r-us`: OK after QA's edits.
+- **Why it fails:** nine of the ten v3 fixes are resolved. Two small items remain:
+  - Scene 10 adds an editorial line ("Both sides had a point worth hearing") that F015's own source contradicts.
+  - F034's recorded second source supports only half of the narrated claim.
+- Both are one-line wording or sourcing fixes. The thesis, the numbers and the arithmetic all hold.
+
+## Remaining issues (required)
+
+1. **Scene 10, balance.**
+   - Quote: "Amazon's answer was that Toys "R" Us hadn't kept enough of the right toys in stock [F037]. Both sides had a point worth hearing. In March 2006, a New Jersey court ended the alliance [F015]."
+   - Problem:
+     - "Both sides had a point worth hearing" is an unsourced judgment. It lends weight to Amazon's accusation against a named company, but the court rejected that accusation.
+     - The FY2005 10-K (F015's own source, Item 3 Legal Proceedings) says Amazon's June 25, 2004 counterclaim alleged "breach of contract relating to inventory and selection requirements". On March 1, 2006 the court issued an opinion "granting our request for termination of the agreement" and "denying Amazon.com's request for relief on its counterclaim". On March 31, 2006 it "entered a final order in our favor".
+     - Other sources agree. CBS MoneyWatch (Jun 12, 2009): "The court ruled in favor of Toys "R" Us". NBC (2006): the judge found "Amazon had breached its agreement, although she did not award any monetary damages". Courthouse News: "A New Jersey court ruled against Amazon in 2006".
+   - Required fix:
+     - Delete "Both sides had a point worth hearing."
+     - Preferred replacement for the court sentence: "In March 2006, a New Jersey court ruled for Toys "R" Us: it ended the alliance and rejected Amazon's counterclaim [F015]."
+     - For that, Research extends the F015 claim with the court's denial of Amazon's counterclaim (same 10-K, same locator). QA has already read the passage.
+     - Minimum fix: delete the sentence only. That leaves Amazon's accusation without the court's answer, so QA recommends the preferred version.
+
+2. **Scene 03, F034 second source.**
+   - Quote: "Then customers started asking him for toys. He noticed something: toys were a better business than furniture [F034]."
+   - Problem:
+     - The primary source supports both halves. AP (Albuquerque Journal, Mar 25, 2018): "He began selling toys after a couple of years when customers began asking for them"; "he quickly concluded that, in the baby-boom years, toys were a more lucrative business than furniture."
+     - The recorded second source (Yahoo News) supports only the first half: "One day, a parent came in inquiring about baby toys." For the second half it says only "an even bigger need for toys", which is about demand, not about which business was better.
+     - So "toys were a better business" has one recorded source, which breaks the two-source rule.
+   - Required fix, either:
+     - Research replaces F034's `second_source` with *Business Leader Profiles for Students* (Gale), entry "Lazarus, Charles", https://encyclopedia.com/education/economics-magazines/lazarus-charles. QA opened it. It says customers "started asking for toys for their babies as well, so Lazarus began to stock toys" and "Lazarus realized that toys were the better business". QA then sets the flag after confirming the edit; or
+     - the narration keeps only "Then customers started asking him for toys [F022]." The 2002 Annual Report history says "He quickly saw the potential in customers' requests for baby toys", which needs an F022 claim update.
+
+## v3 required fixes: status
+
+| # | v3 issue | v3.1 status |
+| --- | --- | --- |
+| 1 | Scene 03, F034 crib reason | The crib detail is gone and the narration now matches the AP wording. **Sourcing still incomplete**: see remaining issue 2. |
+| 2 | Scene 04, F028 "first time in more than a decade" | Resolved. The narration gives the phrase to analysts, and the F028 claim now carries it plus Wal-Mart's 1997 share (16.3%). |
+| 3 | Scene 04 visual, sales line | Resolved. The chart shows two points only, with a dashed "7 years later" line and no in-between years. |
+| 4 | Scene 05, FY2005 loss | Resolved by deletion. The scene ends on the interest jump (F020), and the visual's net-result bar is gone. F031 is no longer cited anywhere in the script. |
+| 5 | Scene 06, owners' state of mind | Resolved. It now reads "The debt was the obvious problem. And there was one classic way to shrink it." |
+| 6 | Scene 06, F036 postponement | Resolved. It now reads "It never happened. In March 2013, almost three years after filing, the company withdrew it." The 2011 clause is gone from both the narration and the claim. |
+| 7 | Scene 10, buyout wording | Resolved. It now reads "The second took much of the money it needed to catch up [F007]." |
+| 8 | Scene 01 visual, source line | Resolved. It now reads "CNBC, Sept 18, 2017". |
+| 9 | Scene 03 visual, likeness | Resolved. The note now asks for the channel's fixed style: not photoreal, no period-photo look, no one who looks like Lazarus or any real person. |
+| 10 | Runtime and timestamps | Resolved in substance. Every scene slot is now spoken time plus 8-12 s. The header's word count is about 60-100 too high (see Runtime). Length is the owner's decision. |
+
+## Scene 10: balance and overstatement (new Amazon narration)
+
+- "It was meant to last ten years [F037]": supported.
+  - Courthouse News: "exclusive rights to sell some of its products on Amazon.com for a 10-year period".
+  - NBC: "The two retailers signed a 10-year strategic partnership in 2000".
+  - The Q1 FY2004 10-Q does **not** state the term.
+- "it believed it had the sole right to sell toys, games and baby products on Amazon's site": supported.
+  - 10-Q Q1 FY2004, Recent Developments: suit "filed to protect our exclusivity rights in the toy, game, and baby products categories".
+  - NBC agrees, and "believed" keeps it as the company's position.
+- "said Amazon was letting other sellers in": supported.
+  - Courthouse: Amazon "started letting other toy retailers sell children's products on the Web site".
+  - NBC: Amazon "signed agreements with rival retailers including Target".
+- "Amazon's answer was that Toys "R" Us hadn't kept enough of the right toys in stock": acceptable.
+  - Courthouse: "Toys R Us failed to keep items in stock".
+  - CBS: a "chronic failure" to keep products in stock and to offer a broad enough selection.
+  - 10-K: "inventory and selection requirements".
+  - Advisory: "had failed to keep enough products in stock" is closer to the sources.
+- "Both sides had a point worth hearing": **fails**. See remaining issue 1.
+- Dropping v3's "sued Amazon to get out of the deal" is fine. The 10-K says the suit sought both termination and protection of exclusivity, and the narration now leads with exclusivity.
+
+## Scene 05: CEO line against F032
+
+- Source: 8-K Ex. 99.1, Nov 22, 2004, John Eyler, Chairman and CEO. QA reopened it. The exact sentence is: "Maintaining an exceptionally strong balance sheet, ample liquidity and significant financial flexibility continue to be among Toys "R" Us Inc.'s highest priorities."
+- Narration: "the chief executive said that maintaining, in his words, "an exceptionally strong balance sheet" and "ample liquidity" remained a priority [F032]."
+- **Pass.** Both quoted fragments are verbatim. "Remained a priority" is faithful and slightly understated.
+- Advisory: "remained among its highest priorities" is closer. The F032 `claim` still says "described the company as 'maintaining…'". Research should replace it with the exact sentence, and the typed card should show the full sentence.
+
+## Fact verification (this review)
+
+| Fact | Status | What the sources say |
+| --- | --- | --- |
+| F028 | **verified** | AP via Deseret News (Mar 30, 1999): "Wal-Mart's sales accounted for 17.4 percent of the market in 1998, while Toys R Us held a 16.8 percent share"; "Wal-Mart's market share rose from 16.3 percent, while Toys R Us fell from 18.3 percent in 1997"; "Analysts said it was the first time in more than a decade that Toys R Us was dethroned from the top spot." Southeast Missourian (Apr 12, 1999) gives the same figures and "for the first time in more than a decade, analysts said". |
+| F034 | **not verified** | AP (Albuquerque Journal) supports both halves. The second source (Yahoo News) supports only "customers asked". A substitute (Gale/Encyclopedia.com) supports both but is not yet recorded. See remaining issue 2. |
+| F036 | **verified** | Fortune (Dan Primack, Mar 29, 2013, 6:31 PM ET): "today withdrew registration for an $800 million IPO, which it had originally filed back in May 2010." The Toy Book (Apr 1, 2013): "The company pulled the IPO on Friday" (Mar 29) and says it "originally filed plans for an IPO on May 28, 2010" (EDGAR S-1 date: May 27). "Almost three years" = 1,037 days = 2.84 years. |
+| F037 | **verified (with substitutes)** | Primary 10-Q Q1 FY2004 (quarter ended May 1, 2004): exclusivity "in the toy, game, and baby products categories". It does not give the 10-year term or either side's allegations. The recorded second source (AP via ABC News) was **not opened** (unanswered approval). Substitutes QA opened: Courthouse News (named in the `second_source` title) supports all four elements; NBC (2006, wbna11641703) supports the 10-year term, exclusivity and rival sellers; CBS MoneyWatch (Jun 12, 2009) and the FY2005 10-K Item 3 support Amazon's stock/selection counterclaim. Every element has at least two sources. |
+| F015 | re-read (flag already true) | The FY2005 10-K Item 3 confirms the May 21, 2004 suit, the Mar 1, 2006 opinion and the Mar 31, 2006 final order. It also says the court denied Amazon's counterclaim (see remaining issue 1). |
+| F032 | re-read (flag already true) | Verbatim. See above. |
+
+`verified_by_qa` was set to true for F028, F036 and F037 (3 facts). F034 stays false. No other field was changed.
+
+## Runtime (owner decision, not blocking)
+
+- Spoken narration, without fact tags or "Our arithmetic" lines, is **1,963 words** (about 2,000 if hyphenated number words are split).
+- The header's "about 2,060" is roughly 60-100 too high.
+- At 145 wpm that is **13.5 minutes** spoken (14.0 at 140 wpm, 13.1 at 150 wpm).
+- With the header's 1.5 minutes of chart pauses: **about 15.0 minutes**.
+- The re-timed scene slots allow about 1.9 minutes of pauses (8-12 s per scene) and put the end at about **15:35**.
+- Estimate: **15.0-15.6 minutes**. That is 0.5-1 minute below the bible's 16-20 minute flagship range.
+- Under the owner's "never pad" rule, accepting about 15:30 is the owner's call. Final timing comes from the real TTS audio.
+
+## Arithmetic (recomputed in Python)
+
+| Claim | Recomputed | Result |
+| --- | --- | --- |
+| 99 cents (S01) | 457 / 460 = 0.9935 | OK |
+| $3M gap (S01 visual) | 460 − 457 = 3 | OK |
+| 581 → 710 stores (S03) | +129 (+22.2%) | OK |
+| 1997 → 1998 share crossing (S04) | WMT 16.3 → 17.4; TRU 18.3 → 16.8; 17.4 > 16.8 | OK |
+| "essentially the same sales", 7 years (S04) | 11,038 → 11,100 = +0.56%; 2004 − 1997 = 7 | OK |
+| interest jump (S05) | 394 / 130 = 3.03x; +264 | OK |
+| most of the debt would have stayed (S06) | 800 / 5,034 = 15.9%, so 84.1% remains | OK |
+| almost three years (S06) | May 27, 2010 → Mar 29, 2013 = 1,037 days = 2.84 years | OK |
+| about $2.8B over six years (S07) | 442 + 480 + 524 + 451 + 429 + 457 = 2,783 | OK |
+| almost twice (S07) | 457 / 252 = 1.81x | OK |
+| the model (S07) | 457 − 130 = 327; 252 + 327 = 579; 579 / 252 = 2.30x | OK |
+| −6.6% (S08) | (12,361 − 11,540) / 12,361 = 6.64% | OK |
+| 1,691 stores (S08) | 879 + 812 = 1,691 | OK |
+| about $4.8B; more than $2B (S09) | 4,642 + 119 = 4,761; 2,148 | OK |
+| five years apart (S10) | 2005 − 2000 = 5 | OK |
+
+## Advisory (not blocking)
+
+- **Scene 04, "Seven more years, and essentially the same sales."** It comes straight after "Seven years later, in fiscal 2004". "More" can be heard as another seven years (to 2011). Suggest "Seven years, and essentially the same sales."
+- **F037 record.** The `second_source` URL is the ABC copy, which QA could not open, and the 10-Q locator covers only exclusivity. Research should:
+  - make the Courthouse News URL the `second_source` (or add a note naming NBC 2006 for the term and CBS / FY2005 10-K Item 3 for the counterclaim);
+  - say in the locator that the 10-Q supports the exclusivity element only.
+- **F036 `period`** still reads "2011-2013", left over from the dropped postponement. It should be "2010-2013" or "2013-03-29".
+- **F026 `claim`** says "essentially flat for seven years". The intermediate years were not flat: FY1999 was 11,862. The narration compares only the end points, so it is fine. The claim wording should match.
+- **Carried over from v3, still open:**
+  - Scene 03, "In 1957, he went all the way": F023 does not say he left furniture. Yahoo News does ("got out of the furniture business") and could be added to F023.
+  - F035 locator ("Summary Historical Financial and Other Data", not "Selected financial data").
+  - The Scene 12 bridge must be supported by episode 002's fact sheet before publishing.
+  - F031 is now unused by the script. Keeping it is harmless.
+
+## Checks that pass
+
+- Every number in the narration carries a fact id that exists in the fact sheet, and the validator agrees.
+- No investment advice. The narrator never claims to be a person. No raven.
+- No third-party footage in any visual note. Scene 06 uses a plain filing card with no ticker look.
+- Named parties: Bain, KKR and Vornado are named neutrally, and Scene 10 now says "took much of the money". Amazon's position is reported, not endorsed, once issue 1 is fixed.
+- The promise rule still holds: $4.9B (F017) is in the first sentence.
+
+---
+
 # QA gate 1, script v3 (2026-12-10)
 
 Result: **FAIL**

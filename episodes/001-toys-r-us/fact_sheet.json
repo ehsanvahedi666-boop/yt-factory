@@ -200,7 +200,7 @@
     },
     {
       "id": "F015",
-      "claim": "Toys \"R\" Us sued Amazon on May 21, 2004 to end the alliance; a New Jersey court terminated the agreement on March 31, 2006.",
+      "claim": "Toys \"R\" Us sued Amazon on May 21, 2004 to end the alliance; on March 31, 2006 a New Jersey court ruled for Toys \"R\" Us, ending the agreement and denying Amazon's counterclaim.",
       "value": "2004-05-21; 2006-03-31",
       "unit": "dates",
       "period": "2004-2006",
@@ -210,7 +210,7 @@
         "locator": "Item 1 / Legal proceedings, Amazon.com litigation",
         "kind": "filing"
       },
-      "verified_by_qa": true
+      "verified_by_qa": false
     },
     {
       "id": "F016",
@@ -370,7 +370,7 @@
     },
     {
       "id": "F026",
-      "claim": "Net sales were $11,038 million in fiscal 1997 and $11,100 million in fiscal 2004: essentially flat for seven years.",
+      "claim": "Net sales were $11,038 million in fiscal 1997 and $11,100 million in fiscal 2004: about the same seven years later.",
       "value": "11038 / 11100",
       "unit": "USD millions",
       "period": "FY1997, FY2004",
@@ -384,7 +384,7 @@
         "title": "Toys \"R\" Us, Inc. Form 10-K for fiscal 2005 (filed 2006)",
         "url": "https://www.sec.gov/Archives/edgar/data/0001005414/000119312506093096/d10k.htm"
       },
-      "verified_by_qa": true
+      "verified_by_qa": false
     },
     {
       "id": "F027",
@@ -416,7 +416,7 @@
         "title": "Southeast Missourian business memo (Apr 12, 1999), citing NPD Group",
         "url": "https://www.semissourian.com/business/business-memo-new-toy-sales-leader-2745739"
       },
-      "verified_by_qa": false
+      "verified_by_qa": true
     },
     {
       "id": "F029",
@@ -466,7 +466,7 @@
     },
     {
       "id": "F032",
-      "claim": "In November 2004 the CEO described the company as 'maintaining an exceptionally strong balance sheet, ample liquidity and significant financial flexibility'.",
+      "claim": "In November 2004 the CEO said: \"Maintaining an exceptionally strong balance sheet, ample liquidity and significant financial flexibility continue to be\" priorities for the company.",
       "value": "quote",
       "unit": "text",
       "period": "Nov 22, 2004",
@@ -476,7 +476,7 @@
         "locator": "CEO quote, third-quarter results",
         "kind": "filing"
       },
-      "verified_by_qa": true
+      "verified_by_qa": false
     },
     {
       "id": "F033",
@@ -505,8 +505,8 @@
         "kind": "news"
       },
       "second_source": {
-        "title": "Yahoo News, 'Charles Lazarus, Founder of Toys R Us, Dies at 94' (Mar 2018)",
-        "url": "https://news.yahoo.com/charles-lazarus-founder-toys-r-190417114.html"
+        "title": "Gale, Business Leader Profiles for Students: Charles Lazarus (encyclopedia.com)",
+        "url": "https://www.encyclopedia.com/education/economics-magazines/lazarus-charles"
       },
       "verified_by_qa": false
     },
@@ -519,7 +519,7 @@
       "source": {
         "title": "Toys \"R\" Us, Inc. Form S-1 Registration Statement (filed May 27, 2010)",
         "url": "https://www.sec.gov/Archives/edgar/data/0001005414/000095013010000277/ds1.htm",
-        "locator": "Fee table; The Offering, Use of proceeds; Selected financial data",
+        "locator": "Fee table; Prospectus summary, The Offering (Use of proceeds); Summary Historical Financial and Other Data",
         "kind": "filing"
       },
       "verified_by_qa": true
@@ -529,7 +529,7 @@
       "claim": "On March 29, 2013, almost three years after filing, Toys \"R\" Us withdrew its IPO registration.",
       "value": "2013-03-29",
       "unit": "date",
-      "period": "2011-2013",
+      "period": "May 2010 - Mar 2013",
       "source": {
         "title": "Fortune, 'Toys R Us cancels IPO' (Mar 29, 2013)",
         "url": "https://fortune.com/2013/03/29/toys-r-us-cancels-ipo/",
@@ -540,7 +540,7 @@
         "title": "The Toy Book, 'Toys R Us Withdraws Proposal for IPO' (2013)",
         "url": "https://toybook.com/toys-r-us-withdraws-proposal-for-ipo"
       },
-      "verified_by_qa": false
+      "verified_by_qa": true
     },
     {
       "id": "F037",
@@ -555,10 +555,10 @@
         "kind": "filing"
       },
       "second_source": {
-        "title": "AP via ABC News, 'Amazon to pay Toys R Us $51M to settle suit' (Jun 2009); Courthouse News (Jun 2009)",
-        "url": "https://abcnews.go.com/Technology/story?id=7830608"
+        "title": "Courthouse News, 'Amazon to Pay $51M to Settle Toys R Us Dispute' (Jun 2009); also NBC News (Mar 2006)",
+        "url": "https://courthousenews.com/amazon-to-pay-51m-to-settle-toys-r-us-dispute/"
       },
-      "verified_by_qa": false
+      "verified_by_qa": true
     }
   ]
 }
