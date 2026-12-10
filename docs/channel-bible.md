@@ -160,3 +160,19 @@ The owner chose concept B "Monogram" (R&R over a rise-and-fall bar row) over the
   - 7 chapters.
 - Niche warning: searches for Iomega and Kmart show many clone AI channels copying that title template with 0-600 views. Copying the format fails; script quality and specificity win.
 - Do not reuse its signature phrases (for example "Same decade. Opposite mistake."; the "every number was still going up" line). Patterns 2 and 7 above quote them, as references only.
+
+## Inspiration channels: full-channel data (2026-12-11, metadata of about 300 videos, captions blocked by YouTube rate limits)
+| Channel | Subs | Format | Typical views | What it proves |
+| --- | --- | --- | --- | --- |
+| JunkBondInvestor | 80.3K | 11-18 min, finance angle, current brands, newsletter business | median about 62K over the last 45; many 400K-1.6M | **Closest model for us.** Title formula: "Brand: How [specific $ thing] [verb] a $XB [empire]". Its Toys R Us video: 32K. |
+| The Fatal Board | 25.4K | Started at 9-10 min, now about 60 min, about 6 uploads a week | median about 14K; hits 100-470K | Script craft wins. Volume and 1-hour videos farm watch time, but the median per video is low. Its retail topics did poorly (Sears 3.7K, Circuit City 1.6K). |
+| Silent Collapse | 7.5K | 43-79 min retail collapses | median about 2.1K; hits 100-190K | Long AI retail docs mostly fail. **Its 66-min Toys R Us got 2,000 views.** |
+| Clone channels (Empires Dossier, Profit Outlook, Red Ink, City Timelines…) | tiny | template titles | 0-600 | Copying a format without quality fails. |
+
+### Verdict: ours compared with theirs
+- **Research and accuracy:** ours is stronger than all of them (two-source facts, primary filings, an independent QA gate).
+- **Script structure:** after the v3.3 edits it matches The Fatal Board's best practices: a concrete cold open, a sensory line, an early subscribe ask tied to memory, a fairness line, and a specific comment question.
+- **Packaging:** the old title repeated a common angle. It is replaced by the unique-number title. Backup formula (JunkBondInvestor style): "Toys R Us: How a $457M Interest Bill Broke an $11B Toy Giant".
+- **Length:** 12-18 min is where the strongest comparable channel (JunkBondInvestor) wins. Episode 001 at about 16 min fits. We do not copy the 60-minute volume model.
+- **Unproven on our side:** production polish (voice and visuals) and consistency over time. These are the real risks now.
+- **Visual style:** keep the in-video illustrations stylised. If any photoreal AI image of a real place or event is used, turn on YouTube's altered or synthetic content disclosure.
