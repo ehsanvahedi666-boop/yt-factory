@@ -1,3 +1,159 @@
+# QA gate 1, script v3.3 + description v2 (2026-12-11)
+
+Result: **FAIL**
+
+- QA agent: independent (did not write the script or the description). This check covers only the v3.3 changes (`diff /tmp/script_v32.md script.md`), the new title, and `description_draft.md` v2.
+- Inputs: `CLAUDE.md`; `docs/channel-bible.md` (wording rules, title rule, competitor teardowns); the v3.2 QA section; `script.md` v3.3; `fact_sheet.json` (37 facts, all `verified_by_qa`; no flag was changed); `description_draft.md` v2.
+- `python3 pipeline/validate.py episodes/001-toys-r-us`: **OK**.
+- **Why it fails:** six small wording or annotation fixes, listed below. The facts, the arithmetic and the chapters all hold.
+  - The new title's "Made $460 Million" breaks the wording rule. The same year the company reported a net loss.
+  - One sentence in Scene 09 was left orphaned when the subscribe ask moved out of it.
+  - Two new lines overstate the case.
+  - Two new derived durations carry no fact tags.
+  - The promise-timing claim in the script header no longer matches the longer cold open.
+- QA did not edit `script.md`, `description_draft.md` or `fact_sheet.json`.
+
+## Issues (required)
+
+1. **Title** (script line 3; description line 3).
+   - Quote: "Toys R Us Made $460 Million. Its Interest Bill Was $457 Million."
+   - Problem:
+     - $460M is operating earnings (F006). Without a qualifier, "made $460 million" reads as profit or as revenue, and both readings are wrong.
+       - That year the company reported a **net loss of $36M** (F008).
+       - Its sales were $11.5B (F005).
+     - The script's own line is correctly qualified: "made four hundred and sixty million dollars in operating profit". The title drops the qualifier, so the packaging promises something the video then has to correct.
+     - "Interest Bill Was $457 Million" is fine. It follows the wording rule ("interest bill" means interest expense, and the title does not say "paid").
+     - The title makes no single-cause "killed" or "mistake" claim, so the bible's title rule is met.
+   - Required fix: replace the title in both files with **"Toys R Us Made a $460M Operating Profit. Its Interest Bill Was $457M."** (69 characters).
+     - A shorter alternative if truncation matters: "Toys R Us: $460M Operating Profit, $457M Interest Bill" (54 characters).
+     - Both are well under YouTube's 100-character limit.
+     - The full recommended title (69 characters) fits a two-line mobile title. The shorter one keeps both numbers within the first 40 characters.
+
+2. **Scene 01, promise timing** (script line 4 and the Scene 01 visual).
+   - Quote (header): "$4.9B is paid off in the first 15 seconds, and the title's $460M / $457M in the first 25."
+   - Problem: QA measured the narration in Python at 145 wpm, from fact-tag-free text with a 0.4 s pause per sentence.
+     - The new 25-word cold-open sentence pushes the numbers back:
+
+       | Number | Word position | Spoken at |
+       | --- | --- | --- |
+       | "four point nine billion dollars" | word 39-40 | about **0:16-0:17** |
+       | "$460 million" | about word 63 | about **0:26-0:27** |
+       | "$457 million" | about word 80 | about **0:33-0:35** |
+
+     - The bible's thumbnail rule (pay off within 30 s) is still met for $4.9B. The header's 15 s and 25 s claims are not, and the title's $457M is spoken after 30 s.
+     - Trimming words cannot fix this. Removing "let it" and merging the F006/F007 sentences gains only about 1-2 s.
+   - Required fix:
+     - Make the visual carry the promise. Add to the Scene 01 visual: "$4.9B lands on screen at the start of sentence 2 (about 0:10). Both bars, with their $460M and $457M labels, are fully on screen by 'Here's what that debt did.' (about 0:19-0:20)."
+     - Correct the header to: "Promise rule: $4.9B on screen by about 0:10 (spoken about 0:16); $460M / $457M on screen by about 0:20 (spoken about 0:26 / 0:34). Gate 2 checks this against the real audio."
+
+3. **Scene 01, "six months earlier".**
+   - Quote: "At its bankruptcy filing six months earlier, it carried about four point nine billion dollars of debt [F017]."
+   - Problem:
+     - The filing was on Sep 18, 2017 (F017) and the motion on Mar 15, 2018 (F018): **178 days, 5.85 months**. "Six months" is a fair rounding, but it is stated as exact.
+     - It is a derived figure with no arithmetic tag (CLAUDE.md rule 1).
+     - The F017 figure itself is correct.
+   - Required fix: "At its bankruptcy filing, almost six months earlier, it carried about four point nine billion dollars of debt [F017]. (Our arithmetic from [F017] and [F018].)"
+     - "About six months earlier" is also acceptable.
+
+4. **Scene 04, closing line.**
+   - Quote: "Because the decision that changed everything for Toys "R" Us hasn't happened yet in this story."
+   - Problem:
+     - "Changed everything" is a single-cause overstatement. It cuts against the script's own lesson in Scene 12 ("both at once") and against Scenes 04, 09 and 10, which make Wal-Mart, falling sales and the Amazon deal part of the story.
+     - The "decision" is the board's sale to named buyers (KKR, Bain, Vornado). The bible's rule against single-cause claims about named parties applies in spirit.
+     - The line is also a near-paraphrase of The Fatal Board's signature line ("the decision that killed it has not happened yet", bible teardown). The bible says not to reuse its signature phrases.
+   - Required fix: "Because the biggest decision in this story hasn't happened yet."
+     - Acceptable alternative: "Because the deal that would triple its interest bill hasn't happened yet." This is supported by F020 in Scene 05 (130 to 394, ×3.03).
+   - The subscribe ask itself passes. It is tied to a memory ("If you remember walking down those aisles"), it is neutral, and it lands at about 4:36, roughly 28-29% of runtime.
+
+5. **Scene 05, fairness paragraph.**
+   - Quote: "In one, a struggling chain got twelve more years under new owners. In the other, the debt took the money it needed to change."
+   - Problem:
+     - "The debt took the money it needed to change" is absolute. The company kept investing: $252M of capital expenditure in FY2016 (F009). QA already softened the same idea in Scene 10 to "took much of the money" (v3 fix 7). The new line brings back the stronger form.
+     - "Twelve more years" is a derived figure with no fact tag (CLAUDE.md rule 1).
+       - Jul 21, 2005 (F003) to the filing on Sep 18, 2017 (F017) is **12.16 years**.
+       - To the motion on Mar 15, 2018 (F018) it is **12.65 years**.
+       - "Twelve more years" is accurate either way.
+   - Required fix: "In one, a struggling chain got twelve more years under new owners. (Our arithmetic from [F003] and [F017].) In the other, the debt took much of the money it needed to change."
+   - The rest of the paragraph passes:
+     - It names no party and attributes no motive.
+     - "This video can't judge anyone's motives. It can show the cost, from the company's own filings." is legally neutral and accurate: the cost figures F020, F013, F007 and F009 all come from filings.
+
+6. **Scene 09, orphaned "Because".**
+   - Quote: "It has to borrow again, from lenders who can read the same numbers you've just seen. Because the strangest part of this story is that Toys "R" Us and Amazon were once partners."
+   - Problem: in v3.2 the "Because" answered the subscribe ask ("...subscribe. ... Because the strangest part..."). With the ask moved to Scene 04, it now reads as if lenders refused because of the Amazon partnership, which is a non sequitur.
+   - Required fix: "And the strangest part of this story is that Toys "R" Us and Amazon were once partners."
+
+## Other checked items
+
+- **Scene 01, first sentence (F018): pass.** The motion asked to "liquidate the existing inventory in all of the Debtors' 735 remaining U.S. stores". At that date, all of its American stores were those 735, so "close all seven hundred and thirty-five of its American stores" is accurate. The order (March 2018, then back to the filing) is clear.
+- **Scene 03, "Picture it" line: acceptable.**
+  - The line is openly framed as imagination ("Picture it").
+  - It makes no factual claim beyond the supermarket-style toy store (F023).
+  - It gives no date, store, place or number. Automatic doors and Saturday shopping are generic scene-setting, not claims about the company.
+  - See advisory a for one optional wording change.
+- **Scene 12, comment question: pass.** It is specific and memory-based ("Which Toys "R" Us was yours? Tell us the city, and the last thing you bought there."). The second ask is hedged ("we might pull its numbers next"). There is no factual claim and nothing aimed at named parties.
+- **Description v2: pass, apart from the title (issue 1).**
+  - Every number and claim is supported:
+
+    | Claim | Facts |
+    | --- | --- |
+    | $460M operating profit, $457M interest bill | F006, F007 |
+    | 99 cents | arithmetic, 457/460 = 0.9935 |
+    | "last full year before bankruptcy" | FY2016 ended Jan 28, 2017; filing Sep 2017 |
+    | 1948 baby furniture store | F022 |
+    | backward R in 1957 | F023 |
+    | Wal-Mart passed it in toy sales | F028 |
+    | $130M to $394M in a year | F020 |
+    | offering meant to pay down debt, never happened | F035, F036 |
+    | ten-year Amazon deal ended in court | F037, F015 |
+    | chapter titles: 735 stores, $4.9B | F018, F017 |
+
+  - The "2005 buyout that took the interest bill from $130M to $394M" matches the company's own attribution ("primarily" the merger borrowings, F020).
+  - "Everyone says Amazon killed..." is followed at once by "a more complicated story", so it reads as stating the myth, not repeating it as fact.
+  - **No unsupported claim was found.**
+  - **Chapters:** all 12 match the scene timestamps in `script.md` exactly. The first is at 0:00, there are at least 3, and each is longer than 10 s.
+  - **Sources:** every `source` and `second_source` URL of the 36 cited facts appears in the list. Every listed URL belongs to a fact. F031, which is not cited, adds no extra URL.
+  - **Length:** 4,225 characters inside the code block (limit 5,000).
+  - The AI-narration and AI-tools disclosure and the no-advice line are present.
+
+## Arithmetic (recomputed in Python, 2026-12-11)
+
+| Claim | Recomputed | Result |
+| --- | --- | --- |
+| 99 cents (S01) | 457 / 460 = 0.9935 | OK |
+| $3M gap (S01 visual) | 460 − 457 = 3 | OK |
+| "six months earlier" (S01, new) | Sep 18, 2017 → Mar 15, 2018 = 178 days = 5.85 months | OK as "almost/about six" (issue 3) |
+| 581 → 710 stores (S03) | +129 (+22.2%) | OK |
+| share crossing (S04) | Wal-Mart 16.3 → 17.4; TRU 18.3 → 16.8 | OK |
+| about the same sales, 7 years (S04) | 11,038 → 11,100 = +0.56%; 2004 − 1997 = 7 | OK |
+| interest jump (S05) | 394 / 130 = 3.03×; +264 | OK |
+| "twelve more years" (S05, new) | Jul 21, 2005 → Sep 18, 2017 = 12.16 years; → Mar 15, 2018 = 12.65 years | OK (issue 5: add tag) |
+| most of the debt would have stayed (S06) | 800 / 5,034 = 15.9%, so 84.1% remains | OK |
+| almost three years (S06) | 1,037 days = 2.84 years | OK |
+| about $2.8B over six years (S07) | 442 + 480 + 524 + 451 + 429 + 457 = 2,783 | OK |
+| almost twice (S07) | 457 / 252 = 1.81× | OK |
+| the model (S07) | 457 − 130 = 327; 252 + 327 = 579; 579 / 252 = 2.30× | OK |
+| −6.6% (S08) | (12,361 − 11,540) / 12,361 = 6.64% | OK |
+| 1,691 stores (S08) | 879 + 812 = 1,691 | OK |
+| about $4.8B; more than $2B (S09) | 4,642 + 119 = 4,761; 2,148 | OK |
+| five years apart (S10) | 2005 − 2000 = 5 | OK |
+
+## Advisory (not blocking)
+
+a. **Scene 03.** "aisle after aisle of nothing but toys" → "aisle after aisle of toys". The stores also sold baby products (F021), so "nothing but" is an avoidable absolute. If the line gets its own picture, keep it in the fixed illustration style. A photoreal AI store image means the altered-content disclosure must be on.
+b. **Scene 05.** "a struggling chain" → "a chain under pressure". That matches Scene 04's own wording, and it sits better beside FY2004 net earnings of $252M (F031) and the CEO's "exceptionally strong balance sheet" quote in the same scene.
+c. **Scene 01 visual.** Counter caption "735 U.S. stores" → "735 remaining U.S. stores". This matches F018 and Scene 11, and it avoids an apparent clash with the 879 shown in Scenes 08 and 11.
+d. **Runtime and header.**
+   - v3.3 narration is 2,123 words without fact tags or arithmetic lines (2,164 if hyphenated numbers are split). At 145 wpm that is about 14.6-14.9 minutes spoken, or about **16.1-16.4 minutes** with the header's 1.5 minutes of chart pauses. The last scene starts at 15:06 and its narration runs to about 16:09.
+   - The header still says "about 1,970 narration words" and "15 to 15.5 minutes". Update it.
+   - Scene 07 now has only about 3.6 s of chart time beyond its narration, for six bars, a stack and the model bar, so it will probably run long.
+   - Chapters must be re-timed from the real audio at gate 2 (the description already says "finalise after QA gate 2").
+e. **Schedule promises.** "Every week" (S04) and "Next week: Bed Bath and Beyond" (S12): the owner confirms the cadence and episode 002's release before publishing (carried over).
+f. **Backup title** ("Amazon Didn't Kill Toys R Us Alone. This Number Did the Rest.", 61 characters) is unchanged. It uses the bible's allowed "not just X" form, but the bible's own teardown notes that this angle is already common.
+g. **Scene 12.** Consider pinning a first comment that answers the question with the episode's own number, so the ask is modelled.
+
+---
+
 # QA gate 1, script v3.2 final check (2026-12-10)
 
 Result: **PASS**

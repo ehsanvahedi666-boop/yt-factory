@@ -1,8 +1,8 @@
-# Script: 001-toys-r-us (v3.3, competitor-review edits 2026-12-11; needs QA re-check)
+# Script: 001-toys-r-us (v3.4, QA v3.3 fixes applied 2026-12-11; needs final QA check)
 
-Title: Toys R Us Made $460 Million. Its Interest Bill Was $457 Million. (2026-12-11, chosen after the competitor review: the "not Amazon, the buyout" angle is already common; backup title: Amazon Didn't Kill Toys R Us Alone. This Number Did the Rest.)
-Thumbnail: "$4.9B IN DEBT" over a closing store. Promise rule: $4.9B is paid off in the first 15 seconds, and the title's $460M / $457M in the first 25.
-Target length: about 15 to 15.5 minutes (about 1,970 narration words at 145 wpm, plus about 1.5 minutes of chart pauses). Owner rule: never pad to reach a length.
+Title: Toys R Us: $460M Operating Profit. $457M Interest Bill. (2026-12-11, QA-fixed wording; chosen after the competitor review: the "not Amazon, the buyout" angle is already common; backup title: Amazon Didn't Kill Toys R Us Alone. This Number Did the Rest.)
+Thumbnail: "$4.9B IN DEBT" over a closing store. Promise rule: $4.9B on screen by about 0:10 (spoken about 0:16); $460M / $457M on screen by about 0:20 (spoken about 0:26 / 0:34). Gate 2 checks this against the real audio.
+Target length: about 16 minutes (about 2121 narration words at 145 wpm, plus about 1.5 minutes of chart pauses). Owner rule: never pad to reach a length.
 Narrator: AI voice "Brian". Editor: Ehsan. No raven in this episode.
 
 Every number carries its fact id in square brackets. Numbers marked "our arithmetic" are
@@ -16,11 +16,11 @@ scene 05 extended with the 2004 strategic review, scene 03 of v2 moved to scene 
 
 - **Narration:**
   In March 2018, Toys "R" Us asked a court to let it close all seven hundred and thirty-five of its American stores [F018].
-  At its bankruptcy filing six months earlier, it carried about four point nine billion dollars of debt [F017].
+  At its bankruptcy filing, almost six months earlier, it carried about four point nine billion dollars of debt [F017]. (Our arithmetic from [F017] and [F018].)
   Here's what that debt did. In its last full year before bankruptcy, the business made four hundred and sixty million dollars in operating profit [F006]. That same year, its interest bill came to four hundred and fifty-seven million [F007].
   Its interest expense equalled ninety-nine cents of every dollar it earned from operations. (Our arithmetic from [F006] and [F007].)
   Everyone says Amazon killed Toys "R" Us. Amazon hurt it. But this is the number that made the wound fatal.
-- **Visual:** cold open on a dark store front (thumbnail continuity); a counter ticks to "735 U.S. stores" with the caption "Wind-down motion · Mar 15, 2018", then the "$4.9B" figure lands over it, source line "CNBC, Sept 18, 2017". Then two bars grow side by side: cream "Operating earnings $460M", amber "Interest expense $457M". An amber marker shows the $3M gap. Source line: "Toys "R" Us 10-K, fiscal year ended Jan 28, 2017."
+- **Visual:** cold open on a dark store front (thumbnail continuity); a counter ticks to "735 remaining U.S. stores" with the caption "Wind-down motion · Mar 15, 2018"; "$4.9B" lands on screen at the start of sentence 2 (about 0:10), source line "CNBC, Sept 18, 2017". Both bars, with their $460M and $457M labels, are fully on screen by "Here's what that debt did." (about 0:19-0:20). Then two bars grow side by side: cream "Operating earnings $460M", amber "Interest expense $457M". An amber marker shows the $3M gap. Source line: "Toys "R" Us 10-K, fiscal year ended Jan 28, 2017."
 - **Facts:** F018, F017, F006, F007
 
 ## Scene 02 (0:57) Thesis and open loop
@@ -41,7 +41,7 @@ scene 05 extended with the 2004 strategic review, scene 03 of v2 moved to scene 
   In 1957, he went further. He laid out a toy store like a supermarket, and gave it a new name, with the R written backwards: Toys "R" Us [F023].
   The formula travelled. The 1980s were the company's great expansion. In 1984 it opened its first stores outside the United States, in Canada and Singapore [F024].
   At home, it kept building. In early 1994 it ran five hundred and eighty-one American toy stores. By early 2000, seven hundred and ten [F025].
-  Picture it: a Saturday morning, the doors slide open, and in front of you there's aisle after aisle of nothing but toys.
+  Picture it: a Saturday morning, the doors slide open, and in front of you there's aisle after aisle of toys.
   For a generation of kids, it wasn't a shop. It was the destination.
   But by the time it reached that peak, the ground under it had already started to move.
 - **Visual:** illustrations in the channel's fixed style (not photoreal, no period-photo look, and no person who looks like Charles Lazarus or any real person): a 1948 corner shop, then a 1957 "supermarket" toy aisle with the backward R. A world map lights up Canada and Singapore (1984). A line chart of U.S. store count, 581 (FY1993) rising to 710 (FY1999), the peak marked in amber. Source: "Toys "R" Us 2002 Annual Report, ten-year summary".
@@ -59,9 +59,9 @@ scene 05 extended with the 2004 strategic review, scene 03 of v2 moved to scene 
   The company started cutting. In late 2003 it announced it would close all one hundred and forty-six of its stand-alone Kids "R" Us stores, and thirty-six Imaginarium stores [F029].
   This is a company under pressure. But notice what's missing: so far, debt isn't the story.
   If you remember walking down those aisles, subscribe. Every week we take one company everyone thinks they understand and check it against its own numbers.
-  Because the decision that changed everything for Toys "R" Us hasn't happened yet in this story.
+  Because the deal that would triple its interest bill hasn't happened yet. (Our arithmetic from [F020].)
 - **Visual:** a discount store front illustration with a red "TOYS" banner pulling arrows of shoppers away from a Toys "R" Us store. Market-share bars for 1997 and 1998 (TRU 18.3% → 16.8%; Wal-Mart 16.3% → 17.4%), the crossing point marked in amber, source "NPD Group via AP, 1999". Two net-sales points only, FY1997 $11.0B and FY2004 $11.1B, joined by a dashed line labelled "7 years later" (no in-between years drawn). A row of 146 small store icons fading out: "Kids "R" Us closed, 2003-04".
-- **Facts:** F033, F028, F027, F026, F029
+- **Facts:** F033, F028, F027, F026, F029, F020
 
 ## Scene 05 (4:59) The fork in the road: 2004-2005
 
@@ -74,7 +74,7 @@ scene 05 extended with the 2004 strategic review, scene 03 of v2 moved to scene 
   Here's the part that matters. A deal like this is called a leveraged buyout. The buyers put in some money of their own, and borrow much of the rest. And the borrowing doesn't stay with the buyers. It is placed on the company they bought.
   A 2005 company filing put it plainly: because of how the deal would be financed, Toys "R" Us would increase substantially the amount of its debt [F004].
   You can see it in the next year's numbers. Interest expense went from one hundred and thirty million dollars in fiscal 2004 to three hundred and ninety-four million in fiscal 2005 [F020]. The company itself put the jump down mainly to the borrowing for the merger [F020].
-  There are two fair ways to read this deal. In one, a struggling chain got twelve more years under new owners. In the other, the debt took the money it needed to change. This video can't judge anyone's motives. It can show the cost, from the company's own filings.
+  There are two fair ways to read this deal. In one, a chain under pressure got twelve more years under new owners. (Our arithmetic from [F003] and [F017].) In the other, the debt took much of the money it needed to change. This video can't judge anyone's motives. It can show the cost, from the company's own filings.
 - **Visual:** a calendar page "Aug 11, 2004 · Strategic review", then the CEO quote as a typed card showing the full sentence, ending "among Toys "R" Us Inc.'s highest priorities" (text only, no photo of the person), source "Form 8-K, Nov 2004". Card: "FY2004 · interest expense $130M". Illustration of a storefront with two coin stacks, "Buyers' money" and "Borrowed", drawn without implied scale; the borrowed stack slides onto the store. Card: "$26.75 per share · $6.6B · closed July 21, 2005", source "Form 8-K, 2005". Then two bars: interest expense FY2004 $130M, FY2005 $394M.
 - **Facts:** F030, F032, F020, F001, F002, F003, F004
 
@@ -124,7 +124,7 @@ scene 05 extended with the 2004 strategic review, scene 03 of v2 moved to scene 
   What matched the profit, almost dollar for dollar, was the interest bill [F007].
   And there's a second number that turned a slow problem into an emergency. In early 2017, Toys "R" Us had about four point eight billion dollars of long-term debt [F010]. More than two billion of it was due to be repaid in fiscal 2018 and 2019 [F011].
   A company whose interest bill matches its operating profit can't save up two billion dollars. It has to borrow again, from lenders who can read the same numbers you've just seen.
-  Because the strangest part of this story is that Toys "R" Us and Amazon were once partners.
+  And the strangest part of this story is that Toys "R" Us and Amazon were once partners.
 - **Visual:** signature "myth vs number" segment with its own sound cue. Left card "MYTH: Amazon killed it"; right, operating earnings rising $191M → $378M → $460M (FY2014–FY2016), then the amber interest bar slides in beside the last one. Debt card: "Long-term debt $4.76B (Jan 2017) · $2.15B due FY2018–2019", source "10-K FY2016". The 2000 marker pulses again.
 - **Facts:** F005, F006, F007, F010, F011
 

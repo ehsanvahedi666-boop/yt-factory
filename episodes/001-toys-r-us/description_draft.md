@@ -1,6 +1,6 @@
 # Description draft: 001-toys-r-us (v2, 2026-12-11; finalise after QA gate 2)
 
-**Title:** Toys R Us Made $460 Million. Its Interest Bill Was $457 Million.
+**Title:** Toys R Us: $460M Operating Profit. $457M Interest Bill.
 **Backup title** (swap in if CTR is weak after 48-72 hours): Amazon Didn't Kill Toys R Us Alone. This Number Did the Rest.
 Format follows the best breakouts in this niche: a narrative summary, chapters, a full source list, a specific comment question, and a disclaimer. Keep it under 5,000 characters.
 
