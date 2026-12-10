@@ -136,3 +136,27 @@ The owner chose concept B "Monogram" (R&R over a rise-and-fall bar row) over the
 - The Infographics Show, "The Scam That Killed Toys 'R' Us" (Sep 2025, 18:03, 696K views). Full 2D cartoon animation. Nostalgic sensory cold open, then a question by 0:17. A one-line cliffhanger ends every section. Covers the buyout, Walmart in 1998 and the Amazon lawsuit. About 7 minutes drift into toy-market history (padding), and it has factual slips (calls Bain "venture capital").
 - American Remains, "Toys R Us Didn't Die From Amazon — It Died From a Buyout" (Nov 2026, 8:51): 236 views. The "not Amazon, the buyout" framing is already common.
 - Implication: our edge is not the thesis. It is the 99-cents number ($460M vs $457M), the failed 2010-13 IPO, the 2004 "exceptionally strong balance sheet" quote, primary documents on screen, and the labelled counterfactual. Packaging should lead with those.
+
+## Teardown: the AI breakout "The Fatal Board", Iomega (2026-12-11; transcript and frames in Chrome)
+- Video: "The Tragic End of Iomega: The $7 Billion Zip Drive Giant That Ruled PC Storage Then Destroyed Itself" (Aug 2026, 9:50, 374K views, 6.8K likes; channel 25.4K subs). The channel now uploads about 3-4 videos a week, mostly about 60 minutes each; views range from 5K to 233K; it runs sponsor videos.
+- Script craft (the real edge):
+  - Cold open on an object, an exact price and a date, plus a sensory contrast.
+  - A scale jump by 0:14.
+  - The key person is introduced by a paradox.
+  - The open loop is stated by 0:30.
+  - Short declarative sentences, a sourced number in nearly every line, and today's-money conversions.
+  - A "Picture it…" sensory scene at 2:25.
+  - Re-hook lines ("Here's the crack", "That should have been the end of the story, but…").
+  - A subscribe ask tied to a memory at 3:29, at about a third of the runtime, followed straight away by "the decision that killed it has not happened yet".
+  - A "two ways to read it" fairness line, and a myth-bust settled by figures.
+  - The ending ties the story to the viewer's present, asks a very specific comment question, and closes on a bridge plus an end-screen card.
+- Visuals: calm, not flashy.
+  - Photoreal AI period scenes with one small callout label.
+  - Paper document cards with one highlighted phrase.
+  - Product photos on black with a plain caption.
+- Packaging:
+  - Title = emotion + brand + big number + arc.
+  - Long narrative description, a full linked source list and a disclaimer.
+  - 7 chapters.
+- Niche warning: searches for Iomega and Kmart show many clone AI channels copying that title template with 0-600 views. Copying the format fails; script quality and specificity win.
+- Do not reuse its signature phrases (for example "Same decade. Opposite mistake."; the "every number was still going up" line). Patterns 2 and 7 above quote them, as references only.
