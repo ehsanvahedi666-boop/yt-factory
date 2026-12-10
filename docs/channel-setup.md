@@ -52,3 +52,11 @@ Education only, not investment advice.
 ```
 
 - **Altered or synthetic content:** decided per video by the QA gate. Turn it on whenever a video contains realistic AI-generated people, places or events.
+
+## Applied 2026-12-10 (day)
+
+- Country of residence: Austria. Keywords: the 10 above. Audience: not made for kids.
+- Upload defaults: description template (with "Edited by Ehsan."), category Education, video language English, title and description language English.
+- Playlists created (public, empty until videos are added): "Rise & Fall: How Famous Companies Collapsed", "How They Make Money: Business Models Explained".
+- Not yet: phone verification (owner) for intermediate features (custom thumbnails, videos over 15 minutes); home tab sections and trailer (after the first video).
+- Studio note: Chrome auto-translates Studio into Persian, so some fields show stale text after a change. Check values with the DOM (aria-selected), not the visible label. Open Studio with ?authuser=1; the default Google account in this Chrome is someone else's.
