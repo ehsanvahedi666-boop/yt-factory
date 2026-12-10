@@ -92,3 +92,11 @@ The owner chose concept B "Monogram" (R&R over a rise-and-fall bar row) over the
 - Topics: nostalgic American brands that collapsed (Kmart, Fry's, Quiznos, Blockbuster, CompUSA, hhgregg and A&P all broke out in 2026). Our edge is the one number that breaks the myth, from primary filings.
 - Not for us: 45–70 minute "sleep documentary" episodes (they need 3–5 times the research per episode) and list videos ("10 CEOs who...") as the main format; lists may be used later as Shorts compilations.
 - Cadence: one flagship every Thursday at 14:00 ET, plus 3 native 9:16 Shorts (Sat/Mon/Wed) with a Related Video link to the flagship.
+
+## Innovation decisions and discipline rule (owner, 2026-12-10)
+
+- Owner's rule: no excitement-driven additions. Video 1 stays simple and focused on core quality.
+- Chosen: "World edition", YouTube's free auto-dubbing. It is turned on only once the core video is approved, tested on one video first, and kept only if watch time from other languages rises without hurting English retention.
+- Chosen for later: "Open ledger", an interactive sources page where each number links to its filing. Not before video 5.
+- Not chosen: the "death certificate" end card.
+- Any new idea waits for data from the first 5 videos and is tested one change at a time.
