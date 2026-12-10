@@ -1,0 +1,17 @@
+{
+  "title": "Interest expense, every year",
+  "subtitle": "Toys \"R\" Us, USD millions, fiscal years",
+  "source": "Source: Toys \"R\" Us 10-K FY2015 (Exhibit 12) and FY2016",
+  "facts": ["F013", "F007"],
+  "columns": [
+    {"label": "FY2011", "value": 442},
+    {"label": "FY2012", "value": 480, "note": "53 weeks"},
+    {"label": "FY2013", "value": 524},
+    {"label": "FY2014", "value": 451},
+    {"label": "FY2015", "value": 429},
+    {"label": "FY2016", "value": 457}
+  ],
+  "max": 600,
+  "seconds": 9,
+  "total": {"at": 4.6, "label": "≈ $2.8B"}
+}

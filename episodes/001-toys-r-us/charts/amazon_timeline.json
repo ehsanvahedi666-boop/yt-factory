@@ -1,0 +1,16 @@
+{
+  "title": "Two decisions, five years apart",
+  "subtitle": "Toys \"R\" Us and Amazon, 2000 to 2009",
+  "source": "Sources: Toys \"R\" Us 10-K FY2005; Form 8-K 2005; Amazon settlement reported June 2009",
+  "facts": ["F014", "F015", "F003", "F016"],
+  "start": 1999,
+  "end": 2010,
+  "seconds": 10,
+  "events": [
+    {"year": 2000, "label": "Alliance with Amazon", "sub": "co-branded online toy store"},
+    {"year": 2004, "label": "Lawsuit filed", "sub": "Toys \"R\" Us sues to exit"},
+    {"year": 2005, "label": "Buyout closes", "sub": "July 21, $6.6B deal", "colour": "amber", "side": "down"},
+    {"year": 2006, "label": "Court ends alliance", "sub": "March 31", "level": 2},
+    {"year": 2009, "label": "$51M settlement", "sub": "Amazon pays to settle", "side": "down"}
+  ]
+}
