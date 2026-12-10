@@ -84,3 +84,11 @@ Starting format: 12–18 minutes, then tested.
 ## Logo change (2026-12-10)
 
 The owner chose concept B "Monogram" (R&R over a rise-and-fall bar row) over the original line-and-peak logo, because it stays readable at small sizes. Live on the channel since 2026-12-10: profile picture `brand/out/variants/b_avatar.png`, banner `b_banner.png`, watermark `b_watermark_150.png` (entire video). Generator: `brand/variants.py`. Concept A files stay in `brand/out/` for reference.
+
+## Format decision (2026-12-10, from vidIQ benchmark)
+
+- Flagship length: 16–20 minutes (episode 001 is extended from 9.5 to about 16). Breakouts from small channels in the last 12 months cluster at 16–22 minutes (GM 19:44 at 105x, Kmart 17:03 at 17x, SmileDirectClub 16:37 at 6.1x, Kmart 21:40 at 8.2x). Company Man (1.8M, faceless) averages about 11.7 minutes at about one video a week.
+- Watch-hour maths: 8,000 hours = 480,000 minutes. At about 40% retention, a 17-minute video earns about 6.8 minutes per view, so the target needs about 70,000 views a year; a 9.5-minute video would need about 120,000.
+- Topics: nostalgic American brands that collapsed (Kmart, Fry's, Quiznos, Blockbuster, CompUSA, hhgregg and A&P all broke out in 2026). Our edge is the one number that breaks the myth, from primary filings.
+- Not for us: 45–70 minute "sleep documentary" episodes (they need 3–5 times the research per episode) and list videos ("10 CEOs who...") as the main format; lists may be used later as Shorts compilations.
+- Cadence: one flagship every Thursday at 14:00 ET, plus 3 native 9:16 Shorts (Sat/Mon/Wed) with a Related Video link to the flagship.
