@@ -2,7 +2,7 @@
 
 - **Company / subject:** Toys "R" Us (U.S. parent, Toys "R" Us, Inc.), 2000–2018
 - **Topic family:** rise-and-fall
-- **Chosen title (owner, 2026-12-10):** Amazon Didn't Kill Toys R Us. This Number Did.
+- **Chosen title (owner, 2026-12-10, revised after QA):** Amazon Didn't Kill Toys R Us Alone. This Number Did the Rest.
 - **Editor credit:** Ehsan
 - **Working title (3 options):**
   1. Toys R Us Made $460 Million. Its Interest Bill Was $457 Million. ($457M is interest expense, not cash paid)

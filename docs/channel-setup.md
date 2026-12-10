@@ -60,3 +60,4 @@ Education only, not investment advice.
 - Playlists created (public, empty until videos are added): "Rise & Fall: How Famous Companies Collapsed", "How They Make Money: Business Models Explained".
 - Not yet: phone verification (owner) for intermediate features (custom thumbnails, videos over 15 minutes); home tab sections and trailer (after the first video).
 - Studio note: Chrome auto-translates Studio into Persian, so some fields show stale text after a change. Check values with the DOM (aria-selected), not the visible label. Open Studio with ?authuser=1; the default Google account in this Chrome is someone else's.
+- Logo B (monogram) published 2026-12-10 (picture, banner, watermark); verified on the public page (`brand/out/channel_live_b.png`).

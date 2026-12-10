@@ -79,3 +79,8 @@ Starting format: 12–18 minutes, then tested.
 ## Names rejected
 
 - "Footnote": an existing channel, "The Footnote", already uses a near-identical sourcing pitch.
+
+
+## Logo change (2026-12-10)
+
+The owner chose concept B "Monogram" (R&R over a rise-and-fall bar row) over the original line-and-peak logo, because it stays readable at small sizes. Live on the channel since 2026-12-10: profile picture `brand/out/variants/b_avatar.png`, banner `b_banner.png`, watermark `b_watermark_150.png` (entire video). Generator: `brand/variants.py`. Concept A files stay in `brand/out/` for reference.

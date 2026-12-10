@@ -1,6 +1,6 @@
 # Description draft: 001-toys-r-us (finalise after QA and the rough cut)
 
-**Title:** pending the owner's choice (see QA report, title options)
+**Title:** Amazon Didn't Kill Toys R Us Alone. This Number Did the Rest. (owner, 2026-12-10; QA-supported, vidIQ score 96)
 
 ```
 In its last full year before bankruptcy, Toys "R" Us made $460 million in operating profit and had a $457 million interest bill. This is the story of the 2005 buyout that more than tripled that bill, the Amazon deal that came before it, and why a business that still made an operating profit ran out of road.

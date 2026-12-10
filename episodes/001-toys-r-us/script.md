@@ -1,6 +1,6 @@
 # Script: 001-toys-r-us (v2, after QA gate 1)
 
-Title: pending the owner's decision (QA fix 8). Chosen earlier: "Amazon Didn't Kill Toys R Us. This Number Did."
+Title: Amazon Didn't Kill Toys R Us Alone. This Number Did the Rest. (owner, 2026-12-10; QA-supported, vidIQ score 96)
 Target length: about 10 minutes (about 1,350 narration words at 145 wpm, plus chart pauses).
 Narrator: AI voice "Brian". Editor: Ehsan.
 
