@@ -128,3 +128,4 @@ The owner chose concept B "Monogram" (R&R over a rise-and-fall bar row) over the
   - Not in the logo, avatar or banner until after 5 videos.
   - Episode 001: no raven anywhere (keeps the baseline clean and simple).
   - Kill rules: if it loses 2 of the first 3 thumbnail tests, it leaves thumbnails. If retention dips at its segment against the seconds before, it leaves the video too.
+- Length decision (owner, 2026-12-10): episode 001 runs about 15-15.5 minutes. Rule from now on: the length follows the sourced story, and we never pad. The 16-20 minute range is a guide, not a target.
