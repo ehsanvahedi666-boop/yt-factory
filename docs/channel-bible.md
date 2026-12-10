@@ -100,3 +100,10 @@ The owner chose concept B "Monogram" (R&R over a rise-and-fall bar row) over the
 - Chosen for later: "Open ledger", an interactive sources page where each number links to its filing. Not before video 5.
 - Not chosen: the "death certificate" end card.
 - Any new idea waits for data from the first 5 videos and is tested one change at a time.
+
+## Thumbnail and signature decisions (2026-12-10)
+
+- Episode 001 thumbnail: owner's AI image "lit store + banners" (main); test variant: the same scene with the store dark (one variable: light). Tested in a dark/light feed mock and at search size; it was the brightest and most saturated of the three, with one clear focal point.
+- Promise rule: the number on the thumbnail must pay off in the first 30 seconds. Episode 001 shows $4.9B (F017), so the hook must open on it before $460M vs $457M. This goes into the script extension and the QA re-run.
+- No misleading symbols: no stock-chart arrows for companies that were private (Toys R Us was private after 2005).
+- Recurring character: not in episode 001. Design one original, non-human character (working idea: a raven "auditor" with a green visor) and test it from episode 2 as a thumbnail A/B variant (with vs without). Keep it only if the data supports it. It never narrates, never gives advice, and never poses as a human expert (YouTube "AI personas on sensitive topics" rule).
