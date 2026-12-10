@@ -1,3 +1,30 @@
+# QA gate 1, script v3.4 final check (2026-12-11)
+
+Result: **PASS**
+
+- QA agent: independent (did not write the script or the description). Narrow check: `diff /tmp/script_v33.md script.md`, the title line in `description_draft.md`, and the six required fixes and advisories a-d of the v3.3 section below.
+- `python3 pipeline/validate.py episodes/001-toys-r-us`: **OK**. QA edited only this file. No `verified_by_qa` flag was changed.
+
+| # | v3.3 item | Result |
+| --- | --- | --- |
+| 1 | Title | **Resolved.** "Toys R Us: $460M Operating Profit. $457M Interest Bill." (55 characters; both numbers inside the first 40) is the same in `script.md` line 3 and `description_draft.md` line 3. $460M is qualified as operating profit (F006, operating earnings), so it can no longer be read as net profit (F008, net loss of $36M) or as sales. $457M is F007, called an "interest bill" with no "paid". It makes no single-cause "killed" or "mistake" claim, so the bible's title rule is met. |
+| 2 | Promise timing | **Resolved.** The header and the Scene 01 visual carry the required wording. Narration is now 2,121 words (recounted, no tags or arithmetic lines). "almost" adds about 0.4 s, which is inside the header's "about" figures. Gate 2 checks them against the real audio. |
+| 3 | "almost six months earlier" | **Resolved.** 178 days = 5.85 months. Tagged "(Our arithmetic from [F017] and [F018].)". |
+| 4 | Scene 04 closing line | **Resolved.** "Because the deal that would triple its interest bill hasn't happened yet." F020: $130M to $394M, ×3.03, and the company put the rise down primarily to the merger borrowings. That is conservative, because FY2005 includes only about six months after the July 2005 close. Scene 05 states the attribution exactly ("mainly"). It no longer reuses The Fatal Board's phrasing: "decision" and "killed" are gone, and the only shared words, "hasn't happened yet", are ordinary English. The line now makes a specific, sourced claim rather than a single-cause claim. F020 was added to the Scene 04 facts line. |
+| 5 | Scene 05 fairness paragraph | **Resolved.** "twelve more years" (12.16 years) is tagged "(Our arithmetic from [F003] and [F017].)". "took much of the money" is used. |
+| 6 | Scene 09 "Because" | **Resolved.** It now reads "And the strangest part...". |
+| a | "nothing but toys" | **Done.** |
+| b | "a chain under pressure" | **Done.** |
+| c | "735 remaining U.S. stores" | **Done.** |
+| d | Runtime header | **Done.** "about 2121 narration words", "about 16 minutes" (2,121 / 145 + 1.5 = 16.1 min). Scene timestamps did not change, so the chapters still match. Re-timing from the real audio and Scene 07's short chart time stay open for gate 2. |
+
+Remaining issues (none blocking):
+- **Scene 05 facts line** does not list F017, which the new arithmetic tag cites. The narration tag is correct and the validator passes. Add F017 to the facts line for consistency with Scene 04.
+- **Scene 01 visual order.** The new sentence says that both bars are fully on screen by about 0:20. The next sentence still begins "Then two bars grow side by side". Production should read this as "the grow animation finishes by about 0:20", not as an animation that starts afterwards. Gate 2 checks this.
+- Advisories e-g of the v3.3 section are carried over unchanged (schedule promises, backup title, pinned comment).
+
+---
+
 # QA gate 1, script v3.3 + description v2 (2026-12-11)
 
 Result: **FAIL**

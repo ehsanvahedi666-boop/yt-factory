@@ -1,4 +1,4 @@
-# Script: 001-toys-r-us (v3.4, QA v3.3 fixes applied 2026-12-11; needs final QA check)
+# Script: 001-toys-r-us (v3.4, QA gate 1 PASS 2026-12-11)
 
 Title: Toys R Us: $460M Operating Profit. $457M Interest Bill. (2026-12-11, QA-fixed wording; chosen after the competitor review: the "not Amazon, the buyout" angle is already common; backup title: Amazon Didn't Kill Toys R Us Alone. This Number Did the Rest.)
 Thumbnail: "$4.9B IN DEBT" over a closing store. Promise rule: $4.9B on screen by about 0:10 (spoken about 0:16); $460M / $457M on screen by about 0:20 (spoken about 0:26 / 0:34). Gate 2 checks this against the real audio.
@@ -76,7 +76,7 @@ scene 05 extended with the 2004 strategic review, scene 03 of v2 moved to scene 
   You can see it in the next year's numbers. Interest expense went from one hundred and thirty million dollars in fiscal 2004 to three hundred and ninety-four million in fiscal 2005 [F020]. The company itself put the jump down mainly to the borrowing for the merger [F020].
   There are two fair ways to read this deal. In one, a chain under pressure got twelve more years under new owners. (Our arithmetic from [F003] and [F017].) In the other, the debt took much of the money it needed to change. This video can't judge anyone's motives. It can show the cost, from the company's own filings.
 - **Visual:** a calendar page "Aug 11, 2004 · Strategic review", then the CEO quote as a typed card showing the full sentence, ending "among Toys "R" Us Inc.'s highest priorities" (text only, no photo of the person), source "Form 8-K, Nov 2004". Card: "FY2004 · interest expense $130M". Illustration of a storefront with two coin stacks, "Buyers' money" and "Borrowed", drawn without implied scale; the borrowed stack slides onto the store. Card: "$26.75 per share · $6.6B · closed July 21, 2005", source "Form 8-K, 2005". Then two bars: interest expense FY2004 $130M, FY2005 $394M.
-- **Facts:** F030, F032, F020, F001, F002, F003, F004
+- **Facts:** F030, F032, F020, F001, F002, F003, F004, F017
 
 ## Scene 06 (7:21) The way out that never opened
 
