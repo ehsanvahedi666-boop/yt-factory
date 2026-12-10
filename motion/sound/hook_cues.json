@@ -1,0 +1,17 @@
+{"seconds": 42.67, "fps": 30, "cues": [
+ {"type": "whoosh", "frame": 14, "gain": 0.45, "dur": 0.6},
+ {"type": "whoosh", "frame": 112, "gain": 0.45, "dur": 0.6, "pan": 0.3},
+ {"type": "tick", "frame": 205, "gain": 0.6},
+ {"type": "tick", "frame": 236, "freq": 3200, "gain": 0.8},
+ {"type": "whoosh", "frame": 320, "lead": 0.25, "gain": 0.8},
+ {"type": "impact", "frame": 326, "gain": 0.45},
+ {"type": "whoosh", "frame": 440, "lead": 0.25, "gain": 0.8, "pan": -0.3},
+ {"type": "whoosh", "frame": 518, "dur": 0.35, "gain": 0.5},
+ {"type": "whoosh", "frame": 630, "lead": 0.25, "gain": 0.8},
+ {"type": "whoosh", "frame": 800, "lead": 0.25, "gain": 0.8, "pan": -0.3},
+ {"type": "whoosh", "frame": 950, "dur": 0.5, "up": false, "gain": 0.7},
+ {"type": "whoosh", "frame": 1080, "lead": 0.25, "gain": 0.8},
+ {"type": "riser", "frame": 1142, "lead": 1.05, "dur": 1.05, "gain": 0.8},
+ {"type": "impact", "frame": 1142, "gain": 1.0},
+ {"type": "chime", "frame": 1212, "gain": 0.8}
+]}
