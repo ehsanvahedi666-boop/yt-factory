@@ -19,3 +19,9 @@ Rule: quality before the date. If a step slips, tell the owner the same day.
 9. Music (YouTube Audio Library) and SRT captions.
 10. QA gate 2 by an independent agent, then fixes.
 11. publish_package.md, then owner approval, then upload.
+
+## Update 2026-12-11: visuals
+- Storyboard v1 done: `episodes/001-toys-r-us/storyboard.md` (about 100 shots, 28 AI still prompts).
+- Style frame rendered and checked: `episodes/001-toys-r-us/visuals/ep001_style_sample.mp4`.
+- Canva test: the quality is good enough for the film, and Canva's terms allow commercial use. But the free AI allowance ran out after 4 images, and each full-size export through the connector also uses that allowance. Not usable for about 34 images per episode.
+- Image source: waiting on the owner. Recommended: a Gemini API key on a paid plan (about $0.04 per image, so about $1.50 per episode), which needs the domain generativelanguage.googleapis.com added to the allowlist. Alternatives: Canva Pro, or the owner makes the images by hand from the prompt list.
