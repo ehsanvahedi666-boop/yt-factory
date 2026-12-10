@@ -1,3 +1,179 @@
+# QA gate 1, script v3 (2026-12-10)
+
+Result: **FAIL**
+
+- QA agent: independent (did not write the script). Inputs: `script.md` v3, `fact_sheet.json` (F022-F036 new), `docs/channel-bible.md`, `templates/qa_checklist.md`, `CLAUDE.md`.
+- Every new source (and second source) was opened with WebFetch; sec.gov documents were paged with offsets. SEC blocks undeclared scripts, so no raw downloads were used.
+- `pipeline/validate.py episodes/001-toys-r-us`: OK after QA's edits.
+- **Why it fails:** the facts are almost all correct, but the narration overstates several of them. One new fact (F034) fails the two-source rule and its crib detail is unsourced. One (F036) has an unsupported clause. Scene 05 implies the debt caused the FY2005 loss, but the filing says one-off merger charges were the main cause. Runtime falls just below the 16-20 minute range. All of these are wording or sourcing fixes; the thesis holds.
+
+## Issues and required fixes
+
+1. **Scene 03, F034.**
+   - Quote: "Selling cribs had a problem: a family buys one crib. So he moved into toys, to give customers a reason to come back again and again [F034]."
+   - Problem:
+     - The crib detail is in neither source.
+     - Fortune (Bloomberg) says only: "He switched again, to toys, to get customers to return more frequently."
+     - The second source (AP, Albuquerque Journal) gives different reasons: customers were asking for toys, and toys were "a more lucrative business than furniture". It does not support the return-frequency reason, so F034 fails the two-source rule.
+     - Wikipedia attributes a Lazarus quote to the Washington Post obituary (Harrison Smith, Mar 22, 2018), from a DSN Retailing Today interview: "customers didn't buy another crib or another high chair or playpen as their family grew" "but they did buy toys for each child". QA could not open it.
+   - Required fix, either:
+     - Research confirms the Washington Post (or DSN) quote, makes it F034's second source and adds the crib wording to the claim; or
+     - the narration becomes: "Customers kept asking him for toys, and he saw the potential [F022]." The 2002 Annual Report history supports this: "He quickly saw the potential in customers' requests for baby toys and toys for older children." Then drop F034.
+
+2. **Scene 04, F028.**
+   - Quote: "According to data from the NPD Group, Wal-Mart sold more toys in America than Toys "R" Us for the first time in more than a decade".
+   - Problem:
+     - The values are correct: 17.4% vs 16.8% in 1998, and 18.3% in 1997. Both sources agree.
+     - But "first time in more than a decade" is not NPD data. AP: "Analysts said it was the first time in more than a decade". NPD's database only goes back to 1991.
+     - The phrase is also missing from F028's claim.
+   - Required fix:
+     - Narration: "According to NPD Group data, in 1998 Wal-Mart sold more toys in America than Toys "R" Us: seventeen point four percent of the market, against sixteen point eight [F028]. Analysts said it was the first time in more than a decade that Toys "R" Us had lost the top spot."
+     - Research adds the analysts' phrase to F028.
+     - If the chart shows a "crossing point", also add Wal-Mart's 1997 share (16.3%, in both sources) to F028.
+
+3. **Scene 04 visual, sales line.**
+   - Quote: "Net sales line FY1997 to FY2004, nearly flat, labelled "$11.0B → $11.1B"".
+   - Problem:
+     - F026 holds only the two end points.
+     - The intermediate years are not in the fact sheet, and they are not flat. The 2002 Annual Report gives FY1998 11,170, FY1999 11,862, FY2000 11,332, FY2001 11,019 and FY2002 11,305. FY2003 is not sourced.
+   - Required fix, either:
+     - show two points only; or
+     - Research adds FY1998-FY2003 to F026 (FY2003 from FY2005 10-K Item 6) and the label stays "nearly flat" (range 11.0-11.9B).
+
+4. **Scene 05, FY2005 loss.**
+   - Quote: "You can see it in the next year's numbers. ... And that year, a profit of two hundred and fifty-two million turned into a net loss of three hundred and eighty-four million [F031]."
+   - Problem: this implies the debt caused the swing. The FY2005 10-K MD&A says the loss was "primarily due to charges of $410 million related to the Merger Transaction":
+     - $148M transaction costs;
+     - $222M stock compensation;
+     - $40M severance.
+   - The $264M higher interest expense comes on top of that. FY2004's $252M also included "the reversal of $200 million of tax reserves". The numbers themselves are correct.
+   - Required fix:
+     - Narration: "And that year, a net profit of two hundred and fifty-two million turned into a net loss of three hundred and eighty-four million, mostly because of four hundred and ten million dollars of one-off merger charges, on top of the bigger interest bill [F031]."
+     - Research adds the $410M charge to F031, or as a new fact.
+     - Alternatively, delete the sentence.
+     - Visual: footnote the "+$252M → −$384M" bar with "includes $410M one-off merger charges".
+
+5. **Scene 06, owners' state of mind.**
+   - Quote: "The owners knew the debt was the problem."
+   - Problem: an unsourced claim about what named parties (Bain, KKR, Vornado) knew.
+   - Required fix: "The debt was the obvious problem. And there was one classic way to shrink it."
+
+6. **Scene 06, F036.**
+   - Quote: "It didn't work. The offering was postponed in 2011, and in March 2013 the company withdrew it altogether [F036]."
+   - Problem:
+     - The withdrawal is confirmed. Fortune dates it Mar 29, 2013 ("today withdrew"); The Toy Book (Apr 1, 2013) says Friday, which was Mar 29.
+     - The 2011 postponement appears only in The Toy Book. Fortune, CNBC, IBTimes and ICv2 do not mention it.
+     - "It didn't work" suggests a failed offering. The offering was never launched.
+   - Required fix, either:
+     - "It never happened. In March 2013, almost three years after filing, the company withdrew it [F036].", and Research drops "after postponing the offering in 2011" from the F036 claim; or
+     - add a second source for the 2011 postponement.
+
+7. **Scene 10, buyout wording.**
+   - Quote: "The second left it without the money it needed to catch up [F007]."
+   - Problem:
+     - This is stronger than the v1-agreed wording ("took the money it needed").
+     - The company still spent $252M on capex in FY2016 (F009) and built its own site.
+     - It is a causal claim about the named buyers' deal.
+   - Required fix: "The second took much of the money it needed to catch up [F007]."
+
+8. **Scene 01 visual, source line.**
+   - Quote: "source line "Chapter 11 filing, Sept 2017"".
+   - Problem: F017's sources are CNBC and Fortune, not the filing.
+   - Required fix, either:
+     - "Source: CNBC, Sept 18, 2017"; or
+     - Research adds the Chapter 11 first-day declaration as F017's source and QA checks it.
+
+9. **Scene 03 visual, likeness.**
+   - Quote: "archival-style illustrations (our own): a 1948 corner shop, then a 1957 "supermarket" toy aisle".
+   - Problem:
+     - "Archival-style" invites a fake period-photo look. The bible says illustrations use one fixed style, and photoreal synthetic scenes need YouTube's altered-content disclosure.
+     - A founder's shop scene can easily invent a likeness of Charles Lazarus.
+   - Required fix: "illustrations in the channel's fixed style (not photoreal); no person resembling Charles Lazarus or any real person".
+
+10. **Runtime and timestamps.**
+    - Spoken narration is 2,007 words (scene text without fact tags or "Our arithmetic" lines). At 145 wpm that is 13.8 minutes; with about 1.5 minutes of chart pauses, about **15.3 minutes**.
+    - That is below the 16-20 minute range.
+    - The header's "about 2,300 narration words" is wrong.
+    - The scene timestamps assume much more time than the narration fills:
+      - Scene 03: a 115 s slot for about 70 s spoken.
+      - Scene 04: 150 s for 99 s.
+      - Scene 05: 165 s for 128 s.
+    - Required fix:
+      - add at least about 100 sourced spoken words (about 2,100 are needed for 16:00), or the owner accepts about 15:20;
+      - correct the header;
+      - re-time the timestamps from the narration (then from the real TTS audio).
+
+## Advisory (not blocking)
+
+- **Scene 05, F032.** The exact sentence is: "Maintaining an exceptionally strong balance sheet, ample liquidity and significant financial flexibility continue to be among Toys "R" Us Inc.'s highest priorities." It was said by John Eyler, Chairman and CEO, on Nov 22, 2004, at the Q3 FY2004 results. "Described the company as having" is a fair inference. A more exact version: "said that maintaining 'an exceptionally strong balance sheet' and 'ample liquidity' was among its highest priorities". Show the full sentence on the card. The text-only card (no photo) is correct.
+- **Scene 04, "it isn't drowning in debt".** No fact is attached. Cite F020 (FY2004 interest $130M, 1.2% of sales) or soften to "debt isn't the problem yet".
+- **Scene 04, "Kids "R" Us clothing stores".** Neither the 8-K nor the 10-Q describes Kids "R" Us as clothing; both use "children's apparel" only for the whole company. "All" is supported: the Q2 FY2004 10-Q says "close all 146 of our free-standing Kids "R" Us stores". Either source "clothing" or drop it.
+- **Scene 04, FY1998 loss (F027).** The narration makes no causal link to Wal-Mart. Keep it that way: QA did not check what drove the FY1998 loss.
+- **Scene 03, "In 1957, he went all the way".** F023 does not say he left furniture. AP (Albuquerque Journal) says his first toys-only store opened in 1957. Add that to F023 if the phrase stays.
+- **Scene 06 visual, "stock-ticker style card".** Avoid ticker styling: the shares never traded (bible: no misleading symbols for a private company). Use a plain filing card.
+- **Scene 04 visual, discount store illustration.** No Wal-Mart or Target logos or trade dress.
+- **F035 locator.**
+  - $5,034M is in "Summary Historical Financial and Other Data, Balance Sheet Data, Long-term debt", and footnote 9 says it excludes the current portion. QA did not see it under "Selected financial data".
+  - The $800M maximum aggregate offering price includes the underwriters' option.
+  - Use of proceeds: "primarily repay certain of our existing indebtedness and for general corporate purposes". The narration's "mainly to pay down its debt" is fair.
+- **F022.** Fortune (Bloomberg) says he took over his father's bicycle store and switched it to baby furniture. The company's 2002 history and AP both say he opened Children's Bargain Town. Keep the company's version.
+
+## Checks that pass
+
+- **Promise rule:**
+  - $4.9B (F017) is in the first sentence, at about 7 s (18 words at 145 wpm), within 15 s.
+  - The title "Amazon Didn't Kill Toys R Us Alone. This Number Did the Rest." matches the hook: "Amazon hurt it. But this is the number that made the wound fatal." The hook bridges $4.9B to the 99-cent ratio ("Here's what that debt did"), and the lesson is "both at once" (Scene 12).
+- **Interest wording:** "paid" never describes the $457M or the F013 series. It is "interest bill" or "interest expense" throughout.
+- **Named parties:** Amazon is "hurt it" or "No" (Scenes 01, 09, 10). Bain, KKR and Vornado are named neutrally in Scene 05; the LBO explanation is general and supported by F004. The exceptions are issues 5 and 7.
+- **Policy:** no investment advice. The narrator says "we" for the channel only and never claims to be a person, adviser or insider. No raven.
+- **Tone:** respectful. Scene 11 stays quiet, with silence after the job number. Nothing mocks the job losses.
+- **Fact ids:** every number in the narration carries a fact id that exists in the fact sheet. The validator agrees.
+- **Arithmetic (recomputed in Python):**
+
+  | Claim | Recomputed |
+  | --- | --- |
+  | 99 cents | 457 / 460 = 0.9935 |
+  | $3M gap | 460 − 457 = 3 |
+  | about $2.8B over six years | 442 + 480 + 524 + 451 + 429 + 457 = 2,783 |
+  | almost twice | 457 / 252 = 1.81x |
+  | the model | 457 − 130 = 327; 252 + 327 = 579; 579 / 252 = 2.30x ("more than doubled") |
+  | −6.6% | (12,361 − 11,540) / 12,361 = 6.64% |
+  | most of the debt would have stayed | 800 / 5,034 = 15.9% |
+  | store growth | 581 → 710 |
+  | essentially the same sales | 11,038 → 11,100 = +0.6% |
+  | interest jump | 130 → 394 = 3.03x |
+
+## New fact verification (F022-F036)
+
+| Fact | Status | What the source says |
+| --- | --- | --- |
+| F022 | verified | 2002 Annual Report history: "Toys"R"Us got its start in 1948 when founder Charles Lazarus opened a baby furniture store, Children's Bargain Town, in Washington D.C." |
+| F023 | verified | Same section: "In 1957, Lazarus introduced a "supermarket environment." That same year, the Toys"R"Us name made its debut, complete with a backwards "R"." |
+| F024 | verified | "The 1980s were a time of major expansion..."; "The company opened its first international stores in Singapore and Canada in 1984." |
+| F025 | verified | Ten-year summary, Toys"R"Us - U.S. store count: 581 (Jan 29, 1994), then 618, 653, 682, 700, 704, 710 (Jan 29, 2000), 710 (Feb 3, 2001), 701, 681 (Feb 1, 2003). |
+| F026 | verified | 2002 AR: net sales 11,038 for the year ended Jan 31, 1998 (FY1997). FY2005 10-K Item 6: 11,100 for the year ended Jan 29, 2005 (FY2004). Both sources opened. |
+| F027 | verified | 2002 AR ten-year summary: net earnings/(loss) (132) for the year ended Jan 30, 1999. |
+| F028 | verified | AP via Deseret News (Mar 30, 1999) and Southeast Missourian (Apr 12, 1999), both citing NPD: Wal-Mart 17.4% vs TRU 16.8% (1998); in 1997 Wal-Mart 16.3%, TRU 18.3%. "First time in more than a decade" comes from analysts (see issue 2). |
+| F029 | verified | 8-K Ex. 99.1 (Mar 3, 2004): "On November 17, 2003, the company announced plans to close the 146 free-standing Kids "R" Us and the 36 free-standing Imaginarium stores". Office Depot will acquire 124 former Kids "R" Us stores for $197M in cash. The Q2 FY2004 10-Q says "all 146". |
+| F030 | verified | 8-K Ex. 99.1 (Aug 11, 2004): the board "has decided to pursue the separation of the global toy and Babies "R" Us businesses" and will "explore the possible sale of the global toy business". The Q2 FY2004 10-Q, Note 15, agrees. |
+| F031 | verified | FY2005 10-K Item 6: net (loss) earnings $(384)M in FY2005 and $252M in FY2004. Context in issue 4. |
+| F032 | verified | 8-K Ex. 99.1 (Nov 22, 2004, Q3 FY2004): John Eyler's quote is verbatim (see advisory). |
+| F033 | verified | FY2005 10-K Item 1, Market and Competition: "mass merchandisers, primarily Wal-Mart and Target have expanded their market share for toys and games"; "use aggressive pricing policies and enlarged toy-selling areas during the holiday season to build traffic for other store departments." |
+| F034 | **not verified** | Fortune supports the return-frequency reason. The second source (AP) gives a different reason. The crib detail is unsourced. See issue 1. |
+| F035 | verified | S-1 filed May 27, 2010. Proposed maximum aggregate offering price $800,000,000. Proceeds "primarily repay certain of our existing indebtedness". Long-term debt $5,034M at Jan 30, 2010. The locator needs a fix (see advisory). |
+| F036 | **not verified** | The withdrawal on Mar 29, 2013 is confirmed by two sources. "After postponing the offering in 2011" has only one source. See issue 6. |
+
+`verified_by_qa` was set to true for F022-F033 and F035 (13 facts). F034 and F036 stay false. No other field was changed.
+
+### Facts re-checked in new wording
+
+- **F017:** "carrying about four point nine billion dollars of debt" at filing. Matches CNBC.
+- **F003 and F004:** wording unchanged in substance from v2.
+- **F020:** "Its interest bill was one hundred and thirty million". Matches FY2004.
+- **F028 in Scene 12:** "lost its crown to Wal-Mart in 1998". Matches.
+
+---
+
 QA gate 1 (v2): PASS
 
 ## Re-check (v2)

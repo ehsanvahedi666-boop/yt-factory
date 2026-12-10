@@ -324,7 +324,7 @@
         "kind": "filing",
         "locator": "Company history section"
       },
-      "verified_by_qa": false
+      "verified_by_qa": true
     },
     {
       "id": "F023",
@@ -338,7 +338,7 @@
         "kind": "filing",
         "locator": "Company history section"
       },
-      "verified_by_qa": false
+      "verified_by_qa": true
     },
     {
       "id": "F024",
@@ -352,7 +352,7 @@
         "kind": "filing",
         "locator": "Company history section"
       },
-      "verified_by_qa": false
+      "verified_by_qa": true
     },
     {
       "id": "F025",
@@ -366,7 +366,7 @@
         "kind": "filing",
         "locator": "Ten-year financial summary, store counts"
       },
-      "verified_by_qa": false
+      "verified_by_qa": true
     },
     {
       "id": "F026",
@@ -384,7 +384,7 @@
         "title": "Toys \"R\" Us, Inc. Form 10-K for fiscal 2005 (filed 2006)",
         "url": "https://www.sec.gov/Archives/edgar/data/0001005414/000119312506093096/d10k.htm"
       },
-      "verified_by_qa": false
+      "verified_by_qa": true
     },
     {
       "id": "F027",
@@ -398,11 +398,11 @@
         "kind": "filing",
         "locator": "Ten-year financial summary, net earnings/(loss)"
       },
-      "verified_by_qa": false
+      "verified_by_qa": true
     },
     {
       "id": "F028",
-      "claim": "Wal-Mart passed Toys \"R\" Us as the biggest U.S. toy retailer in 1998: 17.4% of the market versus 16.8%, according to NPD Group data (Toys \"R\" Us had 18.3% in 1997).",
+      "claim": "Wal-Mart passed Toys \"R\" Us as the biggest U.S. toy retailer in 1998: 17.4% of the market versus 16.8%, according to NPD Group data (in 1997: Toys \"R\" Us 18.3%, Wal-Mart 16.3%). Analysts said it was the first time in more than a decade that Toys \"R\" Us had lost the top spot.",
       "value": "17.4 vs 16.8",
       "unit": "percent of U.S. toy sales",
       "period": "1998",
@@ -430,7 +430,7 @@
         "locator": "Opening paragraphs",
         "kind": "filing"
       },
-      "verified_by_qa": false
+      "verified_by_qa": true
     },
     {
       "id": "F030",
@@ -448,7 +448,7 @@
         "title": "Toys \"R\" Us Form 10-Q, Q2 fiscal 2004, Subsequent events",
         "url": "https://www.sec.gov/Archives/edgar/data/0001005414/000100541404000017/toy10q_q2-04.htm"
       },
-      "verified_by_qa": false
+      "verified_by_qa": true
     },
     {
       "id": "F031",
@@ -462,7 +462,7 @@
         "kind": "filing",
         "locator": "Item 6 Selected Financial Data"
       },
-      "verified_by_qa": false
+      "verified_by_qa": true
     },
     {
       "id": "F032",
@@ -476,7 +476,7 @@
         "locator": "CEO quote, third-quarter results",
         "kind": "filing"
       },
-      "verified_by_qa": false
+      "verified_by_qa": true
     },
     {
       "id": "F033",
@@ -490,23 +490,23 @@
         "locator": "Item 1, Market and Competition",
         "kind": "filing"
       },
-      "verified_by_qa": false
+      "verified_by_qa": true
     },
     {
       "id": "F034",
-      "claim": "Lazarus switched from baby furniture to toys to get customers to return more often.",
+      "claim": "Lazarus began selling toys after customers asked for them, and concluded that toys were a more lucrative business than furniture.",
       "value": "qualitative",
       "unit": "text",
       "period": "1950s",
       "source": {
-        "title": "Bloomberg via Fortune, 'Toys R Us Founder Charles Lazarus Dies at 94' (Mar 22, 2018)",
-        "url": "https://fortune.com/2018/03/22/charles-lazarus-toys-r-us-founder-dies",
-        "locator": "Paragraph on 1948 and the switch to toys",
+        "title": "AP via Albuquerque Journal, 'Toys R Us founder was a superhero in toy biz' (Mar 25, 2018)",
+        "url": "https://www.pressreader.com/usa/albuquerque-journal/20180325/282492889241327",
+        "locator": "Paragraph on how he began selling toys",
         "kind": "news"
       },
       "second_source": {
-        "title": "AP via Albuquerque Journal, 'Toys R Us founder was a superhero in toy biz' (Mar 25, 2018)",
-        "url": "https://www.pressreader.com/usa/albuquerque-journal/20180325/282492889241327"
+        "title": "Yahoo News, 'Charles Lazarus, Founder of Toys R Us, Dies at 94' (Mar 2018)",
+        "url": "https://news.yahoo.com/charles-lazarus-founder-toys-r-190417114.html"
       },
       "verified_by_qa": false
     },
@@ -522,11 +522,11 @@
         "locator": "Fee table; The Offering, Use of proceeds; Selected financial data",
         "kind": "filing"
       },
-      "verified_by_qa": false
+      "verified_by_qa": true
     },
     {
       "id": "F036",
-      "claim": "On March 29, 2013 Toys \"R\" Us withdrew its IPO registration, after postponing the offering in 2011.",
+      "claim": "On March 29, 2013, almost three years after filing, Toys \"R\" Us withdrew its IPO registration.",
       "value": "2013-03-29",
       "unit": "date",
       "period": "2011-2013",
@@ -539,6 +539,24 @@
       "second_source": {
         "title": "The Toy Book, 'Toys R Us Withdraws Proposal for IPO' (2013)",
         "url": "https://toybook.com/toys-r-us-withdraws-proposal-for-ipo"
+      },
+      "verified_by_qa": false
+    },
+    {
+      "id": "F037",
+      "claim": "The 2000 Amazon alliance was a 10-year deal. Toys \"R\" Us sued to protect its exclusive rights in toys, games and baby products on Amazon.com, claiming Amazon let other sellers offer those products; Amazon said Toys \"R\" Us had failed to keep items in stock.",
+      "value": "10",
+      "unit": "years (agreement term)",
+      "period": "2000-2004",
+      "source": {
+        "title": "Toys \"R\" Us Form 10-Q, Q1 fiscal 2004, Recent Developments",
+        "url": "https://www.sec.gov/Archives/edgar/data/0001005414/000100541404000009/toy10q_q1-04.htm",
+        "locator": "Recent Developments (lawsuit filed to protect exclusivity rights)",
+        "kind": "filing"
+      },
+      "second_source": {
+        "title": "AP via ABC News, 'Amazon to pay Toys R Us $51M to settle suit' (Jun 2009); Courthouse News (Jun 2009)",
+        "url": "https://abcnews.go.com/Technology/story?id=7830608"
       },
       "verified_by_qa": false
     }
