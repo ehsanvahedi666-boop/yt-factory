@@ -16,7 +16,7 @@ scene 05 extended with the 2004 strategic review, scene 03 of v2 moved to scene 
 ## Scene 01 (0:00) Hook
 
 - **Narration:**
-  In March 2018, Toys "R" Us asked a court to let it close all seven hundred and thirty-five of its American stores [F018].
+  In March 2018, Toys "R" Us asked the court to let it close all seven hundred and thirty-five of its American stores [F018].
   At its bankruptcy filing, almost six months earlier, it carried about four point nine billion dollars of debt [F017]. (Our arithmetic from [F017] and [F018].)
   Here's what that debt did. In its last full year before bankruptcy, the business made four hundred and sixty million dollars in operating profit [F006]. That same year, its interest bill came to four hundred and fifty-seven million [F007].
   Its interest expense equalled ninety-nine cents of every dollar it earned from operations. (Our arithmetic from [F006] and [F007].)

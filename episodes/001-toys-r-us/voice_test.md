@@ -56,3 +56,13 @@ Finding: with the performance marks, the pace fell from about 168 to about 148 w
 
 ## Breath test (2026-12-11, 238 credits)
 Owner heard a breathy "hhh" at Logan's opening. Measured: with `[focused]` on the first word, the first vowel was 12.5 dB under the take's peak and mostly noise (low-frequency share 0.56). Same text without the opening tag: 2.2 dB under peak, fully voiced (0.90), cleaner than Brian (5.8 dB, 0.60). Rule: no tag on the first words of any generation. Voice: Logan (owner pick, 2026-12-11).
+
+## Narration v1 (2026-12-11, Logan, eleven_v4, 12 parts, 6,264 credits)
+- Total 12:31 of speech (12:40 joined with 0.8 s gaps), average 164 wpm after the owner asked for fewer pauses.
+- Local transcript check (faster-whisper small.en, then medium.en as second opinion) against the performance script, numbers normalised:
+  - Scene 01 "asked a court" is read as "the court" in two takes (both models, 0.97-0.99 confidence). Script changed to "the court" (the bankruptcy court; same meaning, F018 unchanged). QA to confirm at gate 2.
+  - Scene 01 "Amazon hurt it": the American flap makes it close to "heard it". Original take: medium.en hears "hurt"; a retake with stress was worse ("heard"). Original kept; owner listens at 0:38.
+  - Scene 05 "now owned Toys" sounds like "now own Toys" (normal connected speech). Scene 07 adds "million" after 451 and 429 (numbers unchanged). Scene 04 "Imaginarium": owner to check by ear.
+  - Everything else: no word differences.
+- Two retakes (129 credits) discarded.
+- Note: the connector's "transcription" of a generated node returns the input text with alignment times, so it is not an independent check. It is still useful: those times are the word timestamps for the edit.
