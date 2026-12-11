@@ -109,8 +109,8 @@ Master suffix added to every S prompt:
 | 9.2 | 11:13 | S | P21 a cardboard shipping box on a doorstep, rain, porch light | X "Myth: Amazon killed it" |
 | 9.3 | 11:25 | C | operating earnings $191M → $378M → $460M | |
 | 9.4 | 11:45 | C | interest bar slides in beside $460M | |
-| 9.5 | 11:58 | N | | "$4.76B debt · $2.15B due FY2018-19" |
-| 9.5b | 12:05 | N | | "Adjusted EBITDA $792M (company's own non-GAAP measure) − interest $457M − capex $252M ≈ $83M", footnote "Our arithmetic. Not cash flow; before taxes and debt repayment." |
+| 9.5 | 11:58 | N | | "$4.76B debt · $2.15B due FY2018-19", source "10-K FY2016" |
+| 9.5b | 12:05 | N | | "Adjusted EBITDA $792M (company's own non-GAAP measure) − interest $457M − capex $252M ≈ $83M", footnote "Our arithmetic. Not cash flow; before taxes and debt repayment.", source "10-K FY2016" |
 | 9.6 | 12:12 | S | P22 a calendar on an office wall with a red circle, shallow focus, no readable text | none |
 | 9.7 | 12:22 | M | 2000 marker pulses | "Once, they were partners." |
 

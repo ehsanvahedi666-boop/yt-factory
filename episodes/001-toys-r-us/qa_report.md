@@ -1,3 +1,29 @@
+# QA gate 1, script v3.5 re-check (2026-12-11)
+
+Result: **PASS**
+
+- QA agent: independent. Scope: `diff /tmp/script_v35a.md script.md`, `storyboard.md` v2 (shots 3.x, 4.6, 7.2, 7.6, 9.5, 9.5b), the F040 locator.
+- `validate.py`: **OK**. `check_performance.py`: **OK**, all 12 scenes. The scene 07 line in `performance_script.md` matches the script.
+- QA edited only this file.
+
+| v3.5 item | Result |
+| --- | --- |
+| 1. Scene 03 1984 map | **Resolved.** It is gone from the Visual line, the Facts line (no F024) and the storyboard (no shot 3.5, no 1984/Canada/Singapore anywhere). Only the change log mentions it. |
+| 2. Facts lines | **Resolved.** Scene 04 has F038, scene 07 has F039, scene 09 has F040 and F009, exactly as required. |
+| 3. On-screen arithmetic | **Resolved.** The Scene 07 and Scene 09 Visual lines carry the required text word for word. |
+| 4. Storyboard | **Resolved.** It is v2, built from v3.5. 4.6 adds "after $698M of restructuring and other charges" (fair for F038). 7.2 adds "≈ $1.4B". 7.6 adds "− $45M … = $415M" beside $457M. 9.5 reads "$4.76B debt". New shot 9.5b is the Adjusted EBITDA card with the "Not cash flow" footnote. |
+| 5. F040 locator | **Resolved.** It now reads "Item 1, Overview: 'Adjusted EBITDA of $792 million'; Item 6 reconciliation: EBITDA 770, Adjusted EBITDA 792". All 40 facts have `verified_by_qa` true. |
+| Advisory a | **Done.** "And that four hundred and sixty million included…" is clear and accurate (F006, F039). |
+| Coordinator's debt card | **Accepted.** "Debt $4.76B (Jan 2017, incl. current portion)" matches F010: 4,642 + 119, with no short-term borrowings. |
+
+Not blocking:
+- The header says 2127 words. The advisory-a wording added 4, so the count is now 2,131; it is still about 16 minutes. Update it with the next edit.
+- Line 1 still says "awaiting QA of the v3.5 changes". It can now say "QA gate 1 PASS 2026-12-11".
+- Shots 9.5 and 9.5b carry no source line. The script's Visual line has "10-K FY2016"; production should show it.
+- Gate 2 must still check how the voice says "EBITDA".
+
+---
+
 # QA gate 1, script v3.5 changes (2026-12-11)
 
 Result: **FAIL** (narration cleared; the fixes touch only Visual lines, Facts lines, the storyboard and one locator)
