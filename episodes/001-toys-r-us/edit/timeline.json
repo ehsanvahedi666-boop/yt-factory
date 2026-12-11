@@ -1,0 +1,2481 @@
+{
+ "fps": 30,
+ "total": 771.822,
+ "shots": [
+  {
+   "id": "1.1",
+   "scene": "01",
+   "type": "S",
+   "cue": "in march",
+   "cue_time": 0.4,
+   "start": 0.0,
+   "img": "visuals/stills/P01_d.png",
+   "pid": "P01",
+   "ai": true,
+   "callout": {
+    "kicker": "March 2018",
+    "text": "Toys “R” Us asks the court to close"
+   },
+   "facts": [
+    "F018"
+   ],
+   "end": 4.74,
+   "dur": 4.74
+  },
+  {
+   "id": "1.1b",
+   "scene": "01",
+   "type": "N",
+   "cue": "all 735",
+   "cue_time": 4.84,
+   "start": 4.74,
+   "big": "735 stores",
+   "sub": "every remaining U.S. store",
+   "source": "Wind-down motion, Mar 15, 2018 (Case 17-34665)",
+   "facts": [
+    "F018"
+   ],
+   "end": 8.8,
+   "dur": 4.06
+  },
+  {
+   "id": "1.2",
+   "scene": "01",
+   "type": "N",
+   "cue": "at its bankruptcy",
+   "cue_time": 8.9,
+   "start": 8.8,
+   "big": "$4.9B",
+   "sub": "of debt when it filed for bankruptcy",
+   "source": "CNBC, Sept 18, 2017",
+   "facts": [
+    "F017"
+   ],
+   "end": 15.96,
+   "dur": 7.16
+  },
+  {
+   "id": "1.3",
+   "scene": "01",
+   "type": "C",
+   "cue": "here's what",
+   "cue_time": 16.06,
+   "start": 15.96,
+   "chart": "compare",
+   "bars": [
+    [
+     "Operating profit",
+     460,
+     "cream"
+    ],
+    [
+     "Interest expense",
+     457,
+     "amber"
+    ]
+   ],
+   "unit": "$M",
+   "title": "Fiscal 2016, the last full year",
+   "source": "Toys “R” Us 10-K, fiscal 2016",
+   "facts": [
+    "F006",
+    "F007"
+   ],
+   "end": 24.38,
+   "dur": 8.42
+  },
+  {
+   "id": "1.4",
+   "scene": "01",
+   "type": "C",
+   "cue": "that same year",
+   "cue_time": 24.48,
+   "start": 24.38,
+   "chart": "compare",
+   "bars": [
+    [
+     "Operating profit",
+     460,
+     "cream"
+    ],
+    [
+     "Interest expense",
+     457,
+     "amber"
+    ]
+   ],
+   "unit": "$M",
+   "title": "Fiscal 2016, the last full year",
+   "gap": "$3M left",
+   "source": "10-K FY2016; our arithmetic",
+   "facts": [
+    "F006",
+    "F007"
+   ],
+   "end": 29.22,
+   "dur": 4.84
+  },
+  {
+   "id": "1.5",
+   "scene": "01",
+   "type": "N",
+   "cue": "its interest expense",
+   "cue_time": 29.32,
+   "start": 29.22,
+   "big": "99¢",
+   "sub": "of every $1 of operating profit went to interest",
+   "source": "Our arithmetic: $457M ÷ $460M",
+   "facts": [
+    "F006",
+    "F007"
+   ],
+   "end": 35.0,
+   "dur": 5.78
+  },
+  {
+   "id": "1.6",
+   "scene": "01",
+   "type": "S",
+   "cue": "everyone says",
+   "cue_time": 35.1,
+   "start": 35.0,
+   "img": "visuals/stills/P02_d.png",
+   "pid": "P02",
+   "end": 40.1,
+   "dur": 5.1
+  },
+  {
+   "id": "1.7",
+   "scene": "01",
+   "type": "N",
+   "cue": "but this is",
+   "cue_time": 40.2,
+   "start": 40.1,
+   "big": "$457M",
+   "sub": "the number that made the wound fatal",
+   "facts": [
+    "F007"
+   ],
+   "end": 44.204,
+   "dur": 4.104
+  },
+  {
+   "id": "2.1",
+   "scene": "02",
+   "type": "S",
+   "cue": "this is the story",
+   "cue_time": 44.354,
+   "start": 44.204,
+   "img": "visuals/stills/P03_c.png",
+   "pid": "P03",
+   "dim": 0.35,
+   "end": 50.214,
+   "dur": 6.01
+  },
+  {
+   "id": "2.2",
+   "scene": "02",
+   "type": "M",
+   "cue": "it's a story",
+   "cue_time": 50.314,
+   "start": 50.214,
+   "diagram": "timeline",
+   "years": [
+    1948,
+    2018
+   ],
+   "marks": [
+    [
+     2005,
+     "one decision",
+     "amber"
+    ],
+    [
+     2017,
+     "the bill",
+     "cream"
+    ]
+   ],
+   "end": 58.214,
+   "dur": 8.0
+  },
+  {
+   "id": "2.3",
+   "scene": "02",
+   "type": "M",
+   "cue": "and there's a twist",
+   "cue_time": 58.314,
+   "start": 58.214,
+   "diagram": "timeline",
+   "years": [
+    1948,
+    2018
+   ],
+   "marks": [
+    [
+     2000,
+     "?",
+     "pulse"
+    ],
+    [
+     2005,
+     "one decision",
+     "amber"
+    ],
+    [
+     2017,
+     "the bill",
+     "cream"
+    ]
+   ],
+   "end": 59.874,
+   "dur": 1.66
+  },
+  {
+   "id": "2.4",
+   "scene": "02",
+   "type": "N",
+   "cue": "years before",
+   "cue_time": 59.974,
+   "start": 59.874,
+   "big": "Years before Amazon was the enemy…",
+   "sub": "a deal with Amazon that mattered",
+   "style": "statement",
+   "end": 67.765,
+   "dur": 7.891
+  },
+  {
+   "id": "3.1",
+   "scene": "03",
+   "type": "N",
+   "cue": "but to understand",
+   "cue_time": 67.915,
+   "start": 67.765,
+   "big": "The climb",
+   "sub": "1948 – 2000",
+   "style": "title",
+   "end": 72.235,
+   "dur": 4.47
+  },
+  {
+   "id": "3.2",
+   "scene": "03",
+   "type": "S",
+   "cue": "in 1948",
+   "cue_time": 72.335,
+   "start": 72.235,
+   "img": "visuals/stills/P04_b.png",
+   "pid": "P04",
+   "ai": true,
+   "callout": {
+    "kicker": "1948 · Washington, D.C.",
+    "text": "Children’s Bargain Town",
+    "source": "Toys “R” Us 2002 Annual Report"
+   },
+   "facts": [
+    "F022"
+   ],
+   "end": 79.795,
+   "dur": 7.56
+  },
+  {
+   "id": "3.3",
+   "scene": "03",
+   "type": "S",
+   "cue": "then customers",
+   "cue_time": 79.895,
+   "start": 79.795,
+   "pid": "P05",
+   "desc": "1950s shop interior: a wooden crib beside a small stack of toy boxes",
+   "callout": {
+    "text": "Customers started asking for toys"
+   },
+   "facts": [
+    "F034"
+   ],
+   "end": 82.635,
+   "dur": 2.84
+  },
+  {
+   "id": "3.4",
+   "scene": "03",
+   "type": "N",
+   "cue": "he noticed",
+   "cue_time": 82.735,
+   "start": 82.635,
+   "big": "Toys > furniture",
+   "sub": "a better business",
+   "source": "AP, March 2018",
+   "facts": [
+    "F034"
+   ],
+   "end": 86.775,
+   "dur": 4.14
+  },
+  {
+   "id": "3.5",
+   "scene": "03",
+   "type": "S",
+   "cue": "in 1957",
+   "cue_time": 86.875,
+   "start": 86.775,
+   "pid": "P06",
+   "desc": "1957: a toy store laid out like a supermarket, long aisles, carts",
+   "ai": true,
+   "callout": {
+    "kicker": "1957",
+    "text": "A toy store laid out like a supermarket"
+   },
+   "facts": [
+    "F023"
+   ],
+   "end": 93.115,
+   "dur": 6.34
+  },
+  {
+   "id": "3.6",
+   "scene": "03",
+   "type": "N",
+   "cue": "with the r",
+   "cue_time": 93.215,
+   "start": 93.115,
+   "style": "backwardR",
+   "big": "Toys R Us",
+   "sub": "the R written backwards",
+   "facts": [
+    "F023"
+   ],
+   "end": 96.435,
+   "dur": 3.32
+  },
+  {
+   "id": "3.7",
+   "scene": "03",
+   "type": "C",
+   "cue": "in early",
+   "cue_time": 96.535,
+   "start": 96.435,
+   "chart": "line",
+   "points": [
+    [
+     "Early 1994",
+     581
+    ],
+    [
+     "Early 2000",
+     710
+    ]
+   ],
+   "unit": "U.S. toy stores",
+   "title": "U.S. toy stores",
+   "peak": "Peak: 710",
+   "source": "2002 Annual Report, ten-year summary",
+   "facts": [
+    "F025"
+   ],
+   "end": 105.495,
+   "dur": 9.06
+  },
+  {
+   "id": "3.8",
+   "scene": "03",
+   "type": "S",
+   "cue": "picture it",
+   "cue_time": 105.595,
+   "start": 105.495,
+   "img": "visuals/stills/P03_b.png",
+   "pid": "P03",
+   "ai": true,
+   "callout": {
+    "kicker": "Peak · early 2000",
+    "text": "710 Toys “R” Us stores in the U.S.",
+    "source": "2002 Annual Report"
+   },
+   "facts": [
+    "F025"
+   ],
+   "end": 112.635,
+   "dur": 7.14
+  },
+  {
+   "id": "3.9",
+   "scene": "03",
+   "type": "N",
+   "cue": "for a generation",
+   "cue_time": 112.735,
+   "start": 112.635,
+   "big": "It was the destination.",
+   "bgimg": "visuals/stills/P03_b.png",
+   "style": "overlay",
+   "end": 117.675,
+   "dur": 5.04
+  },
+  {
+   "id": "3.10",
+   "scene": "03",
+   "type": "S",
+   "cue": "but by the time",
+   "cue_time": 117.775,
+   "start": 117.675,
+   "pid": "P08",
+   "desc": "Low angle: a thin crack across a polished store floor, toy shelves blurred behind",
+   "end": 123.192,
+   "dur": 5.517
+  },
+  {
+   "id": "4.1",
+   "scene": "04",
+   "type": "S",
+   "cue": "the threat",
+   "cue_time": 123.342,
+   "start": 123.192,
+   "pid": "P09",
+   "desc": "A giant discount store at night, car park full of cars, blank sign",
+   "callout": {
+    "text": "The threat came from down the road"
+   },
+   "end": 128.782,
+   "dur": 5.59
+  },
+  {
+   "id": "4.2",
+   "scene": "04",
+   "type": "M",
+   "cue": "walmart and target",
+   "cue_time": 128.882,
+   "start": 128.782,
+   "diagram": "bait",
+   "text": "Toys bring families through the door",
+   "end": 133.182,
+   "dur": 4.4
+  },
+  {
+   "id": "4.3",
+   "scene": "04",
+   "type": "D",
+   "cue": "toys r us said",
+   "cue_time": 133.282,
+   "start": 133.182,
+   "label": "Toys “R” Us · Form 10-K, fiscal 2005",
+   "note": "close paraphrase: match the 10-K wording before it is shown as a quote",
+   "lines": [
+    [
+     [
+      "… used ",
+      false
+     ],
+     [
+      "aggressive pricing",
+      true
+     ],
+     [
+      " and enlarged",
+      false
+     ]
+    ],
+    [
+     [
+      "holiday toy areas to build traffic",
+      false
+     ]
+    ],
+    [
+     [
+      "for other store departments …",
+      false
+     ]
+    ]
+   ],
+   "source": "10-K FY2005, Item 1, Market and Competition",
+   "facts": [
+    "F033"
+   ],
+   "end": 142.442,
+   "dur": 9.26
+  },
+  {
+   "id": "4.4",
+   "scene": "04",
+   "type": "N",
+   "cue": "for a toy",
+   "cue_time": 142.542,
+   "start": 142.442,
+   "big": "Your whole business is someone else’s bait.",
+   "style": "statement",
+   "end": 148.822,
+   "dur": 6.38
+  },
+  {
+   "id": "4.5",
+   "scene": "04",
+   "type": "C",
+   "cue": "in 1998",
+   "cue_time": 148.922,
+   "start": 148.822,
+   "chart": "share",
+   "series": [
+    [
+     "Toys “R” Us",
+     [
+      18.3,
+      16.8
+     ],
+     "cream"
+    ],
+    [
+     "Walmart",
+     [
+      16.3,
+      17.4
+     ],
+     "amber"
+    ]
+   ],
+   "years": [
+    "1997",
+    "1998"
+   ],
+   "unit": "% of U.S. toy sales",
+   "source": "NPD Group data via AP, 1999",
+   "facts": [
+    "F028"
+   ],
+   "end": 160.702,
+   "dur": 11.88
+  },
+  {
+   "id": "4.5b",
+   "scene": "04",
+   "type": "N",
+   "cue": "only a year",
+   "cue_time": 160.802,
+   "start": 160.702,
+   "big": "18.3%",
+   "sub": "Toys “R” Us share a year earlier, 1997",
+   "source": "NPD Group data via AP, 1999",
+   "facts": [
+    "F028"
+   ],
+   "end": 164.942,
+   "dur": 4.24
+  },
+  {
+   "id": "4.6",
+   "scene": "04",
+   "type": "C",
+   "cue": "analysts said",
+   "cue_time": 165.042,
+   "start": 164.942,
+   "chart": "share",
+   "series": [
+    [
+     "Toys “R” Us",
+     [
+      18.3,
+      16.8
+     ],
+     "cream"
+    ],
+    [
+     "Walmart",
+     [
+      16.3,
+      17.4
+     ],
+     "amber"
+    ]
+   ],
+   "years": [
+    "1997",
+    "1998"
+   ],
+   "unit": "% of U.S. toy sales",
+   "flag": "First time in more than a decade",
+   "source": "NPD Group data via AP, 1999",
+   "facts": [
+    "F028"
+   ],
+   "end": 170.822,
+   "dur": 5.88
+  },
+  {
+   "id": "4.7",
+   "scene": "04",
+   "type": "N",
+   "cue": "that same fiscal",
+   "cue_time": 170.922,
+   "start": 170.822,
+   "big": "$698M",
+   "sub": "restructuring and other charges, fiscal 1998",
+   "source": "Toys “R” Us 2002 Annual Report",
+   "facts": [
+    "F038"
+   ],
+   "end": 177.662,
+   "dur": 6.84
+  },
+  {
+   "id": "4.7b",
+   "scene": "04",
+   "type": "N",
+   "cue": "reported a net",
+   "cue_time": 177.762,
+   "start": 177.662,
+   "big": "−$132M",
+   "sub": "net loss, fiscal 1998",
+   "source": "Toys “R” Us 2002 Annual Report",
+   "facts": [
+    "F027"
+   ],
+   "end": 182.142,
+   "dur": 4.48
+  },
+  {
+   "id": "4.8",
+   "scene": "04",
+   "type": "C",
+   "cue": "look at the sales",
+   "cue_time": 182.242,
+   "start": 182.142,
+   "chart": "two_points",
+   "points": [
+    [
+     "FY1997",
+     11.0
+    ],
+    [
+     "FY2004",
+     11.1
+    ]
+   ],
+   "unit": "$B net sales",
+   "label": "7 years later",
+   "source": "2002 Annual Report; 10-K FY2005",
+   "facts": [
+    "F026"
+   ],
+   "end": 193.802,
+   "dur": 11.66
+  },
+  {
+   "id": "4.8b",
+   "scene": "04",
+   "type": "N",
+   "cue": "seven years and",
+   "cue_time": 193.902,
+   "start": 193.802,
+   "big": "Seven years. Same sales.",
+   "style": "statement",
+   "facts": [
+    "F026"
+   ],
+   "end": 197.102,
+   "dur": 3.3
+  },
+  {
+   "id": "4.9",
+   "scene": "04",
+   "type": "S",
+   "cue": "the company started",
+   "cue_time": 197.202,
+   "start": 197.102,
+   "pid": "P11",
+   "desc": "A small children's store in a strip mall, metal shutter half down",
+   "callout": {
+    "text": "The company started cutting"
+   },
+   "end": 198.822,
+   "dur": 1.72
+  },
+  {
+   "id": "4.10",
+   "scene": "04",
+   "type": "M",
+   "cue": "in late",
+   "cue_time": 198.922,
+   "start": 198.822,
+   "diagram": "icons",
+   "n": 182,
+   "fade": 182,
+   "label": "Late 2003: 146 Kids “R” Us + 36 Imaginarium to close",
+   "source": "Toys “R” Us 10-K, fiscal 2003",
+   "facts": [
+    "F029"
+   ],
+   "end": 207.762,
+   "dur": 8.94
+  },
+  {
+   "id": "4.11",
+   "scene": "04",
+   "type": "N",
+   "cue": "this is a company",
+   "cue_time": 207.862,
+   "start": 207.762,
+   "big": "Under pressure.",
+   "sub": "But so far, debt isn’t the story.",
+   "style": "statement",
+   "end": 214.682,
+   "dur": 6.92
+  },
+  {
+   "id": "4.12",
+   "scene": "04",
+   "type": "S",
+   "cue": "if you remember",
+   "cue_time": 214.782,
+   "start": 214.682,
+   "img": "visuals/stills/P03_a.png",
+   "pid": "P03",
+   "lower": "Subscribe · one company a week, checked against its own numbers",
+   "end": 217.982,
+   "dur": 3.3
+  },
+  {
+   "id": "4.12b",
+   "scene": "04",
+   "type": "N",
+   "cue": "every week",
+   "cue_time": 218.082,
+   "start": 217.982,
+   "big": "Every week:",
+   "sub": "one company, checked against its own numbers",
+   "style": "statement",
+   "end": 224.002,
+   "dur": 6.02
+  },
+  {
+   "id": "4.13",
+   "scene": "04",
+   "type": "N",
+   "cue": "because the deal",
+   "cue_time": 224.102,
+   "start": 224.002,
+   "big": "The deal that would triple its interest bill…",
+   "sub": "hasn’t happened yet.",
+   "style": "statement",
+   "end": 229.743,
+   "dur": 5.741
+  },
+  {
+   "id": "5.1",
+   "scene": "05",
+   "type": "S",
+   "cue": "by the summer",
+   "cue_time": 229.893,
+   "start": 229.743,
+   "pid": "P12",
+   "desc": "Boardroom at dusk: long table, contracts and a fountain pen, skyline",
+   "callout": {
+    "kicker": "Summer 2004",
+    "text": "Ready for something drastic"
+   },
+   "facts": [
+    "F030"
+   ],
+   "end": 234.753,
+   "dur": 5.01
+  },
+  {
+   "id": "5.1b",
+   "scene": "05",
+   "type": "N",
+   "cue": "in august",
+   "cue_time": 234.853,
+   "start": 234.753,
+   "big": "Aug 2004",
+   "sub": "Strategic review: split off the toy business, or sell it",
+   "source": "Form 8-K, Aug 11, 2004",
+   "facts": [
+    "F030"
+   ],
+   "end": 242.793,
+   "dur": 8.04
+  },
+  {
+   "id": "5.2",
+   "scene": "05",
+   "type": "D",
+   "cue": "that autumn",
+   "cue_time": 242.893,
+   "start": 242.793,
+   "label": "Toys “R” Us press release · Nov 22, 2004",
+   "note": "quote checked up to “continue to be”; strategic review already under way",
+   "lines": [
+    [
+     [
+      "“Maintaining an ",
+      false
+     ],
+     [
+      "exceptionally strong balance sheet,",
+      true
+     ]
+    ],
+    [
+     [
+      "ample liquidity and significant financial flexibility",
+      false
+     ]
+    ],
+    [
+     [
+      "continue to be …”",
+      false
+     ]
+    ]
+   ],
+   "source": "Exhibit 99.1 to Form 8-K, Nov 22, 2004",
+   "facts": [
+    "F032"
+   ],
+   "end": 254.273,
+   "dur": 11.48
+  },
+  {
+   "id": "5.3",
+   "scene": "05",
+   "type": "N",
+   "cue": "that year its",
+   "cue_time": 254.373,
+   "start": 254.273,
+   "big": "$130M",
+   "sub": "interest expense, fiscal 2004",
+   "source": "10-K, fiscal 2005",
+   "facts": [
+    "F020"
+   ],
+   "end": 259.533,
+   "dur": 5.26
+  },
+  {
+   "id": "5.4",
+   "scene": "05",
+   "type": "S",
+   "cue": "then in march",
+   "cue_time": 259.633,
+   "start": 259.533,
+   "pid": "P13",
+   "desc": "Close-up: a fountain pen on a signed contract, warm lamp, nothing readable",
+   "callout": {
+    "kicker": "March 2005",
+    "text": "KKR, Bain Capital and Vornado agree to buy",
+    "source": "Form 8-K, Mar 17, 2005"
+   },
+   "facts": [
+    "F001"
+   ],
+   "end": 265.013,
+   "dur": 5.48
+  },
+  {
+   "id": "5.4b",
+   "scene": "05",
+   "type": "M",
+   "cue": "the private",
+   "cue_time": 265.113,
+   "start": 265.013,
+   "diagram": "owners",
+   "names": [
+    "KKR",
+    "Bain Capital",
+    "Vornado Realty Trust"
+   ],
+   "source": "Form 8-K, Mar 17, 2005",
+   "facts": [
+    "F001"
+   ],
+   "end": 271.273,
+   "dur": 6.26
+  },
+  {
+   "id": "5.5",
+   "scene": "05",
+   "type": "N",
+   "cue": "the price",
+   "cue_time": 271.373,
+   "start": 271.273,
+   "big": "$26.75 a share",
+   "sub": "in cash",
+   "source": "Form 8-K, Mar 2005",
+   "facts": [
+    "F002"
+   ],
+   "end": 276.193,
+   "dur": 4.92
+  },
+  {
+   "id": "5.5b",
+   "scene": "05",
+   "type": "N",
+   "cue": "a deal valued",
+   "cue_time": 276.293,
+   "start": 276.193,
+   "big": "$6.6B",
+   "sub": "plus the company’s existing debt",
+   "source": "Form 8-K, Mar 17, 2005",
+   "facts": [
+    "F001"
+   ],
+   "end": 281.423,
+   "dur": 5.23
+  },
+  {
+   "id": "5.6",
+   "scene": "05",
+   "type": "S",
+   "cue": "on the",
+   "cue_time": 281.523,
+   "start": 281.423,
+   "pid": "P14",
+   "desc": "A glass office tower at dawn, looking up from the street",
+   "callout": {
+    "kicker": "July 21, 2005",
+    "text": "Deal closed · three equal owners",
+    "source": "Form 8-K, Jul 21, 2005"
+   },
+   "facts": [
+    "F003"
+   ],
+   "end": 289.613,
+   "dur": 8.19
+  },
+  {
+   "id": "5.7",
+   "scene": "05",
+   "type": "N",
+   "cue": "here's the part",
+   "cue_time": 289.713,
+   "start": 289.613,
+   "big": "Leveraged buyout",
+   "sub": "buying a company mostly with borrowed money",
+   "style": "title",
+   "end": 294.593,
+   "dur": 4.98
+  },
+  {
+   "id": "5.8",
+   "scene": "05",
+   "type": "M",
+   "cue": "the buyers put",
+   "cue_time": 294.693,
+   "start": 294.593,
+   "diagram": "stacks",
+   "stage": 1,
+   "end": 301.033,
+   "dur": 6.44
+  },
+  {
+   "id": "5.9",
+   "scene": "05",
+   "type": "M",
+   "cue": "it is placed",
+   "cue_time": 301.133,
+   "start": 301.033,
+   "diagram": "stacks",
+   "stage": 2,
+   "end": 303.533,
+   "dur": 2.5
+  },
+  {
+   "id": "5.10",
+   "scene": "05",
+   "type": "D",
+   "cue": "a 2005 company",
+   "cue_time": 303.633,
+   "start": 303.533,
+   "label": "Toys “R” Us · 2005 filing",
+   "lines": [
+    [
+     [
+      "“… ",
+      false
+     ],
+     [
+      "will increase substantially",
+      true
+     ]
+    ],
+    [
+     [
+      "the amount of their debt",
+      true
+     ],
+     [
+      " …”",
+      false
+     ]
+    ]
+   ],
+   "source": "Form 8-K, Exhibit 99.2 (2005), SEC EDGAR",
+   "facts": [
+    "F004"
+   ],
+   "end": 312.173,
+   "dur": 8.64
+  },
+  {
+   "id": "5.11",
+   "scene": "05",
+   "type": "C",
+   "cue": "you can see",
+   "cue_time": 312.273,
+   "start": 312.173,
+   "chart": "bars",
+   "bars": [
+    [
+     "FY2004",
+     130,
+     "cream"
+    ],
+    [
+     "FY2005",
+     394,
+     "amber"
+    ]
+   ],
+   "unit": "$M interest expense",
+   "source": "10-K, fiscal 2005",
+   "facts": [
+    "F020"
+   ],
+   "end": 323.273,
+   "dur": 11.1
+  },
+  {
+   "id": "5.11b",
+   "scene": "05",
+   "type": "N",
+   "cue": "the company itself",
+   "cue_time": 323.373,
+   "start": 323.273,
+   "big": "“Mainly” the merger borrowing",
+   "sub": "the company’s own explanation",
+   "source": "10-K, fiscal 2005",
+   "facts": [
+    "F020"
+   ],
+   "end": 327.733,
+   "dur": 4.46
+  },
+  {
+   "id": "5.12",
+   "scene": "05",
+   "type": "S",
+   "cue": "there are two",
+   "cue_time": 327.833,
+   "start": 327.733,
+   "pid": "P15",
+   "desc": "A fork in an empty country road at dusk",
+   "overlay": "Two fair ways to read this deal",
+   "end": 330.393,
+   "dur": 2.66
+  },
+  {
+   "id": "5.13",
+   "scene": "05",
+   "type": "N",
+   "cue": "in one",
+   "cue_time": 330.493,
+   "start": 330.393,
+   "style": "split",
+   "left": "A chain under pressure got 12 more years",
+   "right": "The debt took the money it needed to change",
+   "source": "Our arithmetic: July 2005 to Sept 2017",
+   "facts": [
+    "F003",
+    "F017"
+   ],
+   "end": 338.793,
+   "dur": 8.4
+  },
+  {
+   "id": "5.14",
+   "scene": "05",
+   "type": "N",
+   "cue": "this video",
+   "cue_time": 338.893,
+   "start": 338.793,
+   "big": "We can’t judge motives.",
+   "style": "statement",
+   "end": 342.766,
+   "dur": 3.973
+  },
+  {
+   "id": "6.1",
+   "scene": "06",
+   "type": "S",
+   "cue": "the debt was",
+   "cue_time": 342.916,
+   "start": 342.766,
+   "pid": "P16",
+   "desc": "Trading floor from the back, rows of screens with abstract lines only",
+   "callout": {
+    "kicker": "The classic way out",
+    "text": "Sell shares, pay down debt"
+   },
+   "end": 348.256,
+   "dur": 5.49
+  },
+  {
+   "id": "6.2",
+   "scene": "06",
+   "type": "D",
+   "cue": "in may",
+   "cue_time": 348.356,
+   "start": 348.256,
+   "label": "Toys “R” Us · Form S-1 · May 2010",
+   "style": "fields",
+   "lines": [
+    [
+     [
+      "Offering: up to ",
+      false
+     ],
+     [
+      "$800 million",
+      true
+     ],
+     [
+      " of stock",
+      false
+     ]
+    ],
+    [
+     [
+      "Use of proceeds: primarily to ",
+      false
+     ],
+     [
+      "repay existing debt",
+      true
+     ]
+    ]
+   ],
+   "source": "Form S-1, May 27, 2010 (summary of the filing)",
+   "facts": [
+    "F035"
+   ],
+   "end": 359.596,
+   "dur": 11.34
+  },
+  {
+   "id": "6.2b",
+   "scene": "06",
+   "type": "N",
+   "cue": "at that point",
+   "cue_time": 359.696,
+   "start": 359.596,
+   "big": "$5.0B",
+   "sub": "long-term debt, January 2010",
+   "source": "Form S-1, May 2010",
+   "facts": [
+    "F035"
+   ],
+   "end": 364.376,
+   "dur": 4.78
+  },
+  {
+   "id": "6.3",
+   "scene": "06",
+   "type": "C",
+   "cue": "million against",
+   "cue_time": 365.276,
+   "start": 364.376,
+   "chart": "compare",
+   "bars": [
+    [
+     "IPO, at most",
+     0.8,
+     "cream"
+    ],
+    [
+     "Long-term debt",
+     5.0,
+     "amber"
+    ]
+   ],
+   "unit": "$B",
+   "source": "Form S-1, May 2010",
+   "facts": [
+    "F035"
+   ],
+   "end": 372.016,
+   "dur": 7.64
+  },
+  {
+   "id": "6.4",
+   "scene": "06",
+   "type": "M",
+   "cue": "it never happened",
+   "cue_time": 372.116,
+   "start": 372.016,
+   "diagram": "stamp",
+   "text": "WITHDRAWN",
+   "sub": "March 29, 2013",
+   "source": "Fortune, Mar 29, 2013",
+   "facts": [
+    "F036"
+   ],
+   "end": 378.836,
+   "dur": 6.82
+  },
+  {
+   "id": "6.5",
+   "scene": "06",
+   "type": "S",
+   "cue": "the exit was",
+   "cue_time": 378.936,
+   "start": 378.836,
+   "pid": "P17",
+   "desc": "A locked glass door at night, chain and padlock, rain on the glass",
+   "overlay": "The bill kept coming.",
+   "end": 383.123,
+   "dur": 4.287
+  },
+  {
+   "id": "7.1",
+   "scene": "07",
+   "type": "N",
+   "cue": "so what did",
+   "cue_time": 383.273,
+   "start": 383.123,
+   "big": "Let’s do the math.",
+   "style": "title",
+   "end": 386.853,
+   "dur": 3.73
+  },
+  {
+   "id": "7.2",
+   "scene": "07",
+   "type": "C",
+   "cue": "in fiscal",
+   "cue_time": 386.953,
+   "start": 386.853,
+   "chart": "bars",
+   "bars": [
+    [
+     "FY11",
+     442
+    ],
+    [
+     "FY12",
+     480
+    ],
+    [
+     "FY13",
+     524
+    ],
+    [
+     "FY14",
+     451
+    ],
+    [
+     "FY15",
+     429
+    ],
+    [
+     "FY16",
+     457
+    ]
+   ],
+   "unit": "$M interest expense",
+   "bracket": [
+    0,
+    2,
+    "≈ $1.4B"
+   ],
+   "source": "10-K FY2015 Ex. 12; 10-K FY2016",
+   "facts": [
+    "F013",
+    "F007"
+   ],
+   "end": 395.413,
+   "dur": 8.56
+  },
+  {
+   "id": "7.3",
+   "scene": "07",
+   "type": "C",
+   "cue": "over",
+   "cue_time": 395.513,
+   "start": 395.413,
+   "chart": "bars",
+   "bars": [
+    [
+     "FY11",
+     442
+    ],
+    [
+     "FY12",
+     480
+    ],
+    [
+     "FY13",
+     524
+    ],
+    [
+     "FY14",
+     451
+    ],
+    [
+     "FY15",
+     429
+    ],
+    [
+     "FY16",
+     457
+    ]
+   ],
+   "unit": "$M interest expense",
+   "total": "≈ $2.8B in six years",
+   "source": "Our arithmetic from the 10-Ks",
+   "facts": [
+    "F013",
+    "F007"
+   ],
+   "end": 402.153,
+   "dur": 6.74
+  },
+  {
+   "id": "7.4",
+   "scene": "07",
+   "type": "S",
+   "cue": "now put that",
+   "cue_time": 402.253,
+   "start": 402.153,
+   "pid": "P18",
+   "desc": "A dim stockroom, half-empty racks, a single work lamp",
+   "callout": {
+    "text": "What it invested in itself"
+   },
+   "end": 405.313,
+   "dur": 3.16
+  },
+  {
+   "id": "7.5",
+   "scene": "07",
+   "type": "C",
+   "cue": "in fiscal",
+   "cue_time": 405.413,
+   "start": 405.313,
+   "chart": "compare",
+   "bars": [
+    [
+     "Capital expenditure",
+     252,
+     "blue"
+    ],
+    [
+     "Interest expense",
+     457,
+     "amber"
+    ]
+   ],
+   "unit": "$M, fiscal 2016",
+   "source": "Toys “R” Us 10-K, fiscal 2016",
+   "facts": [
+    "F007",
+    "F009"
+   ],
+   "end": 418.893,
+   "dur": 13.58
+  },
+  {
+   "id": "7.5b",
+   "scene": "07",
+   "type": "N",
+   "cue": "almost twice",
+   "cue_time": 418.993,
+   "start": 418.893,
+   "big": "1.8×",
+   "sub": "interest vs. investment in its own future",
+   "source": "Our arithmetic: $457M ÷ $252M",
+   "facts": [
+    "F007",
+    "F009"
+   ],
+   "end": 422.173,
+   "dur": 3.28
+  },
+  {
+   "id": "7.6",
+   "scene": "07",
+   "type": "C",
+   "cue": "and that was",
+   "cue_time": 422.273,
+   "start": 422.173,
+   "chart": "compare",
+   "bars": [
+    [
+     "Operating profit",
+     460,
+     "cream"
+    ],
+    [
+     "Interest expense",
+     457,
+     "amber"
+    ]
+   ],
+   "unit": "$M",
+   "title": "Fiscal 2016",
+   "gap": "$3M left",
+   "source": "10-K FY2016; our arithmetic",
+   "facts": [
+    "F006",
+    "F007"
+   ],
+   "end": 429.773,
+   "dur": 7.6
+  },
+  {
+   "id": "7.7",
+   "scene": "07",
+   "type": "N",
+   "cue": "and that $460",
+   "cue_time": 429.873,
+   "start": 429.773,
+   "style": "equation",
+   "rows": [
+    [
+     "Operating profit",
+     "$460M"
+    ],
+    [
+     "− FAO Schwarz brand sale (one-time)",
+     "$45M"
+    ],
+    [
+     "= Without it",
+     "$415M"
+    ]
+   ],
+   "source": "10-K FY2016, Other income, net; our arithmetic",
+   "facts": [
+    "F006",
+    "F039"
+   ],
+   "end": 437.153,
+   "dur": 7.38
+  },
+  {
+   "id": "7.7b",
+   "scene": "07",
+   "type": "N",
+   "cue": "without it",
+   "cue_time": 437.253,
+   "start": 437.153,
+   "style": "equation",
+   "rows": [
+    [
+     "Without the gain",
+     "$415M"
+    ],
+    [
+     "Interest",
+     "$457M"
+    ]
+   ],
+   "source": "10-K FY2016, Other income, net; our arithmetic",
+   "facts": [
+    "F006",
+    "F039",
+    "F007"
+   ],
+   "end": 440.653,
+   "dur": 3.5
+  },
+  {
+   "id": "7.8",
+   "scene": "07",
+   "type": "C",
+   "cue": "after taxes",
+   "cue_time": 440.753,
+   "start": 440.653,
+   "chart": "bars",
+   "bars": [
+    [
+     "Net result FY2016",
+     -36,
+     "red"
+    ]
+   ],
+   "unit": "$M",
+   "label": "Net loss: $36M",
+   "source": "Toys “R” Us 10-K, fiscal 2016",
+   "facts": [
+    "F008"
+   ],
+   "end": 446.233,
+   "dur": 5.58
+  },
+  {
+   "id": "7.9",
+   "scene": "07",
+   "type": "N",
+   "cue": "now imagine",
+   "cue_time": 446.333,
+   "start": 446.233,
+   "big": "What if…",
+   "sub": "interest had stayed at the pre-buyout $130M a year?",
+   "source": "10-K FY2005 (FY2004 interest)",
+   "facts": [
+    "F020"
+   ],
+   "end": 453.913,
+   "dur": 7.68
+  },
+  {
+   "id": "7.10",
+   "scene": "07",
+   "type": "N",
+   "cue": "this is our model",
+   "cue_time": 454.013,
+   "start": 453.913,
+   "style": "stamp",
+   "big": "OUR MODEL",
+   "sub": "not history",
+   "end": 456.013,
+   "dur": 2.1
+  },
+  {
+   "id": "7.11",
+   "scene": "07",
+   "type": "C",
+   "cue": "the extra",
+   "cue_time": 456.113,
+   "start": 456.013,
+   "chart": "bars",
+   "bars": [
+    [
+     "Actual capex FY2016",
+     252,
+     "blue"
+    ],
+    [
+     "Hypothetical",
+     579,
+     "dashed",
+     "≈ $580M"
+    ]
+   ],
+   "unit": "$M",
+   "footnote": "Assumes the fiscal 2004 interest level ($130M)",
+   "source": "Our model from the 10-Ks",
+   "facts": [
+    "F007",
+    "F009",
+    "F020"
+   ],
+   "end": 466.13,
+   "dur": 10.117
+  },
+  {
+   "id": "8.1",
+   "scene": "08",
+   "type": "S",
+   "cue": "and remember",
+   "cue_time": 466.28,
+   "start": 466.13,
+   "pid": "P19",
+   "desc": "Aerial view at golden hour: a huge big-box store and car park, blank roof",
+   "callout": {
+    "text": "Not a dying corner store"
+   },
+   "end": 469.72,
+   "dur": 3.59
+  },
+  {
+   "id": "8.1b",
+   "scene": "08",
+   "type": "N",
+   "cue": "in early",
+   "cue_time": 469.82,
+   "start": 469.72,
+   "big": "1,691 stores",
+   "sub": "early 2017",
+   "source": "Toys “R” Us 10-K, fiscal 2016",
+   "facts": [
+    "F012"
+   ],
+   "end": 475.4,
+   "dur": 5.68
+  },
+  {
+   "id": "8.2",
+   "scene": "08",
+   "type": "M",
+   "cue": "879",
+   "cue_time": 476.0,
+   "start": 475.4,
+   "diagram": "map",
+   "us": 879,
+   "abroad": 812,
+   "licensed": 257,
+   "source": "Toys “R” Us 10-K, fiscal 2016",
+   "facts": [
+    "F012"
+   ],
+   "end": 484.72,
+   "dur": 9.32
+  },
+  {
+   "id": "8.3",
+   "scene": "08",
+   "type": "N",
+   "cue": "that year it sold",
+   "cue_time": 484.82,
+   "start": 484.72,
+   "big": "$11.5B",
+   "sub": "in sales of toys, baby products and games",
+   "source": "Toys “R” Us 10-K, fiscal 2016",
+   "facts": [
+    "F005"
+   ],
+   "end": 490.66,
+   "dur": 5.94
+  },
+  {
+   "id": "8.3b",
+   "scene": "08",
+   "type": "N",
+   "cue": "by its own",
+   "cue_time": 490.76,
+   "start": 490.66,
+   "big": "“The leading specialty retailer of toys and baby products in the world”",
+   "sub": "its own description",
+   "style": "statement",
+   "source": "Toys “R” Us 10-K, fiscal 2016",
+   "facts": [
+    "F021"
+   ],
+   "end": 496.86,
+   "dur": 6.2
+  },
+  {
+   "id": "8.4",
+   "scene": "08",
+   "type": "C",
+   "cue": "but the sales",
+   "cue_time": 496.96,
+   "start": 496.86,
+   "chart": "two_points",
+   "points": [
+    [
+     "FY2014",
+     12.4
+    ],
+    [
+     "FY2016",
+     11.5
+    ]
+   ],
+   "unit": "$B net sales",
+   "label": "−6.6%",
+   "source": "10-K FY2016; our arithmetic",
+   "facts": [
+    "F005"
+   ],
+   "end": 506.32,
+   "dur": 9.46
+  },
+  {
+   "id": "8.5",
+   "scene": "08",
+   "type": "S",
+   "cue": "a slip like",
+   "cue_time": 506.42,
+   "start": 506.32,
+   "pid": "P20",
+   "desc": "Close-up: a heavy padlock on a rolled-down shop shutter",
+   "end": 511.08,
+   "dur": 4.76
+  },
+  {
+   "id": "8.6",
+   "scene": "08",
+   "type": "N",
+   "cue": "what they struggle",
+   "cue_time": 511.18,
+   "start": 511.08,
+   "big": "A slip + a fixed bill",
+   "style": "statement",
+   "end": 515.988,
+   "dur": 4.908
+  },
+  {
+   "id": "9.1",
+   "scene": "09",
+   "type": "N",
+   "cue": "so did amazon",
+   "cue_time": 516.138,
+   "start": 515.988,
+   "style": "sting",
+   "big": "THE MYTH",
+   "sub": "vs THE NUMBER",
+   "end": 519.578,
+   "dur": 3.59
+  },
+  {
+   "id": "9.2",
+   "scene": "09",
+   "type": "S",
+   "cue": "here's the myth",
+   "cue_time": 519.678,
+   "start": 519.578,
+   "pid": "P21",
+   "desc": "A plain cardboard box on a suburban doorstep at night, rain, porch light",
+   "callout": {
+    "kicker": "The myth",
+    "text": "Amazon killed Toys “R” Us"
+   },
+   "end": 526.378,
+   "dur": 6.8
+  },
+  {
+   "id": "9.3",
+   "scene": "09",
+   "type": "N",
+   "cue": "part of that",
+   "cue_time": 526.478,
+   "start": 526.378,
+   "big": "True: sales fell",
+   "sub": "−6.6% in two years",
+   "source": "Toys “R” Us 10-K, fiscal 2016",
+   "facts": [
+    "F005"
+   ],
+   "end": 529.378,
+   "dur": 3.0
+  },
+  {
+   "id": "9.4",
+   "scene": "09",
+   "type": "C",
+   "cue": "but here is",
+   "cue_time": 529.478,
+   "start": 529.378,
+   "chart": "bars",
+   "bars": [
+    [
+     "FY14",
+     191,
+     "cream"
+    ],
+    [
+     "FY15",
+     378,
+     "cream"
+    ],
+    [
+     "FY16",
+     460,
+     "cream"
+    ]
+   ],
+   "unit": "$M operating profit",
+   "source": "Toys “R” Us 10-K, fiscal 2016",
+   "facts": [
+    "F006"
+   ],
+   "end": 540.418,
+   "dur": 11.04
+  },
+  {
+   "id": "9.4b",
+   "scene": "09",
+   "type": "N",
+   "cue": "competition squeezed",
+   "cue_time": 540.518,
+   "start": 540.418,
+   "big": "It squeezed sales.",
+   "sub": "It didn’t erase the profit.",
+   "style": "statement",
+   "end": 544.418,
+   "dur": 4.0
+  },
+  {
+   "id": "9.5",
+   "scene": "09",
+   "type": "C",
+   "cue": "what matched",
+   "cue_time": 544.518,
+   "start": 544.418,
+   "chart": "grouped",
+   "groups": [
+    [
+     "FY14",
+     191,
+     451
+    ],
+    [
+     "FY15",
+     378,
+     429
+    ],
+    [
+     "FY16",
+     460,
+     457
+    ]
+   ],
+   "names": [
+    "Operating profit",
+    "Interest expense"
+   ],
+   "unit": "$M",
+   "source": "Toys “R” Us 10-K, fiscal 2016",
+   "facts": [
+    "F006",
+    "F007"
+   ],
+   "end": 549.018,
+   "dur": 4.6
+  },
+  {
+   "id": "9.6",
+   "scene": "09",
+   "type": "S",
+   "cue": "and there's a second",
+   "cue_time": 549.118,
+   "start": 549.018,
+   "pid": "P22",
+   "desc": "A paper wall calendar with one date circled in red, out of focus",
+   "end": 553.018,
+   "dur": 4.0
+  },
+  {
+   "id": "9.7",
+   "scene": "09",
+   "type": "C",
+   "cue": "in early",
+   "cue_time": 553.118,
+   "start": 553.018,
+   "chart": "debtbar",
+   "total": 4.76,
+   "due": 2.15,
+   "unit": "$B",
+   "label": "≈ $4.8B of debt · $2.15B due in fiscal 2018–19",
+   "source": "Toys “R” Us 10-K, fiscal 2016",
+   "facts": [
+    "F010",
+    "F011"
+   ],
+   "end": 563.318,
+   "dur": 10.3
+  },
+  {
+   "id": "9.8",
+   "scene": "09",
+   "type": "N",
+   "cue": "even by",
+   "cue_time": 563.418,
+   "start": 563.318,
+   "big": "$792M",
+   "sub": "adjusted EBITDA, fiscal 2016 · the company’s own non-GAAP measure",
+   "source": "Toys “R” Us 10-K, fiscal 2016",
+   "facts": [
+    "F040"
+   ],
+   "end": 570.778,
+   "dur": 7.46
+  },
+  {
+   "id": "9.8b",
+   "scene": "09",
+   "type": "C",
+   "cue": "take out",
+   "cue_time": 570.878,
+   "start": 570.778,
+   "chart": "waterfall",
+   "steps": [
+    [
+     "Adj. EBITDA",
+     792
+    ],
+    [
+     "Interest",
+     -457
+    ],
+    [
+     "Capex",
+     -252
+    ],
+    [
+     "Left",
+     83
+    ]
+   ],
+   "unit": "$M",
+   "footnote": "Our arithmetic. Not cash flow; before taxes and debt repayment.",
+   "source": "Toys “R” Us 10-K, fiscal 2016",
+   "facts": [
+    "F040",
+    "F007",
+    "F009"
+   ],
+   "end": 577.458,
+   "dur": 6.68
+  },
+  {
+   "id": "9.9",
+   "scene": "09",
+   "type": "S",
+   "cue": "a company whose",
+   "cue_time": 577.558,
+   "start": 577.458,
+   "pid": "P14",
+   "desc": "Glass office tower (lenders), reused",
+   "callout": {
+    "text": "It has to borrow again"
+   },
+   "end": 582.498,
+   "dur": 5.04
+  },
+  {
+   "id": "9.9b",
+   "scene": "09",
+   "type": "N",
+   "cue": "it has to",
+   "cue_time": 582.598,
+   "start": 582.498,
+   "big": "It has to borrow again",
+   "sub": "from lenders who can read these numbers",
+   "style": "statement",
+   "end": 587.698,
+   "dur": 5.2
+  },
+  {
+   "id": "9.10",
+   "scene": "09",
+   "type": "M",
+   "cue": "and the strangest",
+   "cue_time": 587.798,
+   "start": 587.698,
+   "diagram": "timeline",
+   "years": [
+    1948,
+    2018
+   ],
+   "marks": [
+    [
+     2000,
+     "Once, partners",
+     "pulse"
+    ]
+   ],
+   "end": 593.919,
+   "dur": 6.221
+  },
+  {
+   "id": "10.1",
+   "scene": "10",
+   "type": "M",
+   "cue": "back to the",
+   "cue_time": 594.069,
+   "start": 593.919,
+   "diagram": "timeline",
+   "years": [
+    1998,
+    2010
+   ],
+   "marks": [
+    [
+     2000,
+     "2000",
+     "amber"
+    ]
+   ],
+   "end": 597.169,
+   "dur": 3.25
+  },
+  {
+   "id": "10.2",
+   "scene": "10",
+   "type": "S",
+   "cue": "in 2000",
+   "cue_time": 597.269,
+   "start": 597.169,
+   "pid": "P23",
+   "desc": "A beige 2000-era computer with a CRT monitor at night, abstract web page, no words",
+   "ai": true,
+   "callout": {
+    "kicker": "2000",
+    "text": "An online alliance with Amazon",
+    "source": "10-K, fiscal 2005"
+   },
+   "facts": [
+    "F014"
+   ],
+   "end": 605.689,
+   "dur": 8.52
+  },
+  {
+   "id": "10.3",
+   "scene": "10",
+   "type": "N",
+   "cue": "for years",
+   "cue_time": 605.789,
+   "start": 605.689,
+   "big": "Toys “R” Us online",
+   "sub": "= a store built with Amazon",
+   "style": "statement",
+   "facts": [
+    "F014"
+   ],
+   "end": 611.849,
+   "dur": 6.16
+  },
+  {
+   "id": "10.4",
+   "scene": "10",
+   "type": "M",
+   "cue": "it was meant",
+   "cue_time": 611.949,
+   "start": 611.849,
+   "diagram": "timeline",
+   "years": [
+    2000,
+    2010
+   ],
+   "marks": [
+    [
+     2000,
+     "10-year deal",
+     "amber"
+    ],
+    [
+     2004,
+     "it broke",
+     "red"
+    ]
+   ],
+   "facts": [
+    "F037"
+   ],
+   "end": 615.629,
+   "dur": 3.78
+  },
+  {
+   "id": "10.5",
+   "scene": "10",
+   "type": "S",
+   "cue": "in may",
+   "cue_time": 615.729,
+   "start": 615.629,
+   "pid": "P24",
+   "desc": "Courthouse exterior with columns, overcast, blank frieze",
+   "callout": {
+    "kicker": "May 2004",
+    "text": "Toys “R” Us sues Amazon",
+    "source": "10-K, fiscal 2005"
+   },
+   "facts": [
+    "F015"
+   ],
+   "end": 619.189,
+   "dur": 3.56
+  },
+  {
+   "id": "10.6",
+   "scene": "10",
+   "type": "D",
+   "cue": "its complaint",
+   "cue_time": 619.289,
+   "start": 619.189,
+   "label": "The complaint · summary",
+   "style": "fields",
+   "lines": [
+    [
+     [
+      "Claim: ",
+      false
+     ],
+     [
+      "sole",
+      true
+     ],
+     [
+      " right to sell toys, games and baby products on Amazon",
+      false
+     ]
+    ],
+    [
+     [
+      "Problem: other sellers let in",
+      false
+     ]
+    ]
+   ],
+   "source": "Toys “R” Us 10-Q, Q1 fiscal 2004",
+   "facts": [
+    "F037"
+   ],
+   "end": 629.949,
+   "dur": 10.76
+  },
+  {
+   "id": "10.7",
+   "scene": "10",
+   "type": "N",
+   "cue": "amazon's answer",
+   "cue_time": 630.049,
+   "start": 629.949,
+   "style": "split",
+   "left": "Toys “R” Us: we had exclusivity",
+   "right": "Amazon: you didn’t stock enough",
+   "source": "10-Q, Q1 fiscal 2004",
+   "facts": [
+    "F037"
+   ],
+   "end": 634.689,
+   "dur": 4.74
+  },
+  {
+   "id": "10.8",
+   "scene": "10",
+   "type": "S",
+   "cue": "in march",
+   "cue_time": 634.789,
+   "start": 634.689,
+   "pid": "P25",
+   "desc": "Close-up of a wooden gavel on a desk",
+   "callout": {
+    "kicker": "March 2006",
+    "text": "Court ends the alliance, rejects Amazon’s counterclaim",
+    "source": "10-K, fiscal 2005"
+   },
+   "facts": [
+    "F015"
+   ],
+   "end": 642.609,
+   "dur": 7.92
+  },
+  {
+   "id": "10.9",
+   "scene": "10",
+   "type": "N",
+   "cue": "in 2009",
+   "cue_time": 642.709,
+   "start": 642.609,
+   "big": "$51M",
+   "sub": "Amazon’s settlement, 2009",
+   "source": "TechCrunch, June 2009",
+   "facts": [
+    "F016"
+   ],
+   "end": 648.289,
+   "dur": 5.68
+  },
+  {
+   "id": "10.10",
+   "scene": "10",
+   "type": "N",
+   "cue": "so did that",
+   "cue_time": 648.389,
+   "start": 648.289,
+   "big": "Did it kill Toys “R” Us?",
+   "sub": "No.",
+   "style": "statement",
+   "end": 652.449,
+   "dur": 4.16
+  },
+  {
+   "id": "10.11",
+   "scene": "10",
+   "type": "S",
+   "cue": "but it meant",
+   "cue_time": 652.549,
+   "start": 652.449,
+   "pid": "P23",
+   "desc": "Same 2000-era computer, dimmer (reused)",
+   "callout": {
+    "text": "Online, inside someone else’s store"
+   },
+   "end": 657.329,
+   "dur": 4.88
+  },
+  {
+   "id": "10.11b",
+   "scene": "10",
+   "type": "N",
+   "cue": "and then had",
+   "cue_time": 657.429,
+   "start": 657.329,
+   "big": "Then build its own store…",
+   "sub": "just as the buyout debt arrived",
+   "style": "statement",
+   "facts": [
+    "F003",
+    "F004"
+   ],
+   "end": 663.449,
+   "dur": 6.12
+  },
+  {
+   "id": "10.12",
+   "scene": "10",
+   "type": "M",
+   "cue": "two decisions",
+   "cue_time": 663.549,
+   "start": 663.449,
+   "diagram": "timeline",
+   "years": [
+    1998,
+    2018
+   ],
+   "marks": [
+    [
+     2000,
+     "Amazon alliance",
+     "amber"
+    ],
+    [
+     2005,
+     "Buyout debt",
+     "amber"
+    ]
+   ],
+   "facts": [
+    "F014",
+    "F003"
+   ],
+   "end": 675.289,
+   "dur": 11.84
+  },
+  {
+   "id": "11.1",
+   "scene": "11",
+   "type": "S",
+   "cue": "on the",
+   "cue_time": 675.439,
+   "start": 675.289,
+   "pid": "P26",
+   "desc": "Inside a closed toy superstore: bare shelves, one empty cart, half the lights off",
+   "ai": true,
+   "callout": {
+    "kicker": "Sept 18, 2017",
+    "text": "Chapter 11"
+   },
+   "facts": [
+    "F017"
+   ],
+   "end": 682.059,
+   "dur": 6.77
+  },
+  {
+   "id": "11.2",
+   "scene": "11",
+   "type": "N",
+   "cue": "at the time",
+   "cue_time": 682.159,
+   "start": 682.059,
+   "big": "$4.9B of debt",
+   "sub": "$1.7B due in 2019",
+   "source": "CNBC, Sept 18, 2017",
+   "facts": [
+    "F017"
+   ],
+   "end": 690.259,
+   "dur": 8.2
+  },
+  {
+   "id": "11.3",
+   "scene": "11",
+   "type": "S",
+   "cue": "the plan was",
+   "cue_time": 690.359,
+   "start": 690.259,
+   "pid": "P27",
+   "desc": "A winter street at night, light snow, a dark store front",
+   "overlay": "It didn’t work.",
+   "end": 694.499,
+   "dur": 4.24
+  },
+  {
+   "id": "11.3b",
+   "scene": "11",
+   "type": "N",
+   "cue": "the 2017 holiday",
+   "cue_time": 694.599,
+   "start": 694.499,
+   "big": "Holiday 2017",
+   "sub": "below the company’s worst-case projections",
+   "source": "Court motion, Mar 15, 2018",
+   "facts": [
+    "F018"
+   ],
+   "end": 699.619,
+   "dur": 5.12
+  },
+  {
+   "id": "11.4",
+   "scene": "11",
+   "type": "M",
+   "cue": "and on the",
+   "cue_time": 699.719,
+   "start": 699.619,
+   "diagram": "counter",
+   "frm": 735,
+   "to": 0,
+   "label": "U.S. stores: plan to liquidate all 735",
+   "source": "Court motion, Mar 15, 2018",
+   "facts": [
+    "F018"
+   ],
+   "end": 709.839,
+   "dur": 10.22
+  },
+  {
+   "id": "11.5",
+   "scene": "11",
+   "type": "N",
+   "cue": "the motion put",
+   "cue_time": 709.939,
+   "start": 709.839,
+   "big": "≈ 30,000 jobs",
+   "sub": "store and warehouse workers",
+   "source": "Court motion, Mar 15, 2018",
+   "facts": [
+    "F019"
+   ],
+   "end": 716.681,
+   "dur": 6.842
+  },
+  {
+   "id": "12.1",
+   "scene": "12",
+   "type": "S",
+   "cue": "the lesson",
+   "cue_time": 716.831,
+   "start": 716.681,
+   "pid": "P28",
+   "desc": "The toy aisle from far away, ceiling lights switching off row by row",
+   "end": 722.731,
+   "dur": 6.05
+  },
+  {
+   "id": "12.2",
+   "scene": "12",
+   "type": "N",
+   "cue": "it's simpler",
+   "cue_time": 722.831,
+   "start": 722.731,
+   "style": "checklist",
+   "rows": [
+    [
+     "A strong competitor",
+     "survivable"
+    ],
+    [
+     "A fixed bill",
+     "survivable"
+    ],
+    [
+     "Both at once",
+     "fatal"
+    ]
+   ],
+   "end": 735.111,
+   "dur": 12.38
+  },
+  {
+   "id": "12.3",
+   "scene": "12",
+   "type": "C",
+   "cue": "toys r us had",
+   "cue_time": 735.211,
+   "start": 735.111,
+   "chart": "share",
+   "series": [
+    [
+     "Toys “R” Us",
+     [
+      18.3,
+      16.8
+     ],
+     "cream"
+    ],
+    [
+     "Walmart",
+     [
+      16.3,
+      17.4
+     ],
+     "amber"
+    ]
+   ],
+   "years": [
+    "1997",
+    "1998"
+   ],
+   "unit": "% of U.S. toy sales",
+   "flag": "It survived that",
+   "source": "NPD Group data via AP, 1999",
+   "facts": [
+    "F028"
+   ],
+   "end": 740.481,
+   "dur": 5.37
+  },
+  {
+   "id": "12.3b",
+   "scene": "12",
+   "type": "C",
+   "cue": "what it couldn't",
+   "cue_time": 740.581,
+   "start": 740.481,
+   "chart": "compare",
+   "bars": [
+    [
+     "Operating profit",
+     460,
+     "cream"
+    ],
+    [
+     "Interest expense",
+     457,
+     "amber"
+    ]
+   ],
+   "unit": "$M",
+   "title": "Fiscal 2016",
+   "source": "Toys “R” Us 10-K, fiscal 2016",
+   "facts": [
+    "F006",
+    "F007"
+   ],
+   "end": 750.191,
+   "dur": 9.71
+  },
+  {
+   "id": "12.4",
+   "scene": "12",
+   "type": "S",
+   "cue": "now your turn",
+   "cue_time": 750.291,
+   "start": 750.191,
+   "img": "visuals/stills/P03_b.png",
+   "pid": "P03",
+   "endscreen": true,
+   "question": "Which Toys “R” Us was yours?",
+   "question2": "The city, and the last thing you bought there",
+   "end": 763.351,
+   "dur": 13.16
+  },
+  {
+   "id": "12.5",
+   "scene": "12",
+   "type": "N",
+   "cue": "next week",
+   "cue_time": 763.451,
+   "start": 763.351,
+   "style": "endscreen",
+   "big": "Next: Bed Bath & Beyond",
+   "sub": "a very different collapse",
+   "end": 771.822,
+   "dur": 8.471
+  }
+ ]
+}

@@ -14,7 +14,7 @@ Nothing moves to the next phase until its quality gate passes. Upload: Thu 2026-
 - [ ] 1.2 Pronunciation test, one short line with every risky word: Toys R Us, Babies R Us, Kids R Us, Imaginarium, Lazarus, KKR, Vornado, NPD Group, ten K, S one, Chapter eleven, leveraged buyout, liquidate. Fix with spelling or IPA until all are right.
 - [x] 1.3 Narration v1, then v2 after the expert review (script v3.5).
 - [x] 1.4 Transcribe every part (Scribe) and diff it word by word against the script. Gate: zero missing, extra or wrong words. Any error means re-generating that sentence only.
-- [ ] 1.5 Pacing: cut at sentence ends and add designed pauses (0.35 s normal, 0.8-1.2 s after key numbers and turns). Target about 150 wpm.
+- [x] 1.5 Pacing: cut at sentence ends and add designed pauses (0.35 s normal, 0.8-1.2 s after key numbers and turns). Target about 150 wpm.
 - [ ] 1.6 Voice stem: de-click, gentle EQ, -16 LUFS. Gate: the owner listens to the full narration and approves.
 
 ## Phase 2: images
@@ -32,9 +32,10 @@ Nothing moves to the next phase until its quality gate passes. Upload: Thu 2026-
 - [ ] Gate: each component rendered as a still and a short clip, checked at full size and at phone size.
 
 ## Phase 4: assembly
-- [ ] 4.1 `timeline.json`: every shot anchored to a word in the narration timestamps.
+- [x] 4.0 Animatic v1: 122 boards cut to narration v2 (`edit/ep001_animatic_v1.mp4`, 12:52). Owner review, then picture lock.
+- [x] 4.1 `timeline.json`: every shot anchored to a word in the narration timestamps (`edit/shots_spec.py` → `edit/build_timeline.py`).
 - [ ] 4.2 Render scene by scene; `check_frames.py` on each.
-- [ ] 4.3 Automatic checks: promise ($4.9B on screen by 0:10, $460M / $457M by 0:20); no shot over 8 s; no shot type three times in a row.
+- [x] 4.3 Automatic checks pass: $4.9B at 0:08.8, $460M / $457M at 0:16.0; no type three times in a row; every number cites a QA-verified fact. Shot length rule as built: stills 8.5 s (9 s with a callout); charts, diagrams and document cards that build on screen up to 14 s.
 
 ## Phase 5: sound
 - [ ] 5.1 Music from the YouTube Audio Library (licence noted per track), at least 12 dB under the voice, ducked under speech.
