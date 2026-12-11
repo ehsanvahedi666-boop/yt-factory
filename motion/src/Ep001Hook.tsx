@@ -301,7 +301,7 @@ const S6: React.FC = () => {
 
 /* ============ S7 1053–1210: "Everyone says Amazon killed…" over the empty aisle ============ */
 const S7: React.FC = () => {
-  const g = useG(1048);
+  const g = useG(1053);
   const strike = prog(g, 1158, 1170, Easing.inOut(Easing.cubic));
   const hurt = prog(g, 1163, 1176, ease);
   const shade = prog(g, 1050, 1068);
@@ -315,7 +315,7 @@ const S7: React.FC = () => {
         <div style={{fontFamily: serif, fontWeight: 700, fontSize: 118, color: C.cream, textShadow: '0 10px 40px rgba(0,0,0,0.7)', whiteSpace: 'nowrap', position: 'relative'}}>
           <Word g={g} at={1072}>Amazon</Word>{' '}
           <span style={{position: 'relative', display: 'inline-block'}}>
-            <Word g={g} at={1094} style={{opacity: 1 - 0.55 * strike}}>killed</Word>
+            <span style={{opacity: 1 - 0.55 * strike}}><Word g={g} at={1094}>killed</Word></span>
             <span style={{position: 'absolute', left: -6, right: -6, top: '54%', height: 12, background: C.amber, borderRadius: 6, transform: `scaleX(${strike}) rotate(-3deg)`, transformOrigin: 'left center'}} />
             <span style={{position: 'absolute', left: '50%', top: -96, transform: `translate(-50%, ${(1 - hurt) * 20}px) rotate(-4deg)`, opacity: hurt, fontStyle: 'italic', color: C.amber, fontSize: 96}}>hurt</span>
           </span>{' '}
@@ -397,8 +397,8 @@ export const Ep001Hook: React.FC = () => (
     <Sequence from={265} durationInFrames={222}><Fade inF={8} outF={7} dur={222} kind="whip" dir={-1}><S3 /></Fade></Sequence>
     <Sequence from={481} durationInFrames={58}><Fade inF={6} outF={8} dur={58} kind="whip"><S4 /></Fade></Sequence>
     <Sequence from={532} durationInFrames={350}><Fade inF={8} outF={6} dur={350}><S5 /></Fade></Sequence>
-    <Sequence from={878} durationInFrames={178}><Fade inF={8} outF={10} dur={178}><S6 /></Fade></Sequence>
-    <Sequence from={1048} durationInFrames={158}><Fade inF={10} outF={0} dur={158}><S7 /></Fade></Sequence>
+    <Sequence from={878} durationInFrames={176}><Fade inF={8} outF={8} dur={176}><S6 /></Fade></Sequence>
+    <Sequence from={1053} durationInFrames={153}><Fade inF={8} outF={0} dur={153}><S7 /></Fade></Sequence>
     <Sequence from={1206} durationInFrames={90}><Fade inF={0} outF={0} dur={90}><S8 /></Fade></Sequence>
     <Sequence from={1294} durationInFrames={37}><Fade inF={0} outF={0} dur={37}><S9 /></Fade></Sequence>
     <Finish />
