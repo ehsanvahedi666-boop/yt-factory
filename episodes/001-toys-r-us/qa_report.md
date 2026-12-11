@@ -1,3 +1,68 @@
+# QA gate 1, script v3.5 changes (2026-12-11)
+
+Result: **FAIL** (narration cleared; the fixes touch only Visual lines, Facts lines, the storyboard and one locator)
+
+- QA agent: independent (did not write the script). Scope: `diff /tmp/script_v34.md script.md`, new facts F038-F040, and the files those changes affect.
+- `python3 pipeline/validate.py episodes/001-toys-r-us`: **OK** (before and after the flag change). `python3 pipeline/check_performance.py script.md performance_script.md`: **OK**, all 12 scenes.
+- QA edited only this file and the three `verified_by_qa` flags below.
+
+## Facts verified against the sources (WebFetch, 2026-12-11)
+
+| Fact | Result |
+| --- | --- |
+| F038 | **Verified, set true.** 2002 Annual Report (Ex. 13), MD&A "Restructuring and Other Charges": the strategic initiatives "to reposition our worldwide business" led to "related restructuring and other charges of $698 million in 1998 and $396 million in 1995". The source does **not** say pre-tax or after-tax (it gives a pre-tax/after-tax split only for 2001). Fiscal 1998 = year ended Jan 30, 1999, net loss $(132)M (matches F027). |
+| F039 | **Verified, set true.** 10-K FY2016, Item 7 "Other Income, Net": $149M, up $61M, "primarily due to a $45 million gain on the sale of the FAO Schwarz brand". Statement of Operations order: SG&A 3,480, D&A 317, Other income, net (149), Total operating expenses 3,648, **Operating earnings 460**. So the gain is inside the $460M. |
+| F040 | **Verified, set true.** 10-K FY2016, Item 6 reconciliation: net loss (36) + tax 34 + net interest 455 + D&A 317 = EBITDA 770; adjustments net +22 (including gains on sales of assets of (46), which removes the FAO gain) = Adjusted EBITDA 792. The company calls it a non-GAAP measure and warns against undue reliance on it. **Locator error:** the "Adjusted EBITDA of $792 million" sentence is in Item 1, Overview, not Item 7 (fix 5). |
+
+Also re-checked: F010 balance sheet has no short-term borrowings line, so 4,642 + 119 = 4,761 is all balance-sheet debt and "about four point eight billion dollars of debt" is right. F032 (Nov 22, 2004, John Eyler) itself says "our Strategic Review continues", and F030 (Aug 11, 2004) is headed as a strategic review that includes exploring a sale. So "with the review already under way" is accurate.
+
+## Narration changes: all pass
+
+- **Scene 04, F038.** "after almost seven hundred million dollars of restructuring and other charges" is fair for $698M. It does not say pre-tax or claim the loss came only from the charges.
+- **Scene 05, CEO framing.** It is accurate (see above) and neutral. The editorial "Here's what makes the next part painful" is gone. Nothing suggests he misled anyone.
+- **Scene 05 cut** ("It can show the cost…"). The paragraph still ends cleanly.
+- **Scene 03 cut.** Narration flows: 1957 → "In early 1994…" (F025). F024 is no longer narrated (fix 1).
+- **Scene 07 arithmetic.**
+  - 442 + 480 + 524 = 1,446 → "about one point four billion" ✓.
+  - Six years: 1,446 + 451 + 429 + 457 = 2,783 → "about two point eight billion" ✓.
+  - 460 − 45 = 415 < 457 → "earned less than its interest bill" ✓. Removing only the FAO gain is conservative, because Other income also held other gains.
+- **Scene 09, F040.**
+  - 792 − 457 − 252 = 83 → "about eighty-three million" ✓.
+  - It is introduced as "a measure the company itself reported". It is never called cash or profit, and Adjusted EBITDA already excludes the FAO gain, so nothing is counted twice.
+- **"asked the court".** Scene 01 is followed at once by "At its bankruptcy filing"; scene 11 comes after Chapter 11. F018 says "the bankruptcy court" ✓.
+- **"debt" (scene 09), Walmart, corner store, license.** All fine.
+- **Risk.** No investment advice. No defamation risk found.
+
+## Required fixes
+
+1. **Scene 03.** The change log says "Map shot for 1984 removed", but it is still there.
+   - Visual line: delete "A world map lights up Canada and Singapore (1984). "
+   - Facts line: replace with `F022, F034, F023, F025`.
+2. **Facts lines.**
+   - Scene 04: `F033, F028, F027, F038, F026, F029, F020`.
+   - Scene 07: `F013, F007, F009, F006, F039, F008, F020`.
+   - Scene 09: `F005, F006, F007, F010, F011, F040, F009`.
+3. **On-screen arithmetic** (the header says every "our arithmetic" calculation is shown on screen).
+   - Scene 07 Visual, after "bars rise one by one", add: "A bracket over FY2011-FY2013: "≈ $1.4B". " After "Capital expenditure $252M", add: "Then "Operating profit $460M − $45M FAO Schwarz gain (one-time) = $415M", beside amber "Interest expense $457M". "
+   - Scene 09 Visual, after the debt card, add: "Card: "Adjusted EBITDA $792M (company's own non-GAAP measure) − interest $457M − capex $252M ≈ $83M", footnote "Our arithmetic. Not cash flow; before taxes and debt repayment.", source "10-K FY2016". "
+4. **`storyboard.md`** is still v1, built from v3.4, and it wins over the Visual lines. Rebuild it from v3.5 before production:
+   - remove shot 3.5 (the 1984 map);
+   - add shots for fix 3;
+   - optionally add "$698M restructuring and other charges" to card 4.6.
+5. **F040 locator** (research agent, not QA). Change "Item 7 Overview" to "Item 1, Overview". The rest of the locator (Item 6 reconciliation, EBITDA 770, Adjusted EBITDA 792) is correct.
+
+## Advisories (not blocking)
+
+- **a. Scene 07 "And even that included…"**
+  - Problem: "that" can be heard as the "almost nothing" left after interest.
+  - Clearer: "And that four hundred and sixty million included a one-time gain…"
+- **b. Header.**
+  - Narration is now 2,127 words (same counting method as v3.4).
+  - Update to "about 2127 narration words"; that is still about 16 minutes.
+- **c. "EBITDA".** Gate 2 checks the AI voice says it as one word ("ee-bit-dah"), not as letters.
+
+---
+
 # QA gate 1, script v3.4 final check (2026-12-11)
 
 Result: **PASS**

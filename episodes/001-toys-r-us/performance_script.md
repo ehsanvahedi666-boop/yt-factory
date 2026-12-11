@@ -119,7 +119,7 @@ Its interest bill that year was four hundred and fifty-seven million.
 Almost twice what it invested in its own future. [short pause]
 And that was the year it made four hundred and sixty million in operating profit.
 After interest, almost nothing was left. [short pause]
-And even that included a one-time gain of forty-five million dollars from selling the FAO Schwarz brand.
+And that four hundred and sixty million included a one-time gain of forty-five million dollars from selling the FAO Schwarz brand.
 Without it, the business earned LESS than its interest bill. [short pause]
 After taxes and everything else, it reported a net loss of thirty-six million dollars. [short pause]
 [thoughtful] Now imagine the same business, but with the interest bill it carried before the buyout.

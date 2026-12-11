@@ -572,7 +572,7 @@
         "locator": "MD&A: 'recorded related restructuring and other charges of $698 million in 1998 and $396 million in 1995'",
         "kind": "filing"
       },
-      "verified_by_qa": false
+      "verified_by_qa": true
     },
     {
       "id": "F039",
@@ -586,7 +586,7 @@
         "locator": "Item 7 MD&A, Other income, net: increase of $61 million primarily due to a $45 million gain on the sale of the FAO Schwarz brand; Consolidated Statements of Operations: Other income, net (149) above Operating earnings 460",
         "kind": "filing"
       },
-      "verified_by_qa": false
+      "verified_by_qa": true
     },
     {
       "id": "F040",
@@ -597,10 +597,10 @@
       "source": {
         "title": "Toys \"R\" Us, Inc. Form 10-K for fiscal year ended January 28, 2017",
         "url": "https://sec.gov/Archives/edgar/data/1005414/000100541417000011/tru201610k.htm",
-        "locator": "Item 7 Overview: 'Adjusted EBITDA of $792 million'; Item 6 reconciliation: EBITDA 770, Adjusted EBITDA 792",
+        "locator": "Item 1, Overview: 'Adjusted EBITDA of $792 million'; Item 6 reconciliation: EBITDA 770, Adjusted EBITDA 792",
         "kind": "filing"
       },
-      "verified_by_qa": false
+      "verified_by_qa": true
     }
   ]
 }

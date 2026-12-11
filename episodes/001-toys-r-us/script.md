@@ -2,7 +2,7 @@
 
 Title: Toys R Us: $460M Operating Profit. $457M Interest Bill. (2026-12-11, QA-fixed wording; chosen after the competitor review: the "not Amazon, the buyout" angle is already common; backup title: Amazon Didn't Kill Toys R Us Alone. This Number Did the Rest.)
 Thumbnail: "$4.9B IN DEBT" over a closing store. Promise rule: $4.9B on screen by about 0:10 (spoken about 0:16); $460M / $457M on screen by about 0:20 (spoken about 0:26 / 0:34). Gate 2 checks this against the real audio.
-Target length: about 16 minutes (about 2121 narration words at 145 wpm, plus about 1.5 minutes of chart pauses). Owner rule: never pad to reach a length.
+Target length: about 16 minutes (about 2127 narration words at 145 wpm, plus about 1.5 minutes of chart pauses). Owner rule: never pad to reach a length.
 Narrator: AI voice "Brian". Editor: Ehsan. No raven in this episode.
 Visuals: `storyboard.md` v1 (2026-12-11) is the shot list. Where it differs from a "Visual" line below (it adds photoreal AI scenes with no people, logos or readable text), the storyboard wins. Narration and facts are unchanged.
 
@@ -45,8 +45,8 @@ scene 05 extended with the 2004 strategic review, scene 03 of v2 moved to scene 
   Picture it: a Saturday morning, the doors slide open, and in front of you there's aisle after aisle of toys.
   For a generation of kids, it wasn't a shop. It was the destination.
   But by the time it reached that peak, the ground under it had already started to move.
-- **Visual:** illustrations in the channel's fixed style (not photoreal, no period-photo look, and no person who looks like Charles Lazarus or any real person): a 1948 corner shop, then a 1957 "supermarket" toy aisle with the backward R. A world map lights up Canada and Singapore (1984). A line chart of U.S. store count, 581 (FY1993) rising to 710 (FY1999), the peak marked in amber. Source: "Toys "R" Us 2002 Annual Report, ten-year summary".
-- **Facts:** F022, F034, F023, F024, F025
+- **Visual:** illustrations in the channel's fixed style (not photoreal, no period-photo look, and no person who looks like Charles Lazarus or any real person): a 1948 corner shop, then a 1957 "supermarket" toy aisle with the backward R. A line chart of U.S. store count, 581 (FY1993) rising to 710 (FY1999), the peak marked in amber. Source: "Toys "R" Us 2002 Annual Report, ten-year summary".
+- **Facts:** F022, F034, F023, F025
 
 ## Scene 04 (2:53) The cracks
 
@@ -62,7 +62,7 @@ scene 05 extended with the 2004 strategic review, scene 03 of v2 moved to scene 
   If you remember walking down those aisles, subscribe. Every week we take one company everyone thinks they understand and check it against its own numbers.
   Because the deal that would triple its interest bill hasn't happened yet. (Our arithmetic from [F020].)
 - **Visual:** a discount store front illustration with a red "TOYS" banner pulling arrows of shoppers away from a Toys "R" Us store. Market-share bars for 1997 and 1998 (TRU 18.3% → 16.8%; Walmart 16.3% → 17.4%), the crossing point marked in amber, source "NPD Group via AP, 1999". Two net-sales points only, FY1997 $11.0B and FY2004 $11.1B, joined by a dashed line labelled "7 years later" (no in-between years drawn). A row of 146 small store icons fading out: "Kids "R" Us closed, 2003-04".
-- **Facts:** F033, F028, F027, F026, F029, F020
+- **Facts:** F033, F028, F027, F038, F026, F029, F020
 
 ## Scene 05 (4:59) The fork in the road: 2004-2005
 
@@ -100,11 +100,11 @@ scene 05 extended with the 2004 strategic review, scene 03 of v2 moved to scene 
   In fiscal 2016, Toys "R" Us spent two hundred and fifty-two million dollars on capital expenditure [F009]. That's its investment in its stores and systems.
   Its interest bill that year was four hundred and fifty-seven million [F007]. Almost twice what it invested in its own future. (Our arithmetic from [F007] and [F009].)
   And that was the year it made four hundred and sixty million in operating profit [F006]. After interest, almost nothing was left.
-  And even that included a one-time gain of forty-five million dollars from selling the FAO Schwarz brand [F039]. Without it, the business earned less than its interest bill. (Our arithmetic from [F006], [F039] and [F007].)
+  And that four hundred and sixty million included a one-time gain of forty-five million dollars from selling the FAO Schwarz brand [F039]. Without it, the business earned less than its interest bill. (Our arithmetic from [F006], [F039] and [F007].)
   After taxes and everything else, it reported a net loss of thirty-six million dollars [F008].
   Now imagine the same business, but with the interest bill it carried before the buyout, about one hundred and thirty million dollars a year [F020]. This is our model, not history. The extra three hundred and twenty-seven million could have more than doubled its investment that year, from two hundred and fifty-two million to about five hundred and eighty million. (Our arithmetic from [F007], [F009] and [F020].)
-- **Visual:** bar chart of interest expense FY2011–FY2016, bars rise one by one (footnote: "FY2012 was a 53-week year"). The six bars stack into one amber column "≈ $2.8B". Then amber "Interest expense $457M" vs blue "Capital expenditure $252M". Last, a dashed bar "Our model: $579M", labelled "Hypothetical", footnote "assumes the pre-buyout interest level (FY2004)".
-- **Facts:** F013, F007, F009, F006, F008, F020
+- **Visual:** bar chart of interest expense FY2011–FY2016, bars rise one by one (footnote: "FY2012 was a 53-week year"). A bracket over FY2011-FY2013: "≈ $1.4B". The six bars stack into one amber column "≈ $2.8B". Then amber "Interest expense $457M" vs blue "Capital expenditure $252M". Then "Operating profit $460M − $45M FAO Schwarz gain (one-time) = $415M", beside amber "Interest expense $457M". Last, a dashed bar "Our model: $579M", labelled "Hypothetical", footnote "assumes the pre-buyout interest level (FY2004)".
+- **Facts:** F013, F007, F009, F006, F039, F008, F020
 
 ## Scene 08 (10:00) Still a giant
 
@@ -129,8 +129,8 @@ scene 05 extended with the 2004 strategic review, scene 03 of v2 moved to scene 
   Even by a measure the company itself reported, adjusted EBITDA, it earned seven hundred and ninety-two million dollars that year [F040]. Take out the interest and the money it invested in its stores and systems, and about eighty-three million was left. (Our arithmetic from [F040], [F007] and [F009].)
   A company whose interest bill matches its operating profit can't save up two billion dollars. It has to borrow again, from lenders who can read the same numbers you've just seen.
   And the strangest part of this story is that Toys "R" Us and Amazon were once partners.
-- **Visual:** signature "myth vs number" segment with its own sound cue. Left card "MYTH: Amazon killed it"; right, operating earnings rising $191M → $378M → $460M (FY2014–FY2016), then the amber interest bar slides in beside the last one. Debt card: "Long-term debt $4.76B (Jan 2017) · $2.15B due FY2018–2019", source "10-K FY2016". The 2000 marker pulses again.
-- **Facts:** F005, F006, F007, F010, F011
+- **Visual:** signature "myth vs number" segment with its own sound cue. Left card "MYTH: Amazon killed it"; right, operating earnings rising $191M → $378M → $460M (FY2014–FY2016), then the amber interest bar slides in beside the last one. Debt card: "Debt $4.76B (Jan 2017, incl. current portion) · $2.15B due FY2018–2019", source "10-K FY2016". Card: "Adjusted EBITDA $792M (company's own non-GAAP measure) − interest $457M − capex $252M ≈ $83M", footnote "Our arithmetic. Not cash flow; before taxes and debt repayment.", source "10-K FY2016". The 2000 marker pulses again.
+- **Facts:** F005, F006, F007, F010, F011, F040, F009
 
 ## Scene 10 (12:30) The open loop: the Amazon deal
 

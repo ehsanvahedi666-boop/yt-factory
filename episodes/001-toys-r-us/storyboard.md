@@ -1,6 +1,6 @@
-# Storyboard: 001-toys-r-us (v1, 2026-12-11)
+# Storyboard: 001-toys-r-us (v2, 2026-12-11)
 
-Built from `script.md` v3.4. Timestamps are the script's estimates; after the narration exists,
+Built from `script.md` v3.5. Timestamps are the script's estimates (v1 times; the real times come from narration v2); after the narration exists,
 every shot is re-timed to the word timestamps. The visual changes at least every 8 seconds.
 
 ## Shot types (the whole visual language of the film)
@@ -43,7 +43,6 @@ Master suffix added to every S prompt:
 | 3.2 | 1:41 | S | P05 close-up: a wooden crib next to a small stack of toy boxes in an old shop | X "Customers asked for toys" |
 | 3.3 | 1:52 | S | P06 1957: wide supermarket-style store with long toy aisles and shopping carts, Kodachrome look + AI tag | X "1957 · a toy supermarket" |
 | 3.4 | 2:02 | N | | a backward "R" drawn by us (no logo file) |
-| 3.5 | 2:08 | M | world map, Canada and Singapore light up | "1984 · first stores abroad" |
 | 3.6 | 2:18 | C | U.S. store line 581 to 710 | source line |
 | 3.7 | 2:31 | S | P03 toy aisle, "Picture it" push-in down the aisle | X "Peak · 710 U.S. stores" (style frame) |
 | 3.8 | 2:41 | S | P07 automatic doors opening on bright aisles, seen from outside in morning light | none |
@@ -56,7 +55,7 @@ Master suffix added to every S prompt:
 | 4.3 | 3:15 | S | P10 a discount store toy section at holiday time, deep red and green decorations, carts | none |
 | 4.4 | 3:22 | N | | "Your whole business is someone else's bait." |
 | 4.5 | 3:27 | C | market share bars 1997/1998, crossing in amber | "NPD Group via AP, 1999" |
-| 4.6 | 3:50 | N | | "-$132M · net loss, fiscal 1998" |
+| 4.6 | 3:50 | N | | "-$132M · net loss, fiscal 1998", small line "after $698M of restructuring and other charges" |
 | 4.7 | 3:57 | C | two sales points $11.0B / $11.1B, dashed "7 years later" | |
 | 4.8 | 4:15 | S | P11 a small children's clothing store with its shutter pulled half down | X "146 Kids "R" Us stores closed" |
 | 4.9 | 4:24 | M | 146 store icons fading | "2003-04" |
@@ -89,11 +88,11 @@ Master suffix added to every S prompt:
 ## Scene 07 Let's do the math (8:15-10:00)
 
 | 7.1 | 8:15 | N | | "Let's do the math." |
-| 7.2 | 8:20 | C | interest bars FY2011-FY2016 rising one by one | |
+| 7.2 | 8:20 | C | interest bars FY2011-FY2016 rising one by one; bracket over FY2011-FY2013 "≈ $1.4B" | |
 | 7.3 | 8:45 | C | bars stack to "≈ $2.8B" | |
 | 7.4 | 8:58 | S | P18 a dim stockroom with half-empty racks, a single work lamp | X "Investing in itself" |
 | 7.5 | 9:08 | C | $457M interest vs $252M capex | |
-| 7.6 | 9:25 | N | | "Operating profit $460M" then "Net loss $36M" |
+| 7.6 | 9:25 | N | | "Operating profit $460M" then "− $45M FAO Schwarz gain (one-time) = $415M" beside amber "Interest expense $457M"; then "Net loss $36M" |
 | 7.7 | 9:38 | C | dashed bar "Our model: $579M", "Hypothetical" | |
 
 ## Scene 08 Still a giant (10:00-11:07)
@@ -110,7 +109,8 @@ Master suffix added to every S prompt:
 | 9.2 | 11:13 | S | P21 a cardboard shipping box on a doorstep, rain, porch light | X "Myth: Amazon killed it" |
 | 9.3 | 11:25 | C | operating earnings $191M → $378M → $460M | |
 | 9.4 | 11:45 | C | interest bar slides in beside $460M | |
-| 9.5 | 11:58 | N | | "$4.76B long-term debt · $2.15B due FY2018-19" |
+| 9.5 | 11:58 | N | | "$4.76B debt · $2.15B due FY2018-19" |
+| 9.5b | 12:05 | N | | "Adjusted EBITDA $792M (company's own non-GAAP measure) − interest $457M − capex $252M ≈ $83M", footnote "Our arithmetic. Not cash flow; before taxes and debt repayment." |
 | 9.6 | 12:12 | S | P22 a calendar on an office wall with a red circle, shallow focus, no readable text | none |
 | 9.7 | 12:22 | M | 2000 marker pulses | "Once, they were partners." |
 
