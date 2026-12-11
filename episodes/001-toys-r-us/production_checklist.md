@@ -18,7 +18,7 @@ Nothing moves to the next phase until its quality gate passes. Upload: Thu 2026-
 - [ ] 1.6 Voice stem: de-click, gentle EQ, -16 LUFS. Gate: the owner listens to the full narration and approves.
 
 ## Phase 2: images
-- [ ] 2.1 All prompts locked in `visuals/prompts.json` (P01-P28 plus spares), with one shared style block so the film looks like one film.
+- [ ] 2.1 All prompts locked in `image_prompts.json` (P01-P28 plus spares), with one shared style block so the film looks like one film.
 - [ ] 2.2 Generate 2 variations per prompt; pick the best.
 - [ ] 2.3 Inspect every pick at full size. Gate: no faces, no logos, no readable or garbled text, no melted objects, right era. A failure means a re-roll with a fixed prompt.
 - [ ] 2.4 Upscale to 1920x1080 and apply one shared colour grade.

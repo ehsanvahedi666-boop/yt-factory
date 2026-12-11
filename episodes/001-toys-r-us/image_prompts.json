@@ -1,0 +1,118 @@
+{
+ "model": "gpt-image-2.5-sunburst",
+ "style": "Shot like a real documentary photograph on a 35mm lens, natural light only, soft film grain, slightly desaturated, realistic textures and imperfections. Widescreen 16:9. No people, no faces, no hands. No letters, words, numbers, logos or signs anywhere; any sign area is blank.",
+ "prompts": {
+  "P01": {
+   "text": "A huge closed-down toy superstore seen from its empty parking lot at night, around 2018. Flat suburban big-box building, dark glass entrance, front windows papered over from inside, one sodium street lamp casting orange light over wet asphalt, a single abandoned shopping cart in the foreground, light drizzle, cold blue sky. Quiet and melancholic.",
+   "full": "A huge closed-down toy superstore seen from its empty parking lot at night, around 2018. Flat suburban big-box building, dark glass entrance, front windows papered over from inside, one sodium street lamp casting orange light over wet asphalt, a single abandoned shopping cart in the foreground, light drizzle, cold blue sky. Quiet and melancholic. Shot like a real documentary photograph on a 35mm lens, natural light only, soft film grain, slightly desaturated, realistic textures and imperfections. Widescreen 16:9. No people, no faces, no hands. No letters, words, numbers, logos or signs anywhere; any sign area is blank."
+  },
+  "P02": {
+   "text": "A single colorful toy box lying on the polished floor in the middle of a very wide, empty store aisle with bare metal shelves, cold overhead light, low camera angle close to the floor. Lonely, still.",
+   "full": "A single colorful toy box lying on the polished floor in the middle of a very wide, empty store aisle with bare metal shelves, cold overhead light, low camera angle close to the floor. Lonely, still. Shot like a real documentary photograph on a 35mm lens, natural light only, soft film grain, slightly desaturated, realistic textures and imperfections. Widescreen 16:9. No people, no faces, no hands. No letters, words, numbers, logos or signs anywhere; any sign area is blank."
+  },
+  "P03": {
+   "text": "A long aisle in an American toy superstore around the year 2000, seen from a child's eye level: tall shelves packed with colorful boxes of plush toys, dolls, action figures and board games, kids' bicycles hanging from the ceiling, bright fluorescent lights reflecting on a polished floor. Packaging shows only colors and shapes. Warm, nostalgic.",
+   "full": "A long aisle in an American toy superstore around the year 2000, seen from a child's eye level: tall shelves packed with colorful boxes of plush toys, dolls, action figures and board games, kids' bicycles hanging from the ceiling, bright fluorescent lights reflecting on a polished floor. Packaging shows only colors and shapes. Warm, nostalgic. Shot like a real documentary photograph on a 35mm lens, natural light only, soft film grain, slightly desaturated, realistic textures and imperfections. Widescreen 16:9. No people, no faces, no hands. No letters, words, numbers, logos or signs anywhere; any sign area is blank."
+  },
+  "P04": {
+   "text": "A small corner shop on a city street in Washington D.C. in 1948 selling baby furniture: wooden cribs and a pram behind the large shop window, brick building, striped awning, a 1940s car parked at the curb, soft morning light. Period-accurate, Kodachrome color.",
+   "full": "A small corner shop on a city street in Washington D.C. in 1948 selling baby furniture: wooden cribs and a pram behind the large shop window, brick building, striped awning, a 1940s car parked at the curb, soft morning light. Period-accurate, Kodachrome color. Shot like a real documentary photograph on a 35mm lens, natural light only, soft film grain, slightly desaturated, realistic textures and imperfections. Widescreen 16:9. No people, no faces, no hands. No letters, words, numbers, logos or signs anywhere; any sign area is blank."
+  },
+  "P05": {
+   "text": "Inside a small 1950s shop: a wooden baby crib in the foreground and, next to it, a neat stack of simple 1950s toy boxes and a tin toy truck on a wooden counter, warm window light, dust in the air. Kodachrome color.",
+   "full": "Inside a small 1950s shop: a wooden baby crib in the foreground and, next to it, a neat stack of simple 1950s toy boxes and a tin toy truck on a wooden counter, warm window light, dust in the air. Kodachrome color. Shot like a real documentary photograph on a 35mm lens, natural light only, soft film grain, slightly desaturated, realistic textures and imperfections. Widescreen 16:9. No people, no faces, no hands. No letters, words, numbers, logos or signs anywhere; any sign area is blank."
+  },
+  "P06": {
+   "text": "A wide 1957 supermarket-style toy store interior: long straight aisles with metal shelves of toys, shopping carts lined up at the entrance, tiled floor, fluorescent tube lights, mid-century details. Kodachrome color, optimistic mood.",
+   "full": "A wide 1957 supermarket-style toy store interior: long straight aisles with metal shelves of toys, shopping carts lined up at the entrance, tiled floor, fluorescent tube lights, mid-century details. Kodachrome color, optimistic mood. Shot like a real documentary photograph on a 35mm lens, natural light only, soft film grain, slightly desaturated, realistic textures and imperfections. Widescreen 16:9. No people, no faces, no hands. No letters, words, numbers, logos or signs anywhere; any sign area is blank."
+  },
+  "P07": {
+   "text": "Automatic sliding glass doors of a big toy store opening in bright Saturday morning light, seen from the parking lot side, colorful aisles glowing inside, around 1999. Inviting, warm.",
+   "full": "Automatic sliding glass doors of a big toy store opening in bright Saturday morning light, seen from the parking lot side, colorful aisles glowing inside, around 1999. Inviting, warm. Shot like a real documentary photograph on a 35mm lens, natural light only, soft film grain, slightly desaturated, realistic textures and imperfections. Widescreen 16:9. No people, no faces, no hands. No letters, words, numbers, logos or signs anywhere; any sign area is blank."
+  },
+  "P08": {
+   "text": "Low angle close to the ground: a thin crack running across a polished store floor toward the camera, out-of-focus colorful toy shelves in the background. Subtle unease.",
+   "full": "Low angle close to the ground: a thin crack running across a polished store floor toward the camera, out-of-focus colorful toy shelves in the background. Subtle unease. Shot like a real documentary photograph on a 35mm lens, natural light only, soft film grain, slightly desaturated, realistic textures and imperfections. Widescreen 16:9. No people, no faces, no hands. No letters, words, numbers, logos or signs anywhere; any sign area is blank."
+  },
+  "P09": {
+   "text": "A giant discount department store at night around 1998, huge parking lot full of cars, bright white light spilling from the entrance, blank facade sign area. Busy, powerful.",
+   "full": "A giant discount department store at night around 1998, huge parking lot full of cars, bright white light spilling from the entrance, blank facade sign area. Busy, powerful. Shot like a real documentary photograph on a 35mm lens, natural light only, soft film grain, slightly desaturated, realistic textures and imperfections. Widescreen 16:9. No people, no faces, no hands. No letters, words, numbers, logos or signs anywhere; any sign area is blank."
+  },
+  "P10": {
+   "text": "The toy section of a big discount store at holiday time in the late 1990s: low shelves stacked high with toys, red and green holiday decorations hanging above, shopping carts in the aisle. Busy but impersonal.",
+   "full": "The toy section of a big discount store at holiday time in the late 1990s: low shelves stacked high with toys, red and green holiday decorations hanging above, shopping carts in the aisle. Busy but impersonal. Shot like a real documentary photograph on a 35mm lens, natural light only, soft film grain, slightly desaturated, realistic textures and imperfections. Widescreen 16:9. No people, no faces, no hands. No letters, words, numbers, logos or signs anywhere; any sign area is blank."
+  },
+  "P11": {
+   "text": "A small children's clothing store in a strip mall with its metal shutter pulled half down, empty racks visible inside, overcast day, early 2000s.",
+   "full": "A small children's clothing store in a strip mall with its metal shutter pulled half down, empty racks visible inside, overcast day, early 2000s. Shot like a real documentary photograph on a 35mm lens, natural light only, soft film grain, slightly desaturated, realistic textures and imperfections. Widescreen 16:9. No people, no faces, no hands. No letters, words, numbers, logos or signs anywhere; any sign area is blank."
+  },
+  "P12": {
+   "text": "A corporate boardroom at dusk around 2004: long polished wooden table, leather chairs, thick stacks of contracts and a fountain pen in sharp focus in the foreground, city skyline through floor-to-ceiling windows. Tense, quiet.",
+   "full": "A corporate boardroom at dusk around 2004: long polished wooden table, leather chairs, thick stacks of contracts and a fountain pen in sharp focus in the foreground, city skyline through floor-to-ceiling windows. Tense, quiet. Shot like a real documentary photograph on a 35mm lens, natural light only, soft film grain, slightly desaturated, realistic textures and imperfections. Widescreen 16:9. No people, no faces, no hands. No letters, words, numbers, logos or signs anywhere; any sign area is blank."
+  },
+  "P13": {
+   "text": "Close-up of a fountain pen resting on a thick signed legal contract on a dark wooden desk, warm lamp light, shallow depth of field; the paper shows only blurred lines of text, nothing readable.",
+   "full": "Close-up of a fountain pen resting on a thick signed legal contract on a dark wooden desk, warm lamp light, shallow depth of field; the paper shows only blurred lines of text, nothing readable. Shot like a real documentary photograph on a 35mm lens, natural light only, soft film grain, slightly desaturated, realistic textures and imperfections. Widescreen 16:9. No people, no faces, no hands. No letters, words, numbers, logos or signs anywhere; any sign area is blank."
+  },
+  "P14": {
+   "text": "A glass office tower at dawn seen from street level looking up, cold blue light, reflections of other buildings, 2005.",
+   "full": "A glass office tower at dawn seen from street level looking up, cold blue light, reflections of other buildings, 2005. Shot like a real documentary photograph on a 35mm lens, natural light only, soft film grain, slightly desaturated, realistic textures and imperfections. Widescreen 16:9. No people, no faces, no hands. No letters, words, numbers, logos or signs anywhere; any sign area is blank."
+  },
+  "P15": {
+   "text": "A fork in an empty two-lane country road at dusk, one road going left, one going right, flat fields, last light on the horizon. Contemplative.",
+   "full": "A fork in an empty two-lane country road at dusk, one road going left, one going right, flat fields, last light on the horizon. Contemplative. Shot like a real documentary photograph on a 35mm lens, natural light only, soft film grain, slightly desaturated, realistic textures and imperfections. Widescreen 16:9. No people, no faces, no hands. No letters, words, numbers, logos or signs anywhere; any sign area is blank."
+  },
+  "P16": {
+   "text": "A financial trading floor around 2010 seen from the back of the room, rows of empty desks with many glowing monitors showing only abstract colored lines and charts without any numbers, dim blue light.",
+   "full": "A financial trading floor around 2010 seen from the back of the room, rows of empty desks with many glowing monitors showing only abstract colored lines and charts without any numbers, dim blue light. Shot like a real documentary photograph on a 35mm lens, natural light only, soft film grain, slightly desaturated, realistic textures and imperfections. Widescreen 16:9. No people, no faces, no hands. No letters, words, numbers, logos or signs anywhere; any sign area is blank."
+  },
+  "P17": {
+   "text": "A locked glass door of a dark office lobby at night, rain streaking down the glass, a chain and padlock on the handles, blurred city lights behind.",
+   "full": "A locked glass door of a dark office lobby at night, rain streaking down the glass, a chain and padlock on the handles, blurred city lights behind. Shot like a real documentary photograph on a 35mm lens, natural light only, soft film grain, slightly desaturated, realistic textures and imperfections. Widescreen 16:9. No people, no faces, no hands. No letters, words, numbers, logos or signs anywhere; any sign area is blank."
+  },
+  "P18": {
+   "text": "A dim retail stockroom with half-empty metal racks and a few cardboard boxes, a single work lamp casting a pool of light, concrete floor.",
+   "full": "A dim retail stockroom with half-empty metal racks and a few cardboard boxes, a single work lamp casting a pool of light, concrete floor. Shot like a real documentary photograph on a 35mm lens, natural light only, soft film grain, slightly desaturated, realistic textures and imperfections. Widescreen 16:9. No people, no faces, no hands. No letters, words, numbers, logos or signs anywhere; any sign area is blank."
+  },
+  "P19": {
+   "text": "Aerial view at golden hour of a huge suburban big-box store with a large parking lot and highway nearby, around 2017, blank roof and facade.",
+   "full": "Aerial view at golden hour of a huge suburban big-box store with a large parking lot and highway nearby, around 2017, blank roof and facade. Shot like a real documentary photograph on a 35mm lens, natural light only, soft film grain, slightly desaturated, realistic textures and imperfections. Widescreen 16:9. No people, no faces, no hands. No letters, words, numbers, logos or signs anywhere; any sign area is blank."
+  },
+  "P20": {
+   "text": "Close-up of a heavy padlock on a rolled-down metal shop shutter, scratched paint, shallow depth of field, grey daylight.",
+   "full": "Close-up of a heavy padlock on a rolled-down metal shop shutter, scratched paint, shallow depth of field, grey daylight. Shot like a real documentary photograph on a 35mm lens, natural light only, soft film grain, slightly desaturated, realistic textures and imperfections. Widescreen 16:9. No people, no faces, no hands. No letters, words, numbers, logos or signs anywhere; any sign area is blank."
+  },
+  "P21": {
+   "text": "A plain brown cardboard shipping box sitting on the doorstep of a suburban house at night in the rain, porch light glowing, around 2016.",
+   "full": "A plain brown cardboard shipping box sitting on the doorstep of a suburban house at night in the rain, porch light glowing, around 2016. Shot like a real documentary photograph on a 35mm lens, natural light only, soft film grain, slightly desaturated, realistic textures and imperfections. Widescreen 16:9. No people, no faces, no hands. No letters, words, numbers, logos or signs anywhere; any sign area is blank."
+  },
+  "P22": {
+   "text": "A paper wall calendar in a quiet office with one date circled in red marker, shallow depth of field so the calendar grid is soft and unreadable, cold window light.",
+   "full": "A paper wall calendar in a quiet office with one date circled in red marker, shallow depth of field so the calendar grid is soft and unreadable, cold window light. Shot like a real documentary photograph on a 35mm lens, natural light only, soft film grain, slightly desaturated, realistic textures and imperfections. Widescreen 16:9. No people, no faces, no hands. No letters, words, numbers, logos or signs anywhere; any sign area is blank."
+  },
+  "P23": {
+   "text": "A beige desktop computer with a bulky CRT monitor on a home desk at night around the year 2000, the screen glowing with an abstract colorful early web page made only of shapes, a desk lamp, dial-up modem. Nostalgic.",
+   "full": "A beige desktop computer with a bulky CRT monitor on a home desk at night around the year 2000, the screen glowing with an abstract colorful early web page made only of shapes, a desk lamp, dial-up modem. Nostalgic. Shot like a real documentary photograph on a 35mm lens, natural light only, soft film grain, slightly desaturated, realistic textures and imperfections. Widescreen 16:9. No people, no faces, no hands. No letters, words, numbers, logos or signs anywhere; any sign area is blank."
+  },
+  "P24": {
+   "text": "A classical courthouse exterior with stone columns and wide steps on an overcast day, blank frieze with no inscription.",
+   "full": "A classical courthouse exterior with stone columns and wide steps on an overcast day, blank frieze with no inscription. Shot like a real documentary photograph on a 35mm lens, natural light only, soft film grain, slightly desaturated, realistic textures and imperfections. Widescreen 16:9. No people, no faces, no hands. No letters, words, numbers, logos or signs anywhere; any sign area is blank."
+  },
+  "P25": {
+   "text": "Close-up of a wooden judge's gavel resting on its block on a polished desk, soft side light, dark background.",
+   "full": "Close-up of a wooden judge's gavel resting on its block on a polished desk, soft side light, dark background. Shot like a real documentary photograph on a 35mm lens, natural light only, soft film grain, slightly desaturated, realistic textures and imperfections. Widescreen 16:9. No people, no faces, no hands. No letters, words, numbers, logos or signs anywhere; any sign area is blank."
+  },
+  "P26": {
+   "text": "The inside of a huge closed-down toy superstore in 2018: almost empty metal shelves, a few leftover boxes on the floor, half the ceiling lights off, an empty shopping cart in the middle of a long aisle, cold blue-grey light, dust in the air.",
+   "full": "The inside of a huge closed-down toy superstore in 2018: almost empty metal shelves, a few leftover boxes on the floor, half the ceiling lights off, an empty shopping cart in the middle of a long aisle, cold blue-grey light, dust in the air. Shot like a real documentary photograph on a 35mm lens, natural light only, soft film grain, slightly desaturated, realistic textures and imperfections. Widescreen 16:9. No people, no faces, no hands. No letters, words, numbers, logos or signs anywhere; any sign area is blank."
+  },
+  "P27": {
+   "text": "A winter street at night with light snow falling, a dark, empty store front with bare windows, a single street lamp, around December 2017.",
+   "full": "A winter street at night with light snow falling, a dark, empty store front with bare windows, a single street lamp, around December 2017. Shot like a real documentary photograph on a 35mm lens, natural light only, soft film grain, slightly desaturated, realistic textures and imperfections. Widescreen 16:9. No people, no faces, no hands. No letters, words, numbers, logos or signs anywhere; any sign area is blank."
+  },
+  "P28": {
+   "text": "The same kind of long toy superstore aisle as a nostalgic memory, seen from far away at the end of the day, rows of ceiling lights switched off one by one toward the camera, the far end still glowing warm.",
+   "full": "The same kind of long toy superstore aisle as a nostalgic memory, seen from far away at the end of the day, rows of ceiling lights switched off one by one toward the camera, the far end still glowing warm. Shot like a real documentary photograph on a 35mm lens, natural light only, soft film grain, slightly desaturated, realistic textures and imperfections. Widescreen 16:9. No people, no faces, no hands. No letters, words, numbers, logos or signs anywhere; any sign area is blank."
+  }
+ }
+}
