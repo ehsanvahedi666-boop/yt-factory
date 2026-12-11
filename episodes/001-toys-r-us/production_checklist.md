@@ -10,10 +10,10 @@ Nothing moves to the next phase until its quality gate passes. Upload: Thu 2026-
 - [ ] Credit budget kept in `asset_manifest.json`. Budget: narration about 11,600 + retakes about 3,000 + images about 6,000 (with discount) = about 21,000 of 40,000.
 
 ## Phase 1: voice (the most important part)
-- [ ] 1.1 Owner picks the voice by ear (Brian, Christian or Logan).
+- [x] 1.1 Owner picked Logan.
 - [ ] 1.2 Pronunciation test, one short line with every risky word: Toys R Us, Babies R Us, Kids R Us, Imaginarium, Lazarus, KKR, Vornado, NPD Group, ten K, S one, Chapter eleven, leveraged buyout, liquidate. Fix with spelling or IPA until all are right.
-- [ ] 1.3 Generate the narration scene by scene (12 parts), one take each, eleven_v4.
-- [ ] 1.4 Transcribe every part (Scribe) and diff it word by word against the script. Gate: zero missing, extra or wrong words. Any error means re-generating that sentence only.
+- [x] 1.3 Narration v1, then v2 after the expert review (script v3.5).
+- [x] 1.4 Transcribe every part (Scribe) and diff it word by word against the script. Gate: zero missing, extra or wrong words. Any error means re-generating that sentence only.
 - [ ] 1.5 Pacing: cut at sentence ends and add designed pauses (0.35 s normal, 0.8-1.2 s after key numbers and turns). Target about 150 wpm.
 - [ ] 1.6 Voice stem: de-click, gentle EQ, -16 LUFS. Gate: the owner listens to the full narration and approves.
 

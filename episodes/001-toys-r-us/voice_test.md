@@ -66,3 +66,12 @@ Owner heard a breathy "hhh" at Logan's opening. Measured: with `[focused]` on th
   - Everything else: no word differences.
 - Two retakes (129 credits) discarded.
 - Note: the connector's "transcription" of a generated node returns the input text with alignment times, so it is not an independent check. It is still useful: those times are the word timestamps for the edit.
+
+## Narration v2 (2026-12-11, script v3.5, QA gate 1 PASS + re-check PASS)
+- Regenerated whole: scene 07 (726 credits), scene 09 (678; "EBITDA" sent as IPA /iːˈbɪtdɑː/, heard as one word).
+- Pickups with the previous sentence as lead-in for matching intonation, lead-in cut away: scene 04 1998-loss line (158), scene 05 CEO line (202), scene 08 first two sentences (69). Spliced at word timestamps, cut points snapped to the quietest 10 ms, 8 ms equal-power crossfades, level-matched to the replaced audio (within 1.2 dB).
+- Cuts without new audio: scene 03 1980s/1984 lines (-13.4 s), scene 05 last sentence (-3.5 s).
+- Designed pauses from the expert review: +0.45 s before the subscribe ask, +0.40 s before "Because the deal", +0.30 s before "After interest", +0.35 s before "Without it", +0.45 s before "No." (scene 10).
+- Transcript check (faster-whisper small.en) vs performance script v2: no word errors. Known by-ear items: "hurt" at 0:38, "Imaginarium" (scene 04), "FAO Schwarz" (scene 07).
+- Each part normalised to the same loudness; full file -16.6 LUFS, peak -1.7 dBFS, 12:44 (`audio/ep001_narration_v2_full.mp3`, git-ignored).
+- Credits used in total this month: 10,710 of 40,000 (v2 work: 1,833).
