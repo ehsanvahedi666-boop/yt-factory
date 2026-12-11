@@ -14,8 +14,8 @@ Marks (eleven_v4):
 
 ## 01 Hook
 In March 2018, Toys R Us asked a court to let it close…
-[calm, serious] all seven hundred and thirty-five of its American stores. [short pause]
-At its bankruptcy filing, almost six months earlier, it carried about FOUR point nine billion dollars of debt. [pause]
+all seven hundred and thirty-five of its American stores. [short pause]
+[calm, serious] At its bankruptcy filing, almost six months earlier, it carried about FOUR point nine billion dollars of debt. [pause]
 Here's what that debt did.
 In its last full year before bankruptcy, the business made four hundred and sixty million dollars in operating profit.
 That same year, its interest bill came to… four hundred and fifty-seven million.
