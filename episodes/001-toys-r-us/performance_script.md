@@ -6,14 +6,15 @@ punctuation removed, the words match the script exactly.
 
 Marks (eleven_v4):
 - `[tag]` = how the next lines are spoken; it holds until the next tag. Used only at turning points.
+- Never on the first words of a generation: a tag there made the opening vowel breathy ("hhh") in the Logan test, 12.5 dB weaker; without it the vowel was full (2.2 dB below peak). So each scene opens untagged and its tag starts on line two.
 - One word in CAPITALS per paragraph at most = stress.
 - `…` = a held beat before a key word. `[short pause]` / `[pause]` = a written-in breath.
 - One sentence per line. A long sentence is split at a natural break (punctuation only changes).
 - The designed pauses (0.35 / 0.7 / 1.2 / 2.0 s) are added after generation, in the edit.
 
 ## 01 Hook
-[calm, serious] In March 2018, Toys R Us asked a court to let it close…
-all seven hundred and thirty-five of its American stores. [short pause]
+In March 2018, Toys R Us asked a court to let it close…
+[calm, serious] all seven hundred and thirty-five of its American stores. [short pause]
 At its bankruptcy filing, almost six months earlier, it carried about FOUR point nine billion dollars of debt. [pause]
 Here's what that debt did.
 In its last full year before bankruptcy, the business made four hundred and sixty million dollars in operating profit.
@@ -24,16 +25,16 @@ Amazon hurt it. [pause]
 [quietly] But this is the number that made the wound… fatal.
 
 ## 02 Thesis
-[steady] This is the story of how a company that STILL made an operating profit ran out of road.
-It's a story about one decision in 2005.
+This is the story of how a company that STILL made an operating profit ran out of road.
+[steady] It's a story about one decision in 2005.
 And about a bill that arrived every single year after it. [pause]
 [intrigued] And there's a twist.
 Years before Amazon became the enemy, Toys R Us made a deal with Amazon that mattered too.
 We'll get to that.
 
 ## 03 The rise
-[warmly] But to understand the fall, you have to see how high it climbed.
-In 1948, in Washington D.C., Charles Lazarus opened a baby furniture store called Children's Bargain Town.
+But to understand the fall, you have to see how high it climbed.
+[warmly] In 1948, in Washington D.C., Charles Lazarus opened a baby furniture store called Children's Bargain Town.
 Then customers started asking him for toys.
 He noticed something. Toys were a better business than furniture.
 In 1957, he went further.
@@ -48,8 +49,8 @@ For a generation of kids, it wasn't a shop. [short pause] It was the DESTINATION
 [serious] But by the time it reached that peak, the ground under it had already started to move.
 
 ## 04 The cracks
-[serious] The threat didn't come from the internet first.
-It came from the discount store down the road.
+The threat didn't come from the internet first.
+[serious] It came from the discount store down the road.
 Walmart and Target had worked out that toys bring families through the door.
 Toys R Us said so itself in a later filing.
 Mass merchandisers used aggressive pricing and bigger holiday toy sections to build traffic for the rest of the store.
@@ -74,8 +75,8 @@ Every week we take one company everyone thinks they understand and check it agai
 [ominous] Because the deal that would TRIPLE its interest bill… hasn't happened yet.
 
 ## 05 The fork in the road
-[steady] By the summer of 2004, the board was ready for something drastic.
-In August, it decided to pursue splitting the toy business from Babies R Us, and to explore selling the toy business altogether. [pause]
+By the summer of 2004, the board was ready for something drastic.
+[steady] In August, it decided to pursue splitting the toy business from Babies R Us, and to explore selling the toy business altogether. [pause]
 Here's what makes the next part painful.
 That autumn, the chief executive said that maintaining, in his words, "an exceptionally strong balance sheet" and "ample liquidity" remained a priority.
 That year, its interest bill was one hundred and thirty million dollars. [pause]
@@ -101,8 +102,8 @@ This video can't judge anyone's motives.
 It can show the cost, from the company's own filings.
 
 ## 06 The way out that never opened
-[steady] The debt was the obvious problem.
-And there was one classic way to shrink it.
+The debt was the obvious problem.
+[steady] And there was one classic way to shrink it.
 In May 2010, Toys R Us filed to sell shares on the stock market again.
 It registered up to eight hundred million dollars of stock, and said it would use the money mainly to pay down its debt.
 At that point, its long-term debt stood at about five billion dollars. [pause]
@@ -113,8 +114,8 @@ In March 2013, almost three years after filing, the company withdrew it. [pause]
 [quietly] The exit was closed. [short pause] The bill kept coming.
 
 ## 07 Let's do the math
-[focused] So how big did the bill stay? [short pause] Let's do the math.
-In fiscal 2011, Toys R Us booked four hundred and forty-two million dollars of interest expense.
+So how big did the bill stay? [short pause] Let's do the math.
+[focused] In fiscal 2011, Toys R Us booked four hundred and forty-two million dollars of interest expense.
 Then four hundred and eighty million.
 Then five hundred and twenty-four million.
 Then four hundred and fifty-one, and four hundred and twenty-nine.
@@ -135,8 +136,8 @@ The extra three hundred and twenty-seven million could have more than DOUBLED it
 From two hundred and fifty-two million… to about five hundred and eighty million.
 
 ## 08 Still a giant
-[steady] And remember, this wasn't a dying corner shop.
-In early 2017, Toys R Us operated one thousand six hundred and ninety-one stores.
+And remember, this wasn't a dying corner shop.
+[steady] In early 2017, Toys R Us operated one thousand six hundred and ninety-one stores.
 Eight hundred and seventy-nine of them in the United States, and eight hundred and twelve abroad.
 Another two hundred and fifty-seven carried its name under licence.
 That year, it sold eleven and a half billion dollars of toys, baby products and games.
@@ -149,8 +150,8 @@ Retailers survive slips like that all the time.
 What they struggle to survive… is a slip on top of a FIXED bill.
 
 ## 09 The myth vs the number
-[intrigued] So, did Amazon kill Toys R Us? [pause]
-Here's the myth.
+So, did Amazon kill Toys R Us? [pause]
+[intrigued] Here's the myth.
 Shoppers moved online, Amazon took the toy aisle, and a store chain couldn't keep up.
 Part of that is true. Sales were falling. [pause]
 [serious] But here is the number.
@@ -166,8 +167,8 @@ It has to borrow again, from lenders who can read the same numbers you've just s
 [intrigued] And the strangest part of this story… is that Toys R Us and Amazon were once PARTNERS.
 
 ## 10 The Amazon deal
-[steady] Back to the marker we left at the year 2000.
-In 2000, during the dot-com era, Toys R Us entered a strategic alliance with Amazon and launched a co-branded online toy store.
+Back to the marker we left at the year 2000.
+[steady] In 2000, during the dot-com era, Toys R Us entered a strategic alliance with Amazon and launched a co-branded online toy store.
 For years, if you shopped for Toys R Us online, you were shopping through a store built with Amazon. [pause]
 It was meant to last ten years. [short pause] It didn't end well.
 In May 2004, Toys R Us sued Amazon.
@@ -185,16 +186,16 @@ The first left it without a store of its own in the early years of online shoppi
 The second took much of the money it needed to catch up.
 
 ## 11 The end
-[somber] On the eighteenth of September 2017, Toys R Us filed for Chapter eleven bankruptcy protection.
-At the time, it carried about four point nine billion dollars of debt, with one point seven billion due in 2019. [pause]
+On the eighteenth of September 2017, Toys R Us filed for Chapter eleven bankruptcy protection.
+[somber] At the time, it carried about four point nine billion dollars of debt, with one point seven billion due in 2019. [pause]
 The plan was to restructure and keep going. [short pause] It didn't work.
 The 2017 holiday season came in below the company's worst-case projections.
 And on the fifteenth of March 2018, it asked the court to wind down its American business and liquidate all seven hundred and thirty-five of its remaining US stores. [pause]
 [quietly] The motion put the jobs of about thirty thousand store and warehouse workers at stake.
 
 ## 12 Lesson, question, bridge
-[reflective] The lesson isn't that debt is evil, or that private equity always destroys what it buys.
-It's simpler. [pause]
+The lesson isn't that debt is evil, or that private equity always destroys what it buys.
+[reflective] It's simpler. [pause]
 A business can survive a strong competitor.
 It can survive a fixed bill.
 What it struggles to survive is BOTH at once, because the bill takes the money it needs to fight. [pause]

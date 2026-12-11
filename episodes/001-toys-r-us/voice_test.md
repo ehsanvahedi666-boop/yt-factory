@@ -53,3 +53,6 @@ Runtime correction: narration is 2,056 words, so about 13.7 min at 150 wpm, plus
 | Christian | 148 wpm | 16.5 st | 0.65 s |
 | Logan | 148 wpm | 15.8 st | 1.08 s |
 Finding: with the performance marks, the pace fell from about 168 to about 148 wpm, the target, before any edit. The performance script works.
+
+## Breath test (2026-12-11, 238 credits)
+Owner heard a breathy "hhh" at Logan's opening. Measured: with `[focused]` on the first word, the first vowel was 12.5 dB under the take's peak and mostly noise (low-frequency share 0.56). Same text without the opening tag: 2.2 dB under peak, fully voiced (0.90), cleaner than Brian (5.8 dB, 0.60). Rule: no tag on the first words of any generation. Voice: Logan (owner pick, 2026-12-11).
