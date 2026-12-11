@@ -1,4 +1,4 @@
-# Performance script: 001-toys-r-us (v1, 2026-12-11)
+# Performance script: 001-toys-r-us (v2, 2026-12-11, for script v3.5)
 
 Made from `script.md` v3.4 after the pronunciation rules in `pipeline/tts.py`. The words are unchanged;
 only delivery marks are added. `pipeline/check_performance.py` proves it: with tags, capitals and
@@ -39,9 +39,6 @@ Then customers started asking him for toys.
 He noticed something. Toys were a better business than furniture.
 In 1957, he went further.
 He laid out a toy store like a supermarket, and gave it a new name, with the R written backwards. Toys R Us.
-The formula travelled. The 1980s were the company's great expansion.
-In 1984 it opened its first stores outside the United States, in Canada and Singapore.
-At home, it kept building.
 In early 1994 it ran five hundred and eighty-one American toy stores.
 By early 2000… seven hundred and ten. [short pause]
 [softly] Picture it. A Saturday morning, the doors slide open, and in front of you there's aisle after aisle of toys.
@@ -61,7 +58,7 @@ According to data from the NPD Group, Walmart sold more toys in America than Toy
 Seventeen point four percent of the market, against sixteen point eight.
 Only a year earlier, Toys R Us had held eighteen point three percent.
 Analysts said it was the first time in more than a decade that Toys R Us had lost the top spot. [short pause]
-That same fiscal year, Toys R Us reported a net loss of one hundred and thirty-two million dollars.
+That same fiscal year, after almost seven hundred million dollars of restructuring and other charges, Toys R Us reported a net loss of one hundred and thirty-two million dollars.
 And look at the sales line.
 In fiscal 1997, the company sold about eleven billion dollars.
 Seven years later, in fiscal 2004, it sold about eleven point one billion.
@@ -77,8 +74,7 @@ Every week we take one company everyone thinks they understand and check it agai
 ## 05 The fork in the road
 By the summer of 2004, the board was ready for something drastic.
 [steady] In August, it decided to pursue splitting the toy business from Babies R Us, and to explore selling the toy business altogether. [short pause]
-Here's what makes the next part painful.
-That autumn, the chief executive said that maintaining, in his words, "an exceptionally strong balance sheet" and "ample liquidity" remained a priority.
+That autumn, with the review already under way, the chief executive said that maintaining, in his words, "an exceptionally strong balance sheet" and "ample liquidity" remained a priority.
 That year, its interest bill was one hundred and thirty million dollars. [short pause]
 Then, in March 2005, Toys R Us agreed to be bought by three investors.
 The private-equity firms K K R and Bain Capital, and the property company Vornado Realty Trust.
@@ -99,7 +95,6 @@ The company itself put the jump down mainly to the borrowing for the merger. [sh
 In one, a chain under pressure got twelve more years under new owners.
 In the other, the debt took much of the money it needed to change. [short pause]
 This video can't judge anyone's motives.
-It can show the cost, from the company's own filings.
 
 ## 06 The way out that never opened
 The debt was the obvious problem.
@@ -114,20 +109,18 @@ In March 2013, almost three years after filing, the company withdrew it. [short 
 [quietly] The exit was closed. The bill kept coming.
 
 ## 07 Let's do the math
-So how big did the bill stay? Let's do the math.
-[focused] In fiscal 2011, Toys R Us booked four hundred and forty-two million dollars of interest expense.
-Then four hundred and eighty million.
-Then five hundred and twenty-four million.
-Then four hundred and fifty-one, and four hundred and twenty-nine.
-And in fiscal 2016, four hundred and fifty-seven million. [short pause]
-Add those six years together, and you get about… TWO point eight billion dollars of interest expense. [short pause]
+So what did that bill add up to? Let's do the math.
+[focused] In fiscal 2011, 2012 and 2013 alone, Toys R Us booked about one point four billion dollars of interest expense. [short pause]
+Over six years, through fiscal 2016, it added up to about… TWO point eight billion dollars. [short pause]
 Now put that next to what the company was investing in itself.
 In fiscal 2016, Toys R Us spent two hundred and fifty-two million dollars on capital expenditure.
 That's its investment in its stores and systems.
 Its interest bill that year was four hundred and fifty-seven million.
 Almost twice what it invested in its own future. [short pause]
 And that was the year it made four hundred and sixty million in operating profit.
-After interest, almost nothing was left.
+After interest, almost nothing was left. [short pause]
+And even that included a one-time gain of forty-five million dollars from selling the FAO Schwarz brand.
+Without it, the business earned LESS than its interest bill. [short pause]
 After taxes and everything else, it reported a net loss of thirty-six million dollars. [short pause]
 [thoughtful] Now imagine the same business, but with the interest bill it carried before the buyout.
 About one hundred and thirty million dollars a year.
@@ -136,10 +129,10 @@ The extra three hundred and twenty-seven million could have more than DOUBLED it
 From two hundred and fifty-two million… to about five hundred and eighty million.
 
 ## 08 Still a giant
-And remember, this wasn't a dying corner shop.
+And remember, this wasn't a dying corner store.
 [steady] In early 2017, Toys R Us operated one thousand six hundred and ninety-one stores.
 Eight hundred and seventy-nine of them in the United States, and eight hundred and twelve abroad.
-Another two hundred and fifty-seven carried its name under licence.
+Another two hundred and fifty-seven carried its name under license.
 That year, it sold eleven and a half billion dollars of toys, baby products and games.
 By its own description, it was the leading specialty retailer of toys and baby products in the world. [short pause]
 But the sales line was slipping.
@@ -160,8 +153,10 @@ They ROSE, from one hundred and ninety-one million to four hundred and sixty mil
 Competition squeezed sales. It didn't erase the profit. [short pause]
 What matched the profit, almost dollar for dollar… was the interest bill. [short pause]
 And there's a second number that turned a slow problem into an emergency.
-In early 2017, Toys R Us had about four point eight billion dollars of long-term debt.
-More than two billion of it was due to be repaid in fiscal 2018 and 2019.
+In early 2017, Toys R Us had about four point eight billion dollars of debt.
+More than two billion of it was due to be repaid in fiscal 2018 and 2019. [short pause]
+Even by a measure the company itself reported, adjusted EBITDA, it earned seven hundred and ninety-two million dollars that year.
+Take out the interest and the money it invested in its stores and systems, and about… eighty-three million was left. [short pause]
 A company whose interest bill matches its operating profit can't save up two billion dollars.
 It has to borrow again, from lenders who can read the same numbers you've just seen. [short pause]
 [intrigued] And the strangest part of this story… is that Toys R Us and Amazon were once PARTNERS.

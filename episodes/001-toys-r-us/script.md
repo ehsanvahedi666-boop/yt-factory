@@ -1,4 +1,4 @@
-# Script: 001-toys-r-us (v3.4, QA gate 1 PASS 2026-12-11)
+# Script: 001-toys-r-us (v3.5, 2026-12-11, awaiting QA of the v3.5 changes)
 
 Title: Toys R Us: $460M Operating Profit. $457M Interest Bill. (2026-12-11, QA-fixed wording; chosen after the competitor review: the "not Amazon, the buyout" angle is already common; backup title: Amazon Didn't Kill Toys R Us Alone. This Number Did the Rest.)
 Thumbnail: "$4.9B IN DEBT" over a closing store. Promise rule: $4.9B on screen by about 0:10 (spoken about 0:16); $460M / $457M on screen by about 0:20 (spoken about 0:26 / 0:34). Gate 2 checks this against the real audio.
@@ -8,6 +8,7 @@ Visuals: `storyboard.md` v1 (2026-12-11) is the shot list. Where it differs from
 
 Every number carries its fact id in square brackets. Numbers marked "our arithmetic" are
 calculated only from the cited facts; the calculation is shown on screen.
+v3.5 changes (external expert review, 2026-12-11): FAO Schwarz one-time gain (F039) and Adjusted EBITDA (F040) added; 1998 loss given its context (F038); "long-term debt" -> "debt" for the $4.8B total; CEO quote framed neutrally (sale review already under way); scene 07 numbers condensed to two; history trimmed (1980s/1984 lines cut); one fairness sentence cut; US wording (corner store, license). Scene 01 "the court". Map shot for 1984 removed.
 Wording rule from QA: $457M is interest EXPENSE (the "interest bill"), not cash paid.
 v3.3 changes (competitor review): concrete cold open (date + 735 stores) before $4.9B; a "picture it" line in scene 03; subscribe ask moved from scene 09 to the end of scene 04 (about 28% in); a fairness line in scene 05; a specific comment question in scene 12; new title.
 v3 changes: new hook order ($4.9B first), new scenes 03 (rise), 04 (cracks) and 06 (failed IPO),
@@ -40,8 +41,7 @@ scene 05 extended with the 2004 strategic review, scene 03 of v2 moved to scene 
   In 1948, in Washington D.C., Charles Lazarus opened a baby furniture store called Children's Bargain Town [F022].
   Then customers started asking him for toys. He noticed something: toys were a better business than furniture [F034].
   In 1957, he went further. He laid out a toy store like a supermarket, and gave it a new name, with the R written backwards: Toys "R" Us [F023].
-  The formula travelled. The 1980s were the company's great expansion. In 1984 it opened its first stores outside the United States, in Canada and Singapore [F024].
-  At home, it kept building. In early 1994 it ran five hundred and eighty-one American toy stores. By early 2000, seven hundred and ten [F025].
+  In early 1994 it ran five hundred and eighty-one American toy stores. By early 2000, seven hundred and ten [F025].
   Picture it: a Saturday morning, the doors slide open, and in front of you there's aisle after aisle of toys.
   For a generation of kids, it wasn't a shop. It was the destination.
   But by the time it reached that peak, the ground under it had already started to move.
@@ -52,30 +52,30 @@ scene 05 extended with the 2004 strategic review, scene 03 of v2 moved to scene 
 
 - **Narration:**
   The threat didn't come from the internet first. It came from the discount store down the road.
-  Wal-Mart and Target had worked out that toys bring families through the door. Toys "R" Us said so itself in a later filing: mass merchandisers used aggressive pricing and bigger holiday toy sections to build traffic for the rest of the store [F033].
+  Walmart and Target had worked out that toys bring families through the door. Toys "R" Us said so itself in a later filing: mass merchandisers used aggressive pricing and bigger holiday toy sections to build traffic for the rest of the store [F033].
   For a toy specialist, that's a nightmare. Your whole business is someone else's bait.
-  In 1998 it happened. According to data from the NPD Group, Wal-Mart sold more toys in America than Toys "R" Us: seventeen point four percent of the market, against sixteen point eight [F028]. Only a year earlier, Toys "R" Us had held eighteen point three percent [F028]. Analysts said it was the first time in more than a decade that Toys "R" Us had lost the top spot [F028].
-  That same fiscal year, Toys "R" Us reported a net loss of one hundred and thirty-two million dollars [F027].
+  In 1998 it happened. According to data from the NPD Group, Walmart sold more toys in America than Toys "R" Us: seventeen point four percent of the market, against sixteen point eight [F028]. Only a year earlier, Toys "R" Us had held eighteen point three percent [F028]. Analysts said it was the first time in more than a decade that Toys "R" Us had lost the top spot [F028].
+  That same fiscal year, after almost seven hundred million dollars of restructuring and other charges [F038], Toys "R" Us reported a net loss of one hundred and thirty-two million dollars [F027].
   And look at the sales line. In fiscal 1997, the company sold about eleven billion dollars [F026]. Seven years later, in fiscal 2004, it sold about eleven point one billion [F026]. Seven years, and about the same sales.
   The company started cutting. In late 2003 it announced it would close all one hundred and forty-six of its stand-alone Kids "R" Us stores, and thirty-six Imaginarium stores [F029].
   This is a company under pressure. But notice what's missing: so far, debt isn't the story.
   If you remember walking down those aisles, subscribe. Every week we take one company everyone thinks they understand and check it against its own numbers.
   Because the deal that would triple its interest bill hasn't happened yet. (Our arithmetic from [F020].)
-- **Visual:** a discount store front illustration with a red "TOYS" banner pulling arrows of shoppers away from a Toys "R" Us store. Market-share bars for 1997 and 1998 (TRU 18.3% → 16.8%; Wal-Mart 16.3% → 17.4%), the crossing point marked in amber, source "NPD Group via AP, 1999". Two net-sales points only, FY1997 $11.0B and FY2004 $11.1B, joined by a dashed line labelled "7 years later" (no in-between years drawn). A row of 146 small store icons fading out: "Kids "R" Us closed, 2003-04".
+- **Visual:** a discount store front illustration with a red "TOYS" banner pulling arrows of shoppers away from a Toys "R" Us store. Market-share bars for 1997 and 1998 (TRU 18.3% → 16.8%; Walmart 16.3% → 17.4%), the crossing point marked in amber, source "NPD Group via AP, 1999". Two net-sales points only, FY1997 $11.0B and FY2004 $11.1B, joined by a dashed line labelled "7 years later" (no in-between years drawn). A row of 146 small store icons fading out: "Kids "R" Us closed, 2003-04".
 - **Facts:** F033, F028, F027, F026, F029, F020
 
 ## Scene 05 (4:59) The fork in the road: 2004-2005
 
 - **Narration:**
   By the summer of 2004, the board was ready for something drastic. In August, it decided to pursue splitting the toy business from Babies "R" Us, and to explore selling the toy business altogether [F030].
-  Here's what makes the next part painful. That autumn, the chief executive said that maintaining, in his words, "an exceptionally strong balance sheet" and "ample liquidity" remained a priority [F032]. That year, its interest bill was one hundred and thirty million dollars [F020].
+  That autumn, with the review already under way, the chief executive said that maintaining, in his words, "an exceptionally strong balance sheet" and "ample liquidity" remained a priority [F032]. That year, its interest bill was one hundred and thirty million dollars [F020].
   Then, in March 2005, Toys "R" Us agreed to be bought by three investors: the private-equity firms KKR and Bain Capital, and the property company Vornado Realty Trust [F001].
   The price: twenty-six dollars and seventy-five cents a share, in cash [F002]. A deal valued at six point six billion dollars, plus the company's existing debt [F001].
   On the twenty-first of July 2005, the deal closed, and the three investors now owned Toys "R" Us in equal shares [F003].
   Here's the part that matters. A deal like this is called a leveraged buyout. The buyers put in some money of their own, and borrow much of the rest. And the borrowing doesn't stay with the buyers. It is placed on the company they bought.
   A 2005 company filing put it plainly: because of how the deal would be financed, Toys "R" Us would increase substantially the amount of its debt [F004].
   You can see it in the next year's numbers. Interest expense went from one hundred and thirty million dollars in fiscal 2004 to three hundred and ninety-four million in fiscal 2005 [F020]. The company itself put the jump down mainly to the borrowing for the merger [F020].
-  There are two fair ways to read this deal. In one, a chain under pressure got twelve more years under new owners. (Our arithmetic from [F003] and [F017].) In the other, the debt took much of the money it needed to change. This video can't judge anyone's motives. It can show the cost, from the company's own filings.
+  There are two fair ways to read this deal. In one, a chain under pressure got twelve more years under new owners. (Our arithmetic from [F003] and [F017].) In the other, the debt took much of the money it needed to change. This video can't judge anyone's motives.
 - **Visual:** a calendar page "Aug 11, 2004 · Strategic review", then the CEO quote as a typed card showing the full sentence, ending "among Toys "R" Us Inc.'s highest priorities" (text only, no photo of the person), source "Form 8-K, Nov 2004". Card: "FY2004 · interest expense $130M". Illustration of a storefront with two coin stacks, "Buyers' money" and "Borrowed", drawn without implied scale; the borrowed stack slides onto the store. Card: "$26.75 per share · $6.6B · closed July 21, 2005", source "Form 8-K, 2005". Then two bars: interest expense FY2004 $130M, FY2005 $394M.
 - **Facts:** F030, F032, F020, F001, F002, F003, F004, F017
 
@@ -93,13 +93,15 @@ scene 05 extended with the 2004 strategic review, scene 03 of v2 moved to scene 
 ## Scene 07 (8:15) Let's do the math
 
 - **Narration:**
-  So how big did the bill stay? Let's do the math.
-  In fiscal 2011, Toys "R" Us booked four hundred and forty-two million dollars of interest expense [F013]. Then four hundred and eighty million [F013]. Then five hundred and twenty-four million [F013]. Then four hundred and fifty-one, and four hundred and twenty-nine [F013]. And in fiscal 2016, four hundred and fifty-seven million [F007].
-  Add those six years together, and you get about two point eight billion dollars of interest expense. (Our arithmetic from [F013] and [F007].)
+  So what did that bill add up to? Let's do the math.
+  In fiscal 2011, 2012 and 2013 alone, Toys "R" Us booked about one point four billion dollars of interest expense. (Our arithmetic from [F013].)
+  Over six years, through fiscal 2016, it added up to about two point eight billion dollars. (Our arithmetic from [F013] and [F007].)
   Now put that next to what the company was investing in itself.
   In fiscal 2016, Toys "R" Us spent two hundred and fifty-two million dollars on capital expenditure [F009]. That's its investment in its stores and systems.
   Its interest bill that year was four hundred and fifty-seven million [F007]. Almost twice what it invested in its own future. (Our arithmetic from [F007] and [F009].)
-  And that was the year it made four hundred and sixty million in operating profit [F006]. After interest, almost nothing was left. After taxes and everything else, it reported a net loss of thirty-six million dollars [F008].
+  And that was the year it made four hundred and sixty million in operating profit [F006]. After interest, almost nothing was left.
+  And even that included a one-time gain of forty-five million dollars from selling the FAO Schwarz brand [F039]. Without it, the business earned less than its interest bill. (Our arithmetic from [F006], [F039] and [F007].)
+  After taxes and everything else, it reported a net loss of thirty-six million dollars [F008].
   Now imagine the same business, but with the interest bill it carried before the buyout, about one hundred and thirty million dollars a year [F020]. This is our model, not history. The extra three hundred and twenty-seven million could have more than doubled its investment that year, from two hundred and fifty-two million to about five hundred and eighty million. (Our arithmetic from [F007], [F009] and [F020].)
 - **Visual:** bar chart of interest expense FY2011–FY2016, bars rise one by one (footnote: "FY2012 was a 53-week year"). The six bars stack into one amber column "≈ $2.8B". Then amber "Interest expense $457M" vs blue "Capital expenditure $252M". Last, a dashed bar "Our model: $579M", labelled "Hypothetical", footnote "assumes the pre-buyout interest level (FY2004)".
 - **Facts:** F013, F007, F009, F006, F008, F020
@@ -107,8 +109,8 @@ scene 05 extended with the 2004 strategic review, scene 03 of v2 moved to scene 
 ## Scene 08 (10:00) Still a giant
 
 - **Narration:**
-  And remember, this wasn't a dying corner shop.
-  In early 2017, Toys "R" Us operated one thousand six hundred and ninety-one stores [F012]. Eight hundred and seventy-nine of them in the United States, and eight hundred and twelve abroad [F012]. Another two hundred and fifty-seven carried its name under licence [F012].
+  And remember, this wasn't a dying corner store.
+  In early 2017, Toys "R" Us operated one thousand six hundred and ninety-one stores [F012]. Eight hundred and seventy-nine of them in the United States, and eight hundred and twelve abroad [F012]. Another two hundred and fifty-seven carried its name under license [F012].
   That year, it sold eleven and a half billion dollars of toys, baby products and games [F005]. By its own description, it was the leading specialty retailer of toys and baby products in the world [F021].
   But the sales line was slipping. Two years earlier it had sold twelve point four billion [F005]. That's a fall of about six point six percent in two years. (Our arithmetic from [F005].)
   A slip like that hurts. Retailers survive slips like that all the time. What they struggle to survive is a slip on top of a fixed bill.
@@ -123,7 +125,8 @@ scene 05 extended with the 2004 strategic review, scene 03 of v2 moved to scene 
   Part of that is true. Sales were falling [F005].
   But here is the number. Over those same two years, operating earnings didn't fall. They rose, from one hundred and ninety-one million to four hundred and sixty million dollars [F006]. Competition squeezed sales. It didn't erase the profit.
   What matched the profit, almost dollar for dollar, was the interest bill [F007].
-  And there's a second number that turned a slow problem into an emergency. In early 2017, Toys "R" Us had about four point eight billion dollars of long-term debt [F010]. More than two billion of it was due to be repaid in fiscal 2018 and 2019 [F011].
+  And there's a second number that turned a slow problem into an emergency. In early 2017, Toys "R" Us had about four point eight billion dollars of debt [F010]. More than two billion of it was due to be repaid in fiscal 2018 and 2019 [F011].
+  Even by a measure the company itself reported, adjusted EBITDA, it earned seven hundred and ninety-two million dollars that year [F040]. Take out the interest and the money it invested in its stores and systems, and about eighty-three million was left. (Our arithmetic from [F040], [F007] and [F009].)
   A company whose interest bill matches its operating profit can't save up two billion dollars. It has to borrow again, from lenders who can read the same numbers you've just seen.
   And the strangest part of this story is that Toys "R" Us and Amazon were once partners.
 - **Visual:** signature "myth vs number" segment with its own sound cue. Left card "MYTH: Amazon killed it"; right, operating earnings rising $191M → $378M → $460M (FY2014–FY2016), then the amber interest bar slides in beside the last one. Debt card: "Long-term debt $4.76B (Jan 2017) · $2.15B due FY2018–2019", source "10-K FY2016". The 2000 marker pulses again.
@@ -154,7 +157,7 @@ scene 05 extended with the 2004 strategic review, scene 03 of v2 moved to scene 
 - **Narration:**
   The lesson isn't that debt is evil, or that private equity always destroys what it buys.
   It's simpler. A business can survive a strong competitor. It can survive a fixed bill. What it struggles to survive is both at once, because the bill takes the money it needs to fight.
-  Toys "R" Us had already lost its crown to Wal-Mart in 1998 [F028]. It survived that. What it couldn't survive was fighting on with a four hundred and fifty-seven million dollar interest bill [F007], against four hundred and sixty million of operating profit [F006].
+  Toys "R" Us had already lost its crown to Walmart in 1998 [F028]. It survived that. What it couldn't survive was fighting on with a four hundred and fifty-seven million dollar interest bill [F007], against four hundred and sixty million of operating profit [F006].
   Now, your turn. Which Toys "R" Us was yours? Tell us the city, and the last thing you bought there. And if there's a company you think failed for a different reason than the one everyone repeats, name it, and we might pull its numbers next.
   Next week: Bed Bath and Beyond. A very different collapse.
 - **Visual:** the hook chart returns, smaller. End screen with the next-episode card and subscribe button. Description credit: "Edited by Ehsan."

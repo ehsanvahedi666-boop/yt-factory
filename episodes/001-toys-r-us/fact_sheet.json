@@ -559,6 +559,48 @@
         "url": "https://courthousenews.com/amazon-to-pay-51m-to-settle-toys-r-us-dispute/"
       },
       "verified_by_qa": true
+    },
+    {
+      "id": "F038",
+      "claim": "In fiscal 1998 the company recorded restructuring and other charges of $698 million; that year it reported a net loss of $132 million.",
+      "value": 698,
+      "unit": "USD millions",
+      "period": "FY1998",
+      "source": {
+        "title": "Toys \"R\" Us, Inc. 2002 Annual Report (Exhibit 13 to Form 10-K filed 2003)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1005414/000089109203000881/e14603ex13.txt",
+        "locator": "MD&A: 'recorded related restructuring and other charges of $698 million in 1998 and $396 million in 1995'",
+        "kind": "filing"
+      },
+      "verified_by_qa": false
+    },
+    {
+      "id": "F039",
+      "claim": "Fiscal 2016 Other income, net (included in operating earnings of $460 million) rose to $149 million, mainly due to a $45 million gain on the sale of the FAO Schwarz brand.",
+      "value": 45,
+      "unit": "USD millions",
+      "period": "FY2016",
+      "source": {
+        "title": "Toys \"R\" Us, Inc. Form 10-K for fiscal year ended January 28, 2017",
+        "url": "https://sec.gov/Archives/edgar/data/1005414/000100541417000011/tru201610k.htm",
+        "locator": "Item 7 MD&A, Other income, net: increase of $61 million primarily due to a $45 million gain on the sale of the FAO Schwarz brand; Consolidated Statements of Operations: Other income, net (149) above Operating earnings 460",
+        "kind": "filing"
+      },
+      "verified_by_qa": false
+    },
+    {
+      "id": "F040",
+      "claim": "The company reported Adjusted EBITDA (a non-GAAP measure it defines) of $792 million for fiscal 2016; EBITDA was $770 million.",
+      "value": 792,
+      "unit": "USD millions",
+      "period": "FY2016",
+      "source": {
+        "title": "Toys \"R\" Us, Inc. Form 10-K for fiscal year ended January 28, 2017",
+        "url": "https://sec.gov/Archives/edgar/data/1005414/000100541417000011/tru201610k.htm",
+        "locator": "Item 7 Overview: 'Adjusted EBITDA of $792 million'; Item 6 reconciliation: EBITDA 770, Adjusted EBITDA 792",
+        "kind": "filing"
+      },
+      "verified_by_qa": false
     }
   ]
 }
