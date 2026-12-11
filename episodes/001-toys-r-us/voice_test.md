@@ -45,3 +45,11 @@ Findings:
 
 Pacing decision: generate each scene as one piece (natural intonation), then cut at sentence ends using word timestamps and add designed pauses: 0.35 s after normal sentences, 0.8-1.2 s after key numbers and turns. Target about 150 wpm overall. This also gives charts time to land.
 Runtime correction: narration is 2,056 words, so about 13.7 min at 150 wpm, plus about 1-1.5 min of chart builds and planned silence: about 15 minutes, not 16. We do not pad.
+
+## Casting round 2 (2026-12-11, paid workspace, eleven_v4, performance script, scene 07 opening, 1 take each, 726 credits)
+| Voice | Pace | Pitch range | Longest pause |
+| --- | --- | --- | --- |
+| Brian | 147 wpm | 15.9 st | 0.72 s |
+| Christian | 148 wpm | 16.5 st | 0.65 s |
+| Logan | 148 wpm | 15.8 st | 1.08 s |
+Finding: with the performance marks, the pace fell from about 168 to about 148 wpm, the target, before any edit. The performance script works.
