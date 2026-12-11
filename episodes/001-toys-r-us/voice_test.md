@@ -28,3 +28,20 @@ In March 2018, Toys R Us asked a court to let it close all seven hundred and thi
 - Are numbers clear at normal speed?
 - Is there any robotic stress on "interest bill" or "ninety-nine cents"?
 - Pace: about 145 words a minute.
+
+## Results, round 1 (2026-12-11, ElevenLabs connector, eleven_v4, 2 takes per voice)
+Made on the connected workspace, which is on the FREE plan. These takes are for listening only: free-plan output cannot be used commercially. The final narration must be generated on the paid plan.
+
+| Voice | Pace (wpm) | Pitch range (semitones, 5-95%) | Median pitch | Longest pause |
+| --- | --- | --- | --- | --- |
+| Brian (premade) | 165-169 | 16.2 | 104 Hz | 0.72 s |
+| Christian, warm documentary (KMLpM4tgKxYUlv81Ue0p) | 166-169 | 16.0 | 104 Hz | 0.55 s |
+| Logan, cinematic documentary (fXpOD56ByhVaodJgM2Ls) | 170 | 19.4 | 118 Hz | 0.56 s |
+
+Findings:
+- Every voice reads at about 168 wpm, not the 145 we planned. For a script dense with numbers, that is too fast to follow.
+- No take has a pause longer than 0.72 s, so the dramatic beats (after "$4.9B", before "fatal") are missing.
+- Logan has the widest pitch movement (the most engaging delivery on paper); Brian and Christian are flatter and calmer. The owner decides by ear.
+
+Pacing decision: generate each scene as one piece (natural intonation), then cut at sentence ends using word timestamps and add designed pauses: 0.35 s after normal sentences, 0.8-1.2 s after key numbers and turns. Target about 150 wpm overall. This also gives charts time to land.
+Runtime correction: narration is 2,056 words, so about 13.7 min at 150 wpm, plus about 1-1.5 min of chart builds and planned silence: about 15 minutes, not 16. We do not pad.

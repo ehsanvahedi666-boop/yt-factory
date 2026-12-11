@@ -25,3 +25,9 @@ Rule: quality before the date. If a step slips, tell the owner the same day.
 - Style frame rendered and checked: `episodes/001-toys-r-us/visuals/ep001_style_sample.mp4`.
 - Canva test: the quality is good enough for the film, and Canva's terms allow commercial use. But the free AI allowance ran out after 4 images, and each full-size export through the connector also uses that allowance. Not usable for about 34 images per episode.
 - Image source: waiting on the owner. Recommended: a Gemini API key on a paid plan (about $0.04 per image, so about $1.50 per episode), which needs the domain generativelanguage.googleapis.com added to the allowlist. Alternatives: Canva Pro, or the owner makes the images by hand from the prompt list.
+
+## Update 2026-12-11 (afternoon): ElevenLabs connected
+- The ElevenLabs connector works, but the workspace it is connected to is on the FREE plan (10,000 credits). Free-plan output has no commercial licence, so nothing made there may go into the video. Waiting on the owner: which workspace holds the paid plan.
+- Image source decided: ElevenLabs image models, gpt-image-2.5-sunburst. Test still P01 (cold open) passed: documentary look, no text, no logos, no people. Cost about 190 credits per 1280x720 image. Plan: 1K images, upscaled to 1920 in our pipeline, under grain. This replaces the Canva and Gemini options.
+- Credit budget on Starter (30,000 per month): narration about 11,600 + sentence retakes about 3,000 + about 40 images about 7,600 = about 22,000. It fits, with little room for re-rolls.
+- Final narration goes through `pipeline/tts.py` with an API key from the paid workspace: one take per scene, 192 kbps, and word timestamps in the same call (the connector makes two takes per call, outputs 128 kbps and has no timestamps).
