@@ -145,7 +145,63 @@ Our packaging must make those three things visible.
 - **72 h:** retention key moments (dips, spikes); A/B result.
 - **Weekly:** analytics report (`reports/weekly-*.md`), where every lesson becomes a rule change in this file.
 
-## 11. Known gaps in this playbook
+## 11. Teardown of four top videos (transcripts via vidIQ, 2026-12-12, 20 credits)
 
-- vidIQ credits were 0 on 2026-12-12 (renewal 2027-01-09, 150 credits). Transcript-level teardown of competitor videos (exact hook wording, cut counts, words per minute) is therefore not done yet. Do it when credits are available, and only after the owner's yes.
+| Video | Views / outlier | Length | Speech rate |
+|---|---|---|---|
+| WSJ, "How Toys 'R' Us Went Bankrupt" (W9CxiNsX0zs) | about 1.25M; direct competitor | 12:36 | about 145-150 wpm, with interviews |
+| Modern MBA, "Why Crumbl Cookies Can't Survive" (Ha2oNXDZuSg) | 2.3M, 3.29x | about 31 min | about 185 wpm |
+| Modern MBA, "The Crumbling Business of Marijuana" (niQ7mk13xew) | 1.8M, 5.29x | 53 min, 9,041 words | 168 wpm |
+| MagnatesMedia, "The Nazi Brothers Who Started Rival Shoe Companies" (QpNJcAEI-Ts) | 1.68M, 4.79x | 26:55 | about 175 wpm |
+
+Our narration is about 166 wpm overall, inside this range.
+
+Patterns that all four share:
+
+1. **Paradox in the first 15 s.** Two facts that should not both be true:
+   - corporations losing money while small shops survive;
+   - two rival giants in one tiny town;
+   - the trend-setter is never the first mover;
+   - competition was not the biggest problem, debt was.
+2. **Explicit promise plus roadmap by about 1:40.** Examples:
+   - "we'll break down their never-before-seen financials";
+   - "from the macro to the micro";
+   - "this is the story of how…".
+   The title card comes after the promise, never before the hook.
+3. **Every chapter ends on a forward hook (cliffhanger).** MagnatesMedia, almost word for word in structure:
+   - "nobody could have predicted that this joint venture would tear the family apart";
+   - "the aftermath … would be the beginning of the end";
+   - "very soon the sons would have their own reasons to hate each other".
+4. **Chapter interstitials every 3-5 min**: a music sting or title card. This acts as a pattern interrupt.
+5. **Numbers carry the story at unit level** (revenue per store, margins 30% to 10%, fees raised). Each number is a turn in the plot, not decoration.
+6. **A human layer.** WSJ uses former employees; Modern MBA uses owner interviews. We cannot fake humans, so our substitute is:
+   - documented human consequences, sourced (jobs, severance, court testimony);
+   - the viewer's own memory ("if you remember walking…").
+7. **The ending bridges into the next video inside the story.** MagnatesMedia: "maybe they'd have built the number one sports brand, but instead Nike did … click this thumbnail".
+8. **Title formulas of the outliers:**
+   - "Why X Can't Survive";
+   - "How X Wasted $113 Billion on Y";
+   - "How A Single Hedge Fund Killed X";
+   - "Bars Have 90% Margins. Most Still Go Broke." (paradox plus number);
+   - "The INSANE Truth About X".
+9. **Length.** The top channels now publish 25-60 min videos and still get 1.5-5x outliers. For a new channel, 12-14 min stays right; test longer formats only after retention data exists.
+10. **Sponsor or self-promo** comes after the promise (about 2-2.5 min), never before it.
+
+WSJ (our direct competitor) does not show the fiscal 2016 arithmetic. It gives only "$400 million annually". It mentions the Amazon deal in one sentence. Our angle stays unique.
+
+## 12. Ep001 actions from the teardown
+
+| # | Action | Needs |
+|---|---|---|
+| 1 | Chapter cards at scene boundaries (2 s, numbered, matching YouTube chapters) | edit only |
+| 2 | Scene 02: add an explicit promise of method, e.g. "We'll go through its own filings, line by line." | script change, QA, about 1 re-voiced line |
+| 3 | Forward hooks at the ends of scenes 05, 07, 10 (they end on summaries now) | script change, QA, 3 re-voiced lines |
+| 4 | Ending: a story-linked tease for Bed Bath & Beyond (a sourced paradox, not just a name) | research, fact IDs, QA, 1 line |
+| 5 | Title candidates in the paradox-plus-number form, e.g. "Toys R Us Made $460 Million. Its Interest Bill Was $457 Million." / "Amazon Didn't Kill Toys R Us. This Number Did." | packaging stage, A/B test |
+| 6 | Optional human layer: a sourced aftermath line (for example the employee severance fund) | research, owner decision |
+
+## 13. Known gaps in this playbook
+
 - Benchmarks in section 3 are vendor estimates, not YouTube data.
+- No frame-level cut counts for competitor videos (we cannot download them). Visual pacing targets come from our own rule (a visual event every 2-4 s), not from measurement.
+- vidIQ balance after this teardown: 0 credits (renewal 2027-01-09).
