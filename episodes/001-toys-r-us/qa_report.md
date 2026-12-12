@@ -1,3 +1,59 @@
+# QA gate 1, script v3.6 changes (2026-12-12)
+
+Result: **FAIL**
+- Three lines pass and two need small fixes before the voice pickups are recorded.
+- Facts F041 and F042 are verified.
+
+- **QA agent and scope.** Independent: QA did not write these lines. Checked: `git diff 629d09d a378b9b` on `script.md`, `performance_script.md` at 53b42dc, F041/F042, and the first line of each next scene.
+- **Validators.** `validate.py`: **OK**. `check_performance.py`: **OK**, 12/12.
+- **Fact sheet.** It was rewritten in a378b9b, but the change is formatting only. QA compared it semantically: only F041/F042 were added, and no earlier fact changed.
+- **QA edits.** Only this file and the two `verified_by_qa` flags below.
+
+## Facts (WebFetch on sec.gov, 2026-12-12)
+
+| Fact | Result |
+| --- | --- |
+| F041 | **Verified, set true.** 8-K filed Apr 25, 2023, Item 3.01: petitions filed "on April 23, 2023" in "the U.S. Bankruptcy Court for the District of New Jersey". A Nasdaq "Delisting Notice" came on April 24; trading was "suspended at the opening of business on May 3, 2023". The FY2022 10-K (Item 3) confirms that the company and "materially all" of its subsidiaries filed (some subsidiaries were not included). "Went bankrupt" is a fair plain-English description. |
+| F042 | **Verified, set true.** FY2021 10-K, Item 5: "approximately $11.685 billion" repurchased since 2004 through the end of Fiscal 2021. FY2022 10-K (sec.gov, `000088615823000059/bbby-20230225.htm`), Item 5 and Item 7: "approximately $11.731 billion" through the end of Fiscal 2022. "Nearly twelve billion" is a **fair rounding**: both figures round to $12B, and "nearly" correctly says the figure is below 12. **Required fix 4:** the fintel.io second-source URL is a mirror, not a primary source, and it did not load. |
+
+## Line by line
+
+| # | Line | Result |
+| --- | --- | --- |
+| 1 | Scene 02 "And we won't take anyone's word for it. We'll go through the company's own filings, line by line." | **FAIL (wording).** The promise is too absolute. Five facts used in the film are news reports, not filings: F017 CNBC (the $4.9B in the hook), F028 AP/NPD ("Analysts said…"), F016 TechCrunch, F034 AP, F036 Fortune. A viewer sees "Source: CNBC" at 0:10, then hears at about 1:05 that we take no one's word. That undercuts the channel's main promise. Fix 1. |
+| 2 | Scene 05 "We can't judge anyone's motives. But we can follow the bill. And within five years, the company went looking for a way out." | **PASS.** July 21, 2005 (F003) to May 27, 2010 (F035) is 4.85 years, so "within five years" is right and correctly tagged. "A way out" matches F035 (proceeds mainly to repay debt) and scene 06's first line and title ("The debt was the obvious problem…", "The way out that never opened"). It judges no motive. "We" is the channel, as elsewhere. Fix 3 (on-screen arithmetic). |
+| 3 | Scene 07 "That's what the bill cost. And the company paying it was far bigger than most people think." | **PASS.** It makes no new factual claim. The size claim is shown at once by F012/F021 in scene 08. "Than most people think" is rhetoric of the same kind as the accepted "Everyone says Amazon killed…". Advisory a. |
+| 4 | Scene 10 "And in the autumn of 2017, the clock ran out [F017]." | **PASS.** The Chapter 11 filing was Sept 18, 2017 (F017). That is autumn by the meteorological calendar, but 4 days before the US astronomical start of fall. It leads straight into scene 11 ("On the eighteenth of September 2017…"). Advisory b. |
+| 5 | Scene 12 "It never carried a buyout bill like this one. Instead, it spent nearly twelve billion dollars buying back its own shares [F042]. And it still went bankrupt [F041]." | **FAIL (missing source).** The claim is true and can be sourced from primary filings, but no fact in the sheet carries it, and the sentence has no tag. QA found the sources: FY2012 10-K, Item 5, "since its 1992 initial public offering"; FY2021 10-K, Item 5, "traded on The Nasdaq Global Select Market under the symbol BBBY"; and the F041 8-K (Nasdaq delisting only after the 2023 Chapter 11). An LBO would have taken the shares off the market, and the buyback programs run without a break from 2004 to 2022 (F042). The rest of the line is accurate and neutral: it states facts and assigns no blame. Fix 2. |
+
+## Required fixes
+
+1. **Scene 02** (script and performance script).
+   - Replace with: **"And we won't take the usual story on trust. We'll check it against the company's own filings, line by line."**
+   - This keeps the method promise and the energy, and no longer claims that every source is a filing.
+2. **Scene 12**, either option.
+   - **(A, preferred, keeps the owner's line)** The research agent adds **F043**: "Bed Bath & Beyond was a public company from its 1992 initial public offering until Nasdaq delisted it after its April 2023 Chapter 11 filing; it was never taken private." Sources:
+     - FY2012 10-K, https://www.sec.gov/Archives/edgar/data/886158/000110465913035115/a13-8110_110k.htm, Item 5;
+     - the FY2021 10-K, Item 5;
+     - the F041 8-K, Item 3.01.
+
+     Then the line reads: "It never carried a buyout bill like this one [F043]." QA then verifies F043.
+   - **(B, no new fact)** "Next week: Bed Bath and Beyond. A very different way to run out of money. It spent nearly twelve billion dollars buying back its own shares [F042]. And in 2023, it went bankrupt [F041]."
+3. **Scene 05 Visual**, on-screen arithmetic: add `Card: "Deal closed Jul 21, 2005 → IPO filing May 27, 2010: under 5 years", source "Form 8-K 2005; Form S-1 2010".`
+4. **F042 second_source** (research agent): change the URL to https://www.sec.gov/Archives/edgar/data/886158/000088615823000059/bbby-20230225.htm (FY2022 10-K, Items 5 and 7, "approximately $11.731 billion").
+5. **`storyboard.md`** is v2, built from v3.5. Before production, add shots for the new lines: the scene 05 card (fix 3), and the scene 12 next-episode card showing the BBBY numbers with "10-K FY2022; 8-K Apr 2023". Also update header line 7 of `script.md`, which still says "storyboard.md v1".
+
+## Advisories (not blocking)
+
+- **a. Scene 07 → 08.**
+  - "far bigger than most people think" is followed at once by "And remember, this wasn't a dying corner store", so two lines in a row make the same point.
+  - Option: "And the company paying it was still a giant." This sets up the title of scene 08.
+- **b. Scene 10.** "In 2017, the clock ran out [F017]" avoids the autumn/equinox question and still does not repeat scene 11's exact date.
+- **c. Header.** Update the word count and runtime: the v3.6 narration is about 85 words longer.
+- **d. Scene 12 delivery.** The performance script stresses "TWELVE" in "nearly TWELVE billion". That pushes toward the round number. Stress "buying back" instead, or no word.
+
+---
+
 # QA gate 1, script v3.5 re-check (2026-12-11)
 
 Result: **PASS**
