@@ -1,3 +1,31 @@
+# QA gate 1, script v3.6 re-check (2026-12-12)
+
+Result: **PASS**
+
+- QA agent: independent. Checked: `git diff 2a7c0c1 b6c6c5a` (script, performance script, fact sheet) and new fact F043.
+- `validate.py`: **OK**. `check_performance.py`: **OK**, 12/12.
+- Fact sheet: only F042 (second source) changed and F043 was added. No other fact changed.
+- QA edited only this file and F043's `verified_by_qa` flag. All 43 facts are now verified.
+
+| v3.6 item | Result |
+| --- | --- |
+| Fix 1, scene 02 | **Resolved.** "And we won't take the usual story on trust. We'll check it against the company's own filings, line by line." It is the same in the performance script. |
+| Fix 2, F043 | **Verified, set true.** The FY2012 10-K, Item 5 says "since its 1992 initial public offering". The FY2021 10-K, Item 5 says "traded on The Nasdaq Global Select Market under the symbol BBBY". The 8-K of Apr 25, 2023, Item 3.01 records the Nasdaq delisting notice after the Chapter 11 filing, with trading suspended from May 3, 2023. "Never taken private" follows from three things: the company was listed at each of those points; F042 shows buybacks of its own listed stock without a break from 2004 to 2022; and the FY2012 10-K counts its history from the 1992 IPO, with no later re-listing. The scene 12 line is tagged [F043], and F043 is on the Facts line. |
+| Fix 3, scene 05 card | **Resolved.** |
+| Fix 4, F042 second source | **Resolved.** It is now the FY2022 10-K on sec.gov. |
+| Fix 5, header and scene 12 card | **Resolved.** The card text matches the narration: "≈ $11.7B" fits "nearly twelve billion". Updating the shot list at picture lock is accepted. |
+| Advisory a, scene 07 | **Done.** "…still a giant." leads into scene 08's "this wasn't a dying corner store" without repeating it. |
+| Advisory b, scene 10 | **Done.** "In 2017, the clock ran out [F017]." |
+| Advisory c, header | **Done.** QA count is 2,214 words. "About 2,215" and "about 13.5 min" at about 166 wpm are consistent. |
+| Advisory d, delivery | **Done.** No word is stressed in the buyback line. |
+
+Not blocking, for the research agent:
+- **F043 locator.** It paraphrases the FY2012 10-K as "common stock traded since its 1992 initial public offering". The filing's words are "has not paid cash dividends on its common stock since its 1992 initial public offering". Quote that exactly.
+- **F043 8-K URL.** Add the 8-K's own URL, as F041 has it: https://www.sec.gov/Archives/edgar/data/886158/000119312523115523/d89202d8k.htm.
+- **Header line 7.** It still ends "Narration and facts are unchanged". That has not been true since v3.5. Delete it at the next edit.
+
+---
+
 # QA gate 1, script v3.6 changes (2026-12-12)
 
 Result: **FAIL**
