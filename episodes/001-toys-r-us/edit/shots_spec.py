@@ -41,7 +41,7 @@ SHOTS = [
    title="U.S. toy stores", peak="Peak: 710", source="2002 Annual Report, ten-year summary", facts=["F025"])),
  ("3.8", "03", "S", ["picture", "it"], dict(img=ST+"P03_b.png", pid="P03", ai=True,
    callout=dict(kicker="Peak · early 2000", text="710 Toys “R” Us stores in the U.S.", source="2002 Annual Report"), facts=["F025"])),
- ("3.9", "03", "N", ["for", "a", "generation"], dict(big="It was the destination.", bgimg=ST+"P03_b.png", style="overlay")),
+ ("3.9", "03", "N", ["for", "a", "generation"], dict(big="It was the destination.", bgimg="visuals/real_cc/plates/R1_3.9_flagship.jpg", style="overlay", credit="Photo: TomasEE, CC BY 3.0")),
  ("3.10", "03", "S", ["but", "by", "the", "time"], dict(pid="P08", desc="Low angle: a thin crack across a polished store floor, toy shelves blurred behind")),
  # ---------------- 04 The cracks
  ("4.1", "04", "S", ["the", "threat"], dict(pid="P09", desc="A giant discount store at night, car park full of cars, blank sign",
@@ -194,5 +194,6 @@ SHOTS = [
  ("12.3b", "12", "C", ["what", "it", "couldn't"], dict(chart="compare", bars=[["Operating profit", 460, "cream"], ["Interest expense", 457, "amber"]],
    unit="$M", title="Fiscal 2016", source=SRC_10K16, facts=["F006", "F007"])),
  ("12.4", "12", "S", ["now", "your", "turn"], dict(img=ST+"P03_b.png", pid="P03", endscreen=True, question="Which Toys “R” Us was yours?", question2="The city, and the last thing you bought there")),
+ ("12.4b", "12", "S", ["and", "if", "there's"], dict(img="visuals/real_cc/plates/R1b_12.4b_ferriswheel.jpg", pid="R1b_12.4b_ferriswheel", desc="REAL (CC BY 3.0, TomasEE, 2012): Times Square flagship Ferris wheel, second crop", endscreen=True, question="Which Toys “R” Us was yours?", question2="The city, and the last thing you bought there")),
  ("12.5", "12", "N", ["next", "week"], dict(style="endscreen", big="Next: Bed Bath & Beyond", sub="Public 1992–2023 · ≈ $11.7B of buybacks since 2004 · Chapter 11, Apr 2023", source="10-K FY2012, FY2022; 8-K Apr 2023", facts=["F041", "F042", "F043"])),
 ]

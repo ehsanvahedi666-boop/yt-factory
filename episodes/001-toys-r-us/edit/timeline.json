@@ -436,8 +436,9 @@
    "cue_time": 118.482,
    "start": 118.382,
    "big": "It was the destination.",
-   "bgimg": "visuals/stills/P03_b.png",
+   "bgimg": "visuals/real_cc/plates/R1_3.9_flagship.jpg",
    "style": "overlay",
+   "credit": "Photo: TomasEE, CC BY 3.0",
    "end": 123.422,
    "dur": 5.04
   },
@@ -2587,8 +2588,24 @@
    "endscreen": true,
    "question": "Which Toys “R” Us was yours?",
    "question2": "The city, and the last thing you bought there",
+   "end": 783.366,
+   "dur": 5.82
+  },
+  {
+   "id": "12.4b",
+   "scene": "12",
+   "type": "S",
+   "cue": "and if there's",
+   "cue_time": 783.466,
+   "start": 783.366,
+   "img": "visuals/real_cc/plates/R1b_12.4b_ferriswheel.jpg",
+   "pid": "R1b_12.4b_ferriswheel",
+   "desc": "REAL (CC BY 3.0, TomasEE, 2012): Times Square flagship Ferris wheel, second crop",
+   "endscreen": true,
+   "question": "Which Toys “R” Us was yours?",
+   "question2": "The city, and the last thing you bought there",
    "end": 790.766,
-   "dur": 13.22
+   "dur": 7.4
   },
   {
    "id": "12.5",
