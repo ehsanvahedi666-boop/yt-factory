@@ -1,4 +1,4 @@
-# Performance script: 001-toys-r-us (v2, 2026-12-11, for script v3.5)
+# Performance script: 001-toys-r-us (v3 draft, 2026-12-12, for script v3.6; v2 was for v3.5)
 
 Made from `script.md` v3.4 after the pronunciation rules in `pipeline/tts.py`. The words are unchanged;
 only delivery marks are added. `pipeline/check_performance.py` proves it: with tags, capitals and
@@ -28,6 +28,8 @@ Amazon hurt it. [short pause]
 This is the story of how a company that STILL made an operating profit ran out of road.
 [steady] It's a story about one decision in 2005.
 And about a bill that arrived every single year after it. [short pause]
+[determined] And we won't take anyone's word for it.
+We'll go through the company's own filings… line by line. [short pause]
 [intrigued] And there's a twist.
 Years before Amazon became the enemy, Toys R Us made a deal with Amazon that mattered too.
 We'll get to that.
@@ -94,7 +96,9 @@ The company itself put the jump down mainly to the borrowing for the merger. [sh
 [measured] There are two fair ways to read this deal.
 In one, a chain under pressure got twelve more years under new owners.
 In the other, the debt took much of the money it needed to change. [short pause]
-This video can't judge anyone's motives.
+We can't judge anyone's motives.
+But we CAN follow the bill. [short pause]
+[ominous] And within five years, the company went looking for a way out.
 
 ## 06 The way out that never opened
 The debt was the obvious problem.
@@ -126,7 +130,9 @@ After taxes and everything else, it reported a net loss of thirty-six million do
 About one hundred and thirty million dollars a year.
 This is our model, not history.
 The extra three hundred and twenty-seven million could have more than DOUBLED its investment that year.
-From two hundred and fifty-two million… to about five hundred and eighty million.
+From two hundred and fifty-two million… to about five hundred and eighty million. [short pause]
+[measured] That's what the bill cost.
+And the company paying it was far bigger than most people think.
 
 ## 08 Still a giant
 And remember, this wasn't a dying corner store.
@@ -178,7 +184,8 @@ But it meant the company spent the early years of online shopping inside someone
 And then had to build its own just as the buyout financing had substantially increased its debt. [short pause]
 [measured] Two decisions, five years apart.
 The first left it without a store of its own in the early years of online shopping.
-The second took much of the money it needed to catch up.
+The second took much of the money it needed to catch up. [short pause]
+[ominous] And in the autumn of 2017… the clock ran out.
 
 ## 11 The end
 On the eighteenth of September 2017, Toys R Us filed for Chapter eleven bankruptcy protection.
@@ -200,4 +207,7 @@ What it couldn't survive was fighting on with a four hundred and fifty-seven mil
 Which Toys R Us was yours?
 Tell us the city, and the last thing you bought there.
 And if there's a company you think failed for a different reason than the one everyone repeats, name it, and we might pull its numbers next. [short pause]
-Next week: Bed Bath and Beyond. A very different collapse.
+[intrigued] Next week: Bed Bath and Beyond.
+It never carried a buyout bill like this one.
+Instead, it spent nearly TWELVE billion dollars buying back its own shares. [short pause]
+And it still went bankrupt.
