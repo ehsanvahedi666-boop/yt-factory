@@ -1,606 +1,642 @@
 {
-  "episode": "001-toys-r-us",
-  "company": "Toys \"R\" Us, Inc.",
-  "facts": [
-    {
-      "id": "F001",
-      "claim": "Toys \"R\" Us agreed to be acquired by affiliates of KKR, Bain Capital and Vornado Realty Trust in a transaction valued at $6.6 billion plus the assumption of debt.",
-      "value": 6.6,
-      "unit": "USD billions",
-      "period": "announced 2005-03-17",
-      "source": {
-        "title": "Toys \"R\" Us, Inc. Form 8-K, Exhibit 99.1 press release, March 17, 2005",
-        "url": "https://www.sec.gov/Archives/edgar/data/0001005414/000119312505057772/dex991.htm",
-        "locator": "Headline and first paragraph",
-        "kind": "filing"
-      },
-      "verified_by_qa": true
-    },
-    {
-      "id": "F002",
-      "claim": "Shareholders were paid $26.75 in cash per share.",
-      "value": 26.75,
-      "unit": "USD per share",
-      "period": "2005",
-      "source": {
-        "title": "Toys \"R\" Us, Inc. Form 8-K, Item 1.01 Merger Agreement, March 2005",
-        "url": "https://www.sec.gov/Archives/edgar/data/0001005414/000119312505057772/d8k.htm",
-        "locator": "Item 1.01, Merger Agreement",
-        "kind": "filing"
-      },
-      "verified_by_qa": true
-    },
-    {
-      "id": "F003",
-      "claim": "The acquisition by the Bain Capital, KKR and Vornado investment group was completed on July 21, 2005; the three investors held equal stakes.",
-      "value": "2005-07-21",
-      "unit": "date",
-      "period": "2005",
-      "source": {
-        "title": "Toys \"R\" Us, Inc. Form 8-K, Exhibit 99.1, July 21, 2005",
-        "url": "https://www.sec.gov/Archives/edgar/data/0001005414/000119312505150100/dex991.htm",
-        "locator": "First paragraph",
-        "kind": "filing"
-      },
-      "verified_by_qa": true
-    },
-    {
-      "id": "F004",
-      "claim": "Before the merger, the company was told its debt would increase substantially to finance the deal.",
-      "value": "increase substantially",
-      "unit": "text",
-      "period": "2005",
-      "source": {
-        "title": "Toys \"R\" Us, Inc. Form 8-K, Exhibit 99.2, 2005 (notes tender offer)",
-        "url": "https://www.sec.gov/Archives/edgar/data/0001005414/000119312505116686/dex992.htm",
-        "locator": "Section on Toys \"R\" Us-Delaware, Inc.: 'will increase substantially the amount of their debt'",
-        "kind": "filing"
-      },
-      "verified_by_qa": true
-    },
-    {
-      "id": "F005",
-      "claim": "Net sales in fiscal 2016 were $11,540 million, down from $12,361 million in fiscal 2014.",
-      "value": 11540,
-      "unit": "USD millions",
-      "period": "FY2016 (ended 2017-01-28); FY2014 = 12,361",
-      "source": {
-        "title": "Toys \"R\" Us, Inc. Form 10-K for fiscal year ended January 28, 2017",
-        "url": "https://sec.gov/Archives/edgar/data/1005414/000100541417000011/tru201610k.htm",
-        "locator": "Item 8, Consolidated Statements of Operations, Net sales",
-        "kind": "filing"
-      },
-      "verified_by_qa": true
-    },
-    {
-      "id": "F006",
-      "claim": "Operating earnings in fiscal 2016 were $460 million (fiscal 2015: $378 million; fiscal 2014: $191 million).",
-      "value": 460,
-      "unit": "USD millions",
-      "period": "FY2016",
-      "source": {
-        "title": "Toys \"R\" Us, Inc. Form 10-K for fiscal year ended January 28, 2017",
-        "url": "https://sec.gov/Archives/edgar/data/1005414/000100541417000011/tru201610k.htm",
-        "locator": "Item 8, Consolidated Statements of Operations, Operating earnings",
-        "kind": "filing"
-      },
-      "verified_by_qa": true
-    },
-    {
-      "id": "F007",
-      "claim": "Interest expense in fiscal 2016 was $457 million (fiscal 2015: $429 million; fiscal 2014: $451 million).",
-      "value": 457,
-      "unit": "USD millions",
-      "period": "FY2016",
-      "source": {
-        "title": "Toys \"R\" Us, Inc. Form 10-K for fiscal year ended January 28, 2017",
-        "url": "https://sec.gov/Archives/edgar/data/1005414/000100541417000011/tru201610k.htm",
-        "locator": "Item 8, Consolidated Statements of Operations, Interest expense",
-        "kind": "filing"
-      },
-      "verified_by_qa": true
-    },
-    {
-      "id": "F008",
-      "claim": "The company reported a net loss attributable to Toys \"R\" Us, Inc. of $36 million in fiscal 2016 (fiscal 2015: $130 million; fiscal 2014: $292 million).",
-      "value": -36,
-      "unit": "USD millions",
-      "period": "FY2016",
-      "source": {
-        "title": "Toys \"R\" Us, Inc. Form 10-K for fiscal year ended January 28, 2017",
-        "url": "https://sec.gov/Archives/edgar/data/1005414/000100541417000011/tru201610k.htm",
-        "locator": "Item 1, Overview; Item 8, Consolidated Statements of Operations",
-        "kind": "filing"
-      },
-      "verified_by_qa": true
-    },
-    {
-      "id": "F009",
-      "claim": "Capital expenditures in fiscal 2016 were $252 million (fiscal 2015: $219 million; fiscal 2014: $207 million).",
-      "value": 252,
-      "unit": "USD millions",
-      "period": "FY2016",
-      "source": {
-        "title": "Toys \"R\" Us, Inc. Form 10-K for fiscal year ended January 28, 2017",
-        "url": "https://sec.gov/Archives/edgar/data/1005414/000100541417000011/tru201610k.htm",
-        "locator": "Item 8, Consolidated Statements of Cash Flows, Capital expenditures",
-        "kind": "filing"
-      },
-      "verified_by_qa": true
-    },
-    {
-      "id": "F010",
-      "claim": "Long-term debt was $4,642 million plus a current portion of $119 million at January 28, 2017.",
-      "value": 4761,
-      "unit": "USD millions (4,642 noncurrent + 119 current)",
-      "period": "2017-01-28",
-      "source": {
-        "title": "Toys \"R\" Us, Inc. Form 10-K for fiscal year ended January 28, 2017",
-        "url": "https://sec.gov/Archives/edgar/data/1005414/000100541417000011/tru201610k.htm",
-        "locator": "Item 8, Consolidated Balance Sheets, Long-term debt and Current portion of long-term debt",
-        "kind": "filing"
-      },
-      "verified_by_qa": true
-    },
-    {
-      "id": "F011",
-      "claim": "Debt of $2,148 million was scheduled to mature in fiscal 2018 and 2019 combined.",
-      "value": 2148,
-      "unit": "USD millions",
-      "period": "FY2018-FY2019",
-      "source": {
-        "title": "Toys \"R\" Us, Inc. Form 10-K for fiscal year ended January 28, 2017",
-        "url": "https://sec.gov/Archives/edgar/data/1005414/000100541417000011/tru201610k.htm",
-        "locator": "Item 7, Contractual Obligations table, Long-term debt row",
-        "kind": "filing"
-      },
-      "verified_by_qa": true
-    },
-    {
-      "id": "F012",
-      "claim": "The company operated 1,691 stores (879 domestic, 812 international) plus 257 licensed stores at January 28, 2017.",
-      "value": 1691,
-      "unit": "stores",
-      "period": "2017-01-28",
-      "source": {
-        "title": "Toys \"R\" Us, Inc. Form 10-K for fiscal year ended January 28, 2017",
-        "url": "https://sec.gov/Archives/edgar/data/1005414/000100541417000011/tru201610k.htm",
-        "locator": "Item 1, Geographic Distribution of Domestic Stores and of International Stores",
-        "kind": "filing"
-      },
-      "verified_by_qa": true
-    },
-    {
-      "id": "F013",
-      "claim": "Interest expense was $442M, $480M, $524M, $451M and $429M in fiscal 2011 to fiscal 2015.",
-      "value": "442; 480; 524; 451; 429",
-      "unit": "USD millions per fiscal year",
-      "period": "FY2011-FY2015",
-      "source": {
-        "title": "Toys \"R\" Us, Inc. Form 10-K for fiscal year ended January 30, 2016, Exhibit 12 (ratio of earnings to fixed charges)",
-        "url": "https://www.sec.gov/Archives/edgar/data/0001005414/000100541416000080/tru201510k-ex12.htm",
-        "locator": "Exhibit 12, Interest expense row; QA must confirm the column order (most recent year first)",
-        "kind": "filing"
-      },
-      "verified_by_qa": true
-    },
-    {
-      "id": "F014",
-      "claim": "In 2000, Toys \"R\" Us entered a strategic alliance with Amazon.com and launched a co-branded online toy store.",
-      "value": 2000,
-      "unit": "year",
-      "period": "2000",
-      "source": {
-        "title": "Toys \"R\" Us, Inc. Form 10-K for fiscal 2005 (filed 2006)",
-        "url": "https://www.sec.gov/Archives/edgar/data/0001005414/000119312506093096/d10k.htm",
-        "locator": "Item 1, Internet operations",
-        "kind": "filing"
-      },
-      "verified_by_qa": true
-    },
-    {
-      "id": "F015",
-      "claim": "Toys \"R\" Us sued Amazon on May 21, 2004 to end the alliance; on March 31, 2006 a New Jersey court ruled for Toys \"R\" Us, ending the agreement and denying Amazon's counterclaim.",
-      "value": "2004-05-21; 2006-03-31",
-      "unit": "dates",
-      "period": "2004-2006",
-      "source": {
-        "title": "Toys \"R\" Us, Inc. Form 10-K for fiscal 2005 (filed 2006)",
-        "url": "https://www.sec.gov/Archives/edgar/data/0001005414/000119312506093096/d10k.htm",
-        "locator": "Item 3, Legal Proceedings (Mar 1, 2006 opinion; final order Mar 31, 2006)",
-        "kind": "filing"
-      },
-      "verified_by_qa": true
-    },
-    {
-      "id": "F016",
-      "claim": "Amazon agreed on June 11, 2009 to pay Toys \"R\" Us $51 million to settle the dispute.",
-      "value": 51,
-      "unit": "USD millions",
-      "period": "2009-06-11",
-      "source": {
-        "title": "TechCrunch, 'Amazon Pays $51 Million To End Long-Standing Battle With Toys R Us' (quotes Amazon's SEC filing)",
-        "url": "https://techcrunch.com/?p=73108",
-        "locator": "Quoted Amazon SEC filing paragraph",
-        "kind": "news"
-      },
-      "second_source": {
-        "title": "Courthouse News, 'Amazon to Pay $51M to Settle Toys R Us Dispute'",
-        "url": "https://courthousenews.com/amazon-to-pay-51m-to-settle-toys-r-us-dispute/"
-      },
-      "verified_by_qa": true
-    },
-    {
-      "id": "F017",
-      "claim": "Toys \"R\" Us filed for Chapter 11 on September 18, 2017, with about $4.9 billion of debt, of which $1.7 billion was due in 2019.",
-      "value": 4.9,
-      "unit": "USD billions",
-      "period": "2017-09-18",
-      "source": {
-        "title": "CNBC, 'Toys R Us files for chapter 11 bankruptcy', September 18, 2017",
-        "url": "https://www.cnbc.com/2017/09/18/toys-r-us-files-for-chapter-11-bankruptcy.html",
-        "locator": "Paragraphs 2-3",
-        "kind": "news"
-      },
-      "second_source": {
-        "title": "Fortune, 'Toys R Us bankruptcy chapter 11', September 19, 2017",
-        "url": "https://fortune.com/2017/09/19/toys-us-bankruptcy-chapter-11/"
-      },
-      "verified_by_qa": true
-    },
-    {
-      "id": "F018",
-      "claim": "On March 15, 2018 the company asked the bankruptcy court to wind down U.S. operations and liquidate all 735 remaining U.S. stores.",
-      "value": 735,
-      "unit": "stores",
-      "period": "2018-03-15",
-      "source": {
-        "title": "Debtors' omnibus motion to wind down U.S. operations, Case 17-34665-KLP, Doc 2050, filed 03/15/18 (E.D. Va.)",
-        "url": "https://cdn-cf.cfo.com/content/uploads/2018/03/188032167822-rep-1503121920.pdf",
-        "locator": "Preliminary Statement: 'liquidate the existing inventory in all of the Debtors' 735 remaining U.S. stores'; also '2017 U.S. holiday sales came in well below worst case projections'",
-        "kind": "filing"
-      },
-      "second_source": {
-        "title": "Entrepreneur, 'Toys R Us Will Close or Sell All of its U.S. Stores'",
-        "url": "https://www.entrepreneur.com/article/310479"
-      },
-      "verified_by_qa": true
-    },
-    {
-      "id": "F019",
-      "claim": "At the March 2018 wind-down motion, the U.S. stores and distribution centres employed approximately 30,000 people, plus over 1,100 at the headquarters (Global Resource Center).",
-      "value": 30000,
-      "unit": "employees (approximate, stores and distribution centres)",
-      "period": "2018-03-15",
-      "source": {
-        "title": "Debtors' omnibus motion to wind down U.S. operations, Case 17-34665-KLP, Doc 2050, filed 03/15/18 (E.D. Va.)",
-        "url": "https://cdn-cf.cfo.com/content/uploads/2018/03/188032167822-rep-1503121920.pdf",
-        "locator": "Footnote 13 ('approximately 30,000 employees'; Global Resource Center 'over 1,100'). USA Today via Entrepreneur gives 33,000 including headquarters.",
-        "kind": "filing"
-      },
-      "second_source": {
-        "title": "AP via ABC6, 'Without Toys R Us, 30,000 jobs, a black hole for toy makers'",
-        "url": "https://abc6onyourside.com/news/nation-world/without-toys-r-us-30000-jobs-a-black-hole-for-toy-makers-03-15-2018-224849083"
-      },
-      "verified_by_qa": true
-    },
-    {
-      "id": "F020",
-      "claim": "Interest expense was $130 million in fiscal 2004 (the last full year before the buyout) and $394 million in fiscal 2005; the company attributed the increase primarily to the substantially increased borrowings from the Merger.",
-      "value": 130,
-      "unit": "USD millions (FY2004); FY2005 = 394",
-      "period": "FY2004-FY2005",
-      "source": {
-        "title": "Toys \"R\" Us, Inc. Form 10-K for fiscal 2005 (filed 2006)",
-        "url": "https://www.sec.gov/Archives/edgar/data/0001005414/000119312506093096/d10k.htm",
-        "locator": "Item 7 MD&A, Interest Expense",
-        "kind": "filing"
-      },
-      "verified_by_qa": true
-    },
-    {
-      "id": "F021",
-      "claim": "Toys \"R\" Us described itself as the leading global specialty retailer of toys and baby products as measured by net sales.",
-      "value": "leading global specialty retailer",
-      "unit": "text",
-      "period": "FY2016",
-      "source": {
-        "title": "Toys \"R\" Us, Inc. Form 10-K for fiscal year ended January 28, 2017",
-        "url": "https://sec.gov/Archives/edgar/data/1005414/000100541417000011/tru201610k.htm",
-        "locator": "Item 1, Business overview",
-        "kind": "filing"
-      },
-      "verified_by_qa": true
-    },
-    {
-      "id": "F022",
-      "claim": "Founder Charles Lazarus opened a baby furniture store, Children's Bargain Town, in Washington D.C. in 1948.",
-      "value": 1948,
-      "unit": "year",
-      "period": "1948",
-      "source": {
-        "title": "Toys \"R\" Us, Inc. 2002 Annual Report (Exhibit 13 to Form 10-K filed 2003)",
-        "url": "https://www.sec.gov/Archives/edgar/data/1005414/000089109203000881/e14603ex13.txt",
-        "kind": "filing",
-        "locator": "Company history section"
-      },
-      "verified_by_qa": true
-    },
-    {
-      "id": "F023",
-      "claim": "In 1957 Lazarus introduced a supermarket-style toy store and the Toys \"R\" Us name, with a backward R.",
-      "value": 1957,
-      "unit": "year",
-      "period": "1957",
-      "source": {
-        "title": "Toys \"R\" Us, Inc. 2002 Annual Report (Exhibit 13 to Form 10-K filed 2003)",
-        "url": "https://www.sec.gov/Archives/edgar/data/1005414/000089109203000881/e14603ex13.txt",
-        "kind": "filing",
-        "locator": "Company history section"
-      },
-      "verified_by_qa": true
-    },
-    {
-      "id": "F024",
-      "claim": "The company opened its first international stores, in Canada and Singapore, in 1984; the 1980s were described as a time of major expansion.",
-      "value": 1984,
-      "unit": "year",
-      "period": "1984",
-      "source": {
-        "title": "Toys \"R\" Us, Inc. 2002 Annual Report (Exhibit 13 to Form 10-K filed 2003)",
-        "url": "https://www.sec.gov/Archives/edgar/data/1005414/000089109203000881/e14603ex13.txt",
-        "kind": "filing",
-        "locator": "Company history section"
-      },
-      "verified_by_qa": true
-    },
-    {
-      "id": "F025",
-      "claim": "U.S. Toys \"R\" Us stores grew from 581 (fiscal year ended Jan 29, 1994) to a peak of 710 (Jan 29, 2000 and Feb 3, 2001), then fell to 681 (Feb 1, 2003).",
-      "value": 710,
-      "unit": "stores (peak)",
-      "period": "FY1993-FY2002",
-      "source": {
-        "title": "Toys \"R\" Us, Inc. 2002 Annual Report (Exhibit 13 to Form 10-K filed 2003)",
-        "url": "https://www.sec.gov/Archives/edgar/data/1005414/000089109203000881/e14603ex13.txt",
-        "kind": "filing",
-        "locator": "Ten-year financial summary, store counts"
-      },
-      "verified_by_qa": true
-    },
-    {
-      "id": "F026",
-      "claim": "Net sales were $11,038 million in fiscal 1997 and $11,100 million in fiscal 2004: about the same seven years later.",
-      "value": "11038 / 11100",
-      "unit": "USD millions",
-      "period": "FY1997, FY2004",
-      "source": {
-        "title": "Toys \"R\" Us, Inc. 2002 Annual Report (Exhibit 13 to Form 10-K filed 2003)",
-        "url": "https://www.sec.gov/Archives/edgar/data/1005414/000089109203000881/e14603ex13.txt",
-        "kind": "filing",
-        "locator": "Ten-year financial summary, net sales (FY1997)"
-      },
-      "second_source": {
-        "title": "Toys \"R\" Us, Inc. Form 10-K for fiscal 2005 (filed 2006) — MD&A, net sales (FY2004)",
-        "url": "https://www.sec.gov/Archives/edgar/data/0001005414/000119312506093096/d10k.htm"
-      },
-      "verified_by_qa": true
-    },
-    {
-      "id": "F027",
-      "claim": "The company reported a net loss of $132 million in fiscal 1998 (year ended Jan 30, 1999).",
-      "value": -132,
-      "unit": "USD millions",
-      "period": "FY1998",
-      "source": {
-        "title": "Toys \"R\" Us, Inc. 2002 Annual Report (Exhibit 13 to Form 10-K filed 2003)",
-        "url": "https://www.sec.gov/Archives/edgar/data/1005414/000089109203000881/e14603ex13.txt",
-        "kind": "filing",
-        "locator": "Ten-year financial summary, net earnings/(loss)"
-      },
-      "verified_by_qa": true
-    },
-    {
-      "id": "F028",
-      "claim": "Wal-Mart passed Toys \"R\" Us as the biggest U.S. toy retailer in 1998: 17.4% of the market versus 16.8%, according to NPD Group data (in 1997: Toys \"R\" Us 18.3%, Wal-Mart 16.3%). Analysts said it was the first time in more than a decade that Toys \"R\" Us had lost the top spot.",
-      "value": "17.4 vs 16.8",
-      "unit": "percent of U.S. toy sales",
-      "period": "1998",
-      "source": {
-        "title": "AP via Deseret News, 'Toys R Us dethroned as nation's biggest toy retailer by Wal-Mart' (Mar 30, 1999)",
-        "url": "https://www.deseret.com/1999/3/30/19437221/toys-r-us-dethroned-as-nation-s-biggest-toy-retailer-by-wal-mart/",
-        "locator": "Paragraphs 1-2 (NPD Group data)",
-        "kind": "news"
-      },
-      "second_source": {
-        "title": "Southeast Missourian business memo (Apr 12, 1999), citing NPD Group",
-        "url": "https://www.semissourian.com/business/business-memo-new-toy-sales-leader-2745739"
-      },
-      "verified_by_qa": true
-    },
-    {
-      "id": "F029",
-      "claim": "In November 2003 the company announced it would close all 146 free-standing Kids \"R\" Us stores and 36 free-standing Imaginarium stores; Office Depot agreed to buy 124 former Kids \"R\" Us stores for $197 million.",
-      "value": 146,
-      "unit": "stores",
-      "period": "Nov 2003 - Mar 2004",
-      "source": {
-        "title": "Toys \"R\" Us press release, Exhibit 99.1 to Form 8-K (Mar 3, 2004)",
-        "url": "https://www.sec.gov/Archives/edgar/data/1005414/000100541404000003/toyex99-1_03032004.htm",
-        "locator": "Opening paragraphs",
-        "kind": "filing"
-      },
-      "verified_by_qa": true
-    },
-    {
-      "id": "F030",
-      "claim": "On August 11, 2004 the board decided to pursue separating the global toy business from Babies \"R\" Us, including exploring a sale of the toy business.",
-      "value": "2004-08-11",
-      "unit": "date",
-      "period": "Aug 2004",
-      "source": {
-        "title": "Toys \"R\" Us press release, Exhibit 99.1 to Form 8-K (Aug 11, 2004)",
-        "url": "https://www.sec.gov/Archives/edgar/data/0001005414/000100541404000012/toyex99-1_081104.htm",
-        "locator": "First paragraph",
-        "kind": "filing"
-      },
-      "second_source": {
-        "title": "Toys \"R\" Us Form 10-Q, Q2 fiscal 2004, Subsequent events",
-        "url": "https://www.sec.gov/Archives/edgar/data/0001005414/000100541404000017/toy10q_q2-04.htm"
-      },
-      "verified_by_qa": true
-    },
-    {
-      "id": "F031",
-      "claim": "Net earnings were $252 million in fiscal 2004, the last full year before the buyout, and a net loss of $384 million in fiscal 2005.",
-      "value": 252,
-      "unit": "USD millions (FY2004); FY2005 = -384",
-      "period": "FY2004-FY2005",
-      "source": {
-        "title": "Toys \"R\" Us, Inc. Form 10-K for fiscal 2005 (filed 2006)",
-        "url": "https://www.sec.gov/Archives/edgar/data/0001005414/000119312506093096/d10k.htm",
-        "kind": "filing",
-        "locator": "Item 6 Selected Financial Data"
-      },
-      "verified_by_qa": true
-    },
-    {
-      "id": "F032",
-      "claim": "In November 2004 the CEO said: \"Maintaining an exceptionally strong balance sheet, ample liquidity and significant financial flexibility continue to be\" priorities for the company.",
-      "value": "quote",
-      "unit": "text",
-      "period": "Nov 22, 2004",
-      "source": {
-        "title": "Toys \"R\" Us press release, Exhibit 99.1 to Form 8-K (Nov 22, 2004)",
-        "url": "https://www.sec.gov/Archives/edgar/data/0001005414/000100541404000029/toyex99-1_112204.htm",
-        "locator": "CEO quote, third-quarter results",
-        "kind": "filing"
-      },
-      "verified_by_qa": true
-    },
-    {
-      "id": "F033",
-      "claim": "The company's own filing said mass merchandisers, primarily Wal-Mart and Target, had expanded their toy market share and used aggressive pricing and enlarged holiday toy areas to build traffic for other store departments.",
-      "value": "qualitative",
-      "unit": "text",
-      "period": "FY2005 10-K",
-      "source": {
-        "title": "Toys \"R\" Us, Inc. Form 10-K for fiscal 2005 (filed 2006)",
-        "url": "https://www.sec.gov/Archives/edgar/data/0001005414/000119312506093096/d10k.htm",
-        "locator": "Item 1, Market and Competition",
-        "kind": "filing"
-      },
-      "verified_by_qa": true
-    },
-    {
-      "id": "F034",
-      "claim": "Lazarus began selling toys after customers asked for them, and concluded that toys were a more lucrative business than furniture.",
-      "value": "qualitative",
-      "unit": "text",
-      "period": "1950s",
-      "source": {
-        "title": "AP via Albuquerque Journal, 'Toys R Us founder was a superhero in toy biz' (Mar 25, 2018)",
-        "url": "https://www.pressreader.com/usa/albuquerque-journal/20180325/282492889241327",
-        "locator": "Paragraph on how he began selling toys",
-        "kind": "news"
-      },
-      "second_source": {
-        "title": "Gale, Business Leader Profiles for Students: Charles Lazarus (encyclopedia.com)",
-        "url": "https://www.encyclopedia.com/education/economics-magazines/lazarus-charles"
-      },
-      "verified_by_qa": true
-    },
-    {
-      "id": "F035",
-      "claim": "In May 2010 Toys \"R\" Us filed to go public again, registering up to $800 million of shares and saying it intended to use the proceeds primarily to repay existing debt; long-term debt was $5,034 million at January 30, 2010.",
-      "value": 800,
-      "unit": "USD millions (maximum offering); long-term debt 5,034",
-      "period": "May 2010",
-      "source": {
-        "title": "Toys \"R\" Us, Inc. Form S-1 Registration Statement (filed May 27, 2010)",
-        "url": "https://www.sec.gov/Archives/edgar/data/0001005414/000095013010000277/ds1.htm",
-        "locator": "Fee table; Prospectus summary, The Offering (Use of proceeds); Summary Historical Financial and Other Data",
-        "kind": "filing"
-      },
-      "verified_by_qa": true
-    },
-    {
-      "id": "F036",
-      "claim": "On March 29, 2013, almost three years after filing, Toys \"R\" Us withdrew its IPO registration.",
-      "value": "2013-03-29",
-      "unit": "date",
-      "period": "May 2010 - Mar 2013",
-      "source": {
-        "title": "Fortune, 'Toys R Us cancels IPO' (Mar 29, 2013)",
-        "url": "https://fortune.com/2013/03/29/toys-r-us-cancels-ipo/",
-        "locator": "Opening paragraphs",
-        "kind": "news"
-      },
-      "second_source": {
-        "title": "The Toy Book, 'Toys R Us Withdraws Proposal for IPO' (2013)",
-        "url": "https://toybook.com/toys-r-us-withdraws-proposal-for-ipo"
-      },
-      "verified_by_qa": true
-    },
-    {
-      "id": "F037",
-      "claim": "The 2000 Amazon alliance was a 10-year deal. Toys \"R\" Us sued to protect its exclusive rights in toys, games and baby products on Amazon.com, claiming Amazon let other sellers offer those products; Amazon said Toys \"R\" Us had failed to keep items in stock.",
-      "value": "10",
-      "unit": "years (agreement term)",
-      "period": "2000-2004",
-      "source": {
-        "title": "Toys \"R\" Us Form 10-Q, Q1 fiscal 2004, Recent Developments",
-        "url": "https://www.sec.gov/Archives/edgar/data/0001005414/000100541404000009/toy10q_q1-04.htm",
-        "locator": "Recent Developments (supports the exclusivity point only; other elements from the second source)",
-        "kind": "filing"
-      },
-      "second_source": {
-        "title": "Courthouse News, 'Amazon to Pay $51M to Settle Toys R Us Dispute' (story from Jun 2009)",
-        "url": "https://courthousenews.com/amazon-to-pay-51m-to-settle-toys-r-us-dispute/"
-      },
-      "verified_by_qa": true
-    },
-    {
-      "id": "F038",
-      "claim": "In fiscal 1998 the company recorded restructuring and other charges of $698 million; that year it reported a net loss of $132 million.",
-      "value": 698,
-      "unit": "USD millions",
-      "period": "FY1998",
-      "source": {
-        "title": "Toys \"R\" Us, Inc. 2002 Annual Report (Exhibit 13 to Form 10-K filed 2003)",
-        "url": "https://www.sec.gov/Archives/edgar/data/1005414/000089109203000881/e14603ex13.txt",
-        "locator": "MD&A: 'recorded related restructuring and other charges of $698 million in 1998 and $396 million in 1995'",
-        "kind": "filing"
-      },
-      "verified_by_qa": true
-    },
-    {
-      "id": "F039",
-      "claim": "Fiscal 2016 Other income, net (included in operating earnings of $460 million) rose to $149 million, mainly due to a $45 million gain on the sale of the FAO Schwarz brand.",
-      "value": 45,
-      "unit": "USD millions",
-      "period": "FY2016",
-      "source": {
-        "title": "Toys \"R\" Us, Inc. Form 10-K for fiscal year ended January 28, 2017",
-        "url": "https://sec.gov/Archives/edgar/data/1005414/000100541417000011/tru201610k.htm",
-        "locator": "Item 7 MD&A, Other income, net: increase of $61 million primarily due to a $45 million gain on the sale of the FAO Schwarz brand; Consolidated Statements of Operations: Other income, net (149) above Operating earnings 460",
-        "kind": "filing"
-      },
-      "verified_by_qa": true
-    },
-    {
-      "id": "F040",
-      "claim": "The company reported Adjusted EBITDA (a non-GAAP measure it defines) of $792 million for fiscal 2016; EBITDA was $770 million.",
-      "value": 792,
-      "unit": "USD millions",
-      "period": "FY2016",
-      "source": {
-        "title": "Toys \"R\" Us, Inc. Form 10-K for fiscal year ended January 28, 2017",
-        "url": "https://sec.gov/Archives/edgar/data/1005414/000100541417000011/tru201610k.htm",
-        "locator": "Item 1, Overview: 'Adjusted EBITDA of $792 million'; Item 6 reconciliation: EBITDA 770, Adjusted EBITDA 792",
-        "kind": "filing"
-      },
-      "verified_by_qa": true
-    }
-  ]
+ "episode": "001-toys-r-us",
+ "company": "Toys \"R\" Us, Inc.",
+ "facts": [
+  {
+   "id": "F001",
+   "claim": "Toys \"R\" Us agreed to be acquired by affiliates of KKR, Bain Capital and Vornado Realty Trust in a transaction valued at $6.6 billion plus the assumption of debt.",
+   "value": 6.6,
+   "unit": "USD billions",
+   "period": "announced 2005-03-17",
+   "source": {
+    "title": "Toys \"R\" Us, Inc. Form 8-K, Exhibit 99.1 press release, March 17, 2005",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001005414/000119312505057772/dex991.htm",
+    "locator": "Headline and first paragraph",
+    "kind": "filing"
+   },
+   "verified_by_qa": true
+  },
+  {
+   "id": "F002",
+   "claim": "Shareholders were paid $26.75 in cash per share.",
+   "value": 26.75,
+   "unit": "USD per share",
+   "period": "2005",
+   "source": {
+    "title": "Toys \"R\" Us, Inc. Form 8-K, Item 1.01 Merger Agreement, March 2005",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001005414/000119312505057772/d8k.htm",
+    "locator": "Item 1.01, Merger Agreement",
+    "kind": "filing"
+   },
+   "verified_by_qa": true
+  },
+  {
+   "id": "F003",
+   "claim": "The acquisition by the Bain Capital, KKR and Vornado investment group was completed on July 21, 2005; the three investors held equal stakes.",
+   "value": "2005-07-21",
+   "unit": "date",
+   "period": "2005",
+   "source": {
+    "title": "Toys \"R\" Us, Inc. Form 8-K, Exhibit 99.1, July 21, 2005",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001005414/000119312505150100/dex991.htm",
+    "locator": "First paragraph",
+    "kind": "filing"
+   },
+   "verified_by_qa": true
+  },
+  {
+   "id": "F004",
+   "claim": "Before the merger, the company was told its debt would increase substantially to finance the deal.",
+   "value": "increase substantially",
+   "unit": "text",
+   "period": "2005",
+   "source": {
+    "title": "Toys \"R\" Us, Inc. Form 8-K, Exhibit 99.2, 2005 (notes tender offer)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001005414/000119312505116686/dex992.htm",
+    "locator": "Section on Toys \"R\" Us-Delaware, Inc.: 'will increase substantially the amount of their debt'",
+    "kind": "filing"
+   },
+   "verified_by_qa": true
+  },
+  {
+   "id": "F005",
+   "claim": "Net sales in fiscal 2016 were $11,540 million, down from $12,361 million in fiscal 2014.",
+   "value": 11540,
+   "unit": "USD millions",
+   "period": "FY2016 (ended 2017-01-28); FY2014 = 12,361",
+   "source": {
+    "title": "Toys \"R\" Us, Inc. Form 10-K for fiscal year ended January 28, 2017",
+    "url": "https://sec.gov/Archives/edgar/data/1005414/000100541417000011/tru201610k.htm",
+    "locator": "Item 8, Consolidated Statements of Operations, Net sales",
+    "kind": "filing"
+   },
+   "verified_by_qa": true
+  },
+  {
+   "id": "F006",
+   "claim": "Operating earnings in fiscal 2016 were $460 million (fiscal 2015: $378 million; fiscal 2014: $191 million).",
+   "value": 460,
+   "unit": "USD millions",
+   "period": "FY2016",
+   "source": {
+    "title": "Toys \"R\" Us, Inc. Form 10-K for fiscal year ended January 28, 2017",
+    "url": "https://sec.gov/Archives/edgar/data/1005414/000100541417000011/tru201610k.htm",
+    "locator": "Item 8, Consolidated Statements of Operations, Operating earnings",
+    "kind": "filing"
+   },
+   "verified_by_qa": true
+  },
+  {
+   "id": "F007",
+   "claim": "Interest expense in fiscal 2016 was $457 million (fiscal 2015: $429 million; fiscal 2014: $451 million).",
+   "value": 457,
+   "unit": "USD millions",
+   "period": "FY2016",
+   "source": {
+    "title": "Toys \"R\" Us, Inc. Form 10-K for fiscal year ended January 28, 2017",
+    "url": "https://sec.gov/Archives/edgar/data/1005414/000100541417000011/tru201610k.htm",
+    "locator": "Item 8, Consolidated Statements of Operations, Interest expense",
+    "kind": "filing"
+   },
+   "verified_by_qa": true
+  },
+  {
+   "id": "F008",
+   "claim": "The company reported a net loss attributable to Toys \"R\" Us, Inc. of $36 million in fiscal 2016 (fiscal 2015: $130 million; fiscal 2014: $292 million).",
+   "value": -36,
+   "unit": "USD millions",
+   "period": "FY2016",
+   "source": {
+    "title": "Toys \"R\" Us, Inc. Form 10-K for fiscal year ended January 28, 2017",
+    "url": "https://sec.gov/Archives/edgar/data/1005414/000100541417000011/tru201610k.htm",
+    "locator": "Item 1, Overview; Item 8, Consolidated Statements of Operations",
+    "kind": "filing"
+   },
+   "verified_by_qa": true
+  },
+  {
+   "id": "F009",
+   "claim": "Capital expenditures in fiscal 2016 were $252 million (fiscal 2015: $219 million; fiscal 2014: $207 million).",
+   "value": 252,
+   "unit": "USD millions",
+   "period": "FY2016",
+   "source": {
+    "title": "Toys \"R\" Us, Inc. Form 10-K for fiscal year ended January 28, 2017",
+    "url": "https://sec.gov/Archives/edgar/data/1005414/000100541417000011/tru201610k.htm",
+    "locator": "Item 8, Consolidated Statements of Cash Flows, Capital expenditures",
+    "kind": "filing"
+   },
+   "verified_by_qa": true
+  },
+  {
+   "id": "F010",
+   "claim": "Long-term debt was $4,642 million plus a current portion of $119 million at January 28, 2017.",
+   "value": 4761,
+   "unit": "USD millions (4,642 noncurrent + 119 current)",
+   "period": "2017-01-28",
+   "source": {
+    "title": "Toys \"R\" Us, Inc. Form 10-K for fiscal year ended January 28, 2017",
+    "url": "https://sec.gov/Archives/edgar/data/1005414/000100541417000011/tru201610k.htm",
+    "locator": "Item 8, Consolidated Balance Sheets, Long-term debt and Current portion of long-term debt",
+    "kind": "filing"
+   },
+   "verified_by_qa": true
+  },
+  {
+   "id": "F011",
+   "claim": "Debt of $2,148 million was scheduled to mature in fiscal 2018 and 2019 combined.",
+   "value": 2148,
+   "unit": "USD millions",
+   "period": "FY2018-FY2019",
+   "source": {
+    "title": "Toys \"R\" Us, Inc. Form 10-K for fiscal year ended January 28, 2017",
+    "url": "https://sec.gov/Archives/edgar/data/1005414/000100541417000011/tru201610k.htm",
+    "locator": "Item 7, Contractual Obligations table, Long-term debt row",
+    "kind": "filing"
+   },
+   "verified_by_qa": true
+  },
+  {
+   "id": "F012",
+   "claim": "The company operated 1,691 stores (879 domestic, 812 international) plus 257 licensed stores at January 28, 2017.",
+   "value": 1691,
+   "unit": "stores",
+   "period": "2017-01-28",
+   "source": {
+    "title": "Toys \"R\" Us, Inc. Form 10-K for fiscal year ended January 28, 2017",
+    "url": "https://sec.gov/Archives/edgar/data/1005414/000100541417000011/tru201610k.htm",
+    "locator": "Item 1, Geographic Distribution of Domestic Stores and of International Stores",
+    "kind": "filing"
+   },
+   "verified_by_qa": true
+  },
+  {
+   "id": "F013",
+   "claim": "Interest expense was $442M, $480M, $524M, $451M and $429M in fiscal 2011 to fiscal 2015.",
+   "value": "442; 480; 524; 451; 429",
+   "unit": "USD millions per fiscal year",
+   "period": "FY2011-FY2015",
+   "source": {
+    "title": "Toys \"R\" Us, Inc. Form 10-K for fiscal year ended January 30, 2016, Exhibit 12 (ratio of earnings to fixed charges)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001005414/000100541416000080/tru201510k-ex12.htm",
+    "locator": "Exhibit 12, Interest expense row; QA must confirm the column order (most recent year first)",
+    "kind": "filing"
+   },
+   "verified_by_qa": true
+  },
+  {
+   "id": "F014",
+   "claim": "In 2000, Toys \"R\" Us entered a strategic alliance with Amazon.com and launched a co-branded online toy store.",
+   "value": 2000,
+   "unit": "year",
+   "period": "2000",
+   "source": {
+    "title": "Toys \"R\" Us, Inc. Form 10-K for fiscal 2005 (filed 2006)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001005414/000119312506093096/d10k.htm",
+    "locator": "Item 1, Internet operations",
+    "kind": "filing"
+   },
+   "verified_by_qa": true
+  },
+  {
+   "id": "F015",
+   "claim": "Toys \"R\" Us sued Amazon on May 21, 2004 to end the alliance; on March 31, 2006 a New Jersey court ruled for Toys \"R\" Us, ending the agreement and denying Amazon's counterclaim.",
+   "value": "2004-05-21; 2006-03-31",
+   "unit": "dates",
+   "period": "2004-2006",
+   "source": {
+    "title": "Toys \"R\" Us, Inc. Form 10-K for fiscal 2005 (filed 2006)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001005414/000119312506093096/d10k.htm",
+    "locator": "Item 3, Legal Proceedings (Mar 1, 2006 opinion; final order Mar 31, 2006)",
+    "kind": "filing"
+   },
+   "verified_by_qa": true
+  },
+  {
+   "id": "F016",
+   "claim": "Amazon agreed on June 11, 2009 to pay Toys \"R\" Us $51 million to settle the dispute.",
+   "value": 51,
+   "unit": "USD millions",
+   "period": "2009-06-11",
+   "source": {
+    "title": "TechCrunch, 'Amazon Pays $51 Million To End Long-Standing Battle With Toys R Us' (quotes Amazon's SEC filing)",
+    "url": "https://techcrunch.com/?p=73108",
+    "locator": "Quoted Amazon SEC filing paragraph",
+    "kind": "news"
+   },
+   "second_source": {
+    "title": "Courthouse News, 'Amazon to Pay $51M to Settle Toys R Us Dispute'",
+    "url": "https://courthousenews.com/amazon-to-pay-51m-to-settle-toys-r-us-dispute/"
+   },
+   "verified_by_qa": true
+  },
+  {
+   "id": "F017",
+   "claim": "Toys \"R\" Us filed for Chapter 11 on September 18, 2017, with about $4.9 billion of debt, of which $1.7 billion was due in 2019.",
+   "value": 4.9,
+   "unit": "USD billions",
+   "period": "2017-09-18",
+   "source": {
+    "title": "CNBC, 'Toys R Us files for chapter 11 bankruptcy', September 18, 2017",
+    "url": "https://www.cnbc.com/2017/09/18/toys-r-us-files-for-chapter-11-bankruptcy.html",
+    "locator": "Paragraphs 2-3",
+    "kind": "news"
+   },
+   "second_source": {
+    "title": "Fortune, 'Toys R Us bankruptcy chapter 11', September 19, 2017",
+    "url": "https://fortune.com/2017/09/19/toys-us-bankruptcy-chapter-11/"
+   },
+   "verified_by_qa": true
+  },
+  {
+   "id": "F018",
+   "claim": "On March 15, 2018 the company asked the bankruptcy court to wind down U.S. operations and liquidate all 735 remaining U.S. stores.",
+   "value": 735,
+   "unit": "stores",
+   "period": "2018-03-15",
+   "source": {
+    "title": "Debtors' omnibus motion to wind down U.S. operations, Case 17-34665-KLP, Doc 2050, filed 03/15/18 (E.D. Va.)",
+    "url": "https://cdn-cf.cfo.com/content/uploads/2018/03/188032167822-rep-1503121920.pdf",
+    "locator": "Preliminary Statement: 'liquidate the existing inventory in all of the Debtors' 735 remaining U.S. stores'; also '2017 U.S. holiday sales came in well below worst case projections'",
+    "kind": "filing"
+   },
+   "second_source": {
+    "title": "Entrepreneur, 'Toys R Us Will Close or Sell All of its U.S. Stores'",
+    "url": "https://www.entrepreneur.com/article/310479"
+   },
+   "verified_by_qa": true
+  },
+  {
+   "id": "F019",
+   "claim": "At the March 2018 wind-down motion, the U.S. stores and distribution centres employed approximately 30,000 people, plus over 1,100 at the headquarters (Global Resource Center).",
+   "value": 30000,
+   "unit": "employees (approximate, stores and distribution centres)",
+   "period": "2018-03-15",
+   "source": {
+    "title": "Debtors' omnibus motion to wind down U.S. operations, Case 17-34665-KLP, Doc 2050, filed 03/15/18 (E.D. Va.)",
+    "url": "https://cdn-cf.cfo.com/content/uploads/2018/03/188032167822-rep-1503121920.pdf",
+    "locator": "Footnote 13 ('approximately 30,000 employees'; Global Resource Center 'over 1,100'). USA Today via Entrepreneur gives 33,000 including headquarters.",
+    "kind": "filing"
+   },
+   "second_source": {
+    "title": "AP via ABC6, 'Without Toys R Us, 30,000 jobs, a black hole for toy makers'",
+    "url": "https://abc6onyourside.com/news/nation-world/without-toys-r-us-30000-jobs-a-black-hole-for-toy-makers-03-15-2018-224849083"
+   },
+   "verified_by_qa": true
+  },
+  {
+   "id": "F020",
+   "claim": "Interest expense was $130 million in fiscal 2004 (the last full year before the buyout) and $394 million in fiscal 2005; the company attributed the increase primarily to the substantially increased borrowings from the Merger.",
+   "value": 130,
+   "unit": "USD millions (FY2004); FY2005 = 394",
+   "period": "FY2004-FY2005",
+   "source": {
+    "title": "Toys \"R\" Us, Inc. Form 10-K for fiscal 2005 (filed 2006)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001005414/000119312506093096/d10k.htm",
+    "locator": "Item 7 MD&A, Interest Expense",
+    "kind": "filing"
+   },
+   "verified_by_qa": true
+  },
+  {
+   "id": "F021",
+   "claim": "Toys \"R\" Us described itself as the leading global specialty retailer of toys and baby products as measured by net sales.",
+   "value": "leading global specialty retailer",
+   "unit": "text",
+   "period": "FY2016",
+   "source": {
+    "title": "Toys \"R\" Us, Inc. Form 10-K for fiscal year ended January 28, 2017",
+    "url": "https://sec.gov/Archives/edgar/data/1005414/000100541417000011/tru201610k.htm",
+    "locator": "Item 1, Business overview",
+    "kind": "filing"
+   },
+   "verified_by_qa": true
+  },
+  {
+   "id": "F022",
+   "claim": "Founder Charles Lazarus opened a baby furniture store, Children's Bargain Town, in Washington D.C. in 1948.",
+   "value": 1948,
+   "unit": "year",
+   "period": "1948",
+   "source": {
+    "title": "Toys \"R\" Us, Inc. 2002 Annual Report (Exhibit 13 to Form 10-K filed 2003)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1005414/000089109203000881/e14603ex13.txt",
+    "kind": "filing",
+    "locator": "Company history section"
+   },
+   "verified_by_qa": true
+  },
+  {
+   "id": "F023",
+   "claim": "In 1957 Lazarus introduced a supermarket-style toy store and the Toys \"R\" Us name, with a backward R.",
+   "value": 1957,
+   "unit": "year",
+   "period": "1957",
+   "source": {
+    "title": "Toys \"R\" Us, Inc. 2002 Annual Report (Exhibit 13 to Form 10-K filed 2003)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1005414/000089109203000881/e14603ex13.txt",
+    "kind": "filing",
+    "locator": "Company history section"
+   },
+   "verified_by_qa": true
+  },
+  {
+   "id": "F024",
+   "claim": "The company opened its first international stores, in Canada and Singapore, in 1984; the 1980s were described as a time of major expansion.",
+   "value": 1984,
+   "unit": "year",
+   "period": "1984",
+   "source": {
+    "title": "Toys \"R\" Us, Inc. 2002 Annual Report (Exhibit 13 to Form 10-K filed 2003)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1005414/000089109203000881/e14603ex13.txt",
+    "kind": "filing",
+    "locator": "Company history section"
+   },
+   "verified_by_qa": true
+  },
+  {
+   "id": "F025",
+   "claim": "U.S. Toys \"R\" Us stores grew from 581 (fiscal year ended Jan 29, 1994) to a peak of 710 (Jan 29, 2000 and Feb 3, 2001), then fell to 681 (Feb 1, 2003).",
+   "value": 710,
+   "unit": "stores (peak)",
+   "period": "FY1993-FY2002",
+   "source": {
+    "title": "Toys \"R\" Us, Inc. 2002 Annual Report (Exhibit 13 to Form 10-K filed 2003)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1005414/000089109203000881/e14603ex13.txt",
+    "kind": "filing",
+    "locator": "Ten-year financial summary, store counts"
+   },
+   "verified_by_qa": true
+  },
+  {
+   "id": "F026",
+   "claim": "Net sales were $11,038 million in fiscal 1997 and $11,100 million in fiscal 2004: about the same seven years later.",
+   "value": "11038 / 11100",
+   "unit": "USD millions",
+   "period": "FY1997, FY2004",
+   "source": {
+    "title": "Toys \"R\" Us, Inc. 2002 Annual Report (Exhibit 13 to Form 10-K filed 2003)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1005414/000089109203000881/e14603ex13.txt",
+    "kind": "filing",
+    "locator": "Ten-year financial summary, net sales (FY1997)"
+   },
+   "second_source": {
+    "title": "Toys \"R\" Us, Inc. Form 10-K for fiscal 2005 (filed 2006) — MD&A, net sales (FY2004)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001005414/000119312506093096/d10k.htm"
+   },
+   "verified_by_qa": true
+  },
+  {
+   "id": "F027",
+   "claim": "The company reported a net loss of $132 million in fiscal 1998 (year ended Jan 30, 1999).",
+   "value": -132,
+   "unit": "USD millions",
+   "period": "FY1998",
+   "source": {
+    "title": "Toys \"R\" Us, Inc. 2002 Annual Report (Exhibit 13 to Form 10-K filed 2003)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1005414/000089109203000881/e14603ex13.txt",
+    "kind": "filing",
+    "locator": "Ten-year financial summary, net earnings/(loss)"
+   },
+   "verified_by_qa": true
+  },
+  {
+   "id": "F028",
+   "claim": "Wal-Mart passed Toys \"R\" Us as the biggest U.S. toy retailer in 1998: 17.4% of the market versus 16.8%, according to NPD Group data (in 1997: Toys \"R\" Us 18.3%, Wal-Mart 16.3%). Analysts said it was the first time in more than a decade that Toys \"R\" Us had lost the top spot.",
+   "value": "17.4 vs 16.8",
+   "unit": "percent of U.S. toy sales",
+   "period": "1998",
+   "source": {
+    "title": "AP via Deseret News, 'Toys R Us dethroned as nation's biggest toy retailer by Wal-Mart' (Mar 30, 1999)",
+    "url": "https://www.deseret.com/1999/3/30/19437221/toys-r-us-dethroned-as-nation-s-biggest-toy-retailer-by-wal-mart/",
+    "locator": "Paragraphs 1-2 (NPD Group data)",
+    "kind": "news"
+   },
+   "second_source": {
+    "title": "Southeast Missourian business memo (Apr 12, 1999), citing NPD Group",
+    "url": "https://www.semissourian.com/business/business-memo-new-toy-sales-leader-2745739"
+   },
+   "verified_by_qa": true
+  },
+  {
+   "id": "F029",
+   "claim": "In November 2003 the company announced it would close all 146 free-standing Kids \"R\" Us stores and 36 free-standing Imaginarium stores; Office Depot agreed to buy 124 former Kids \"R\" Us stores for $197 million.",
+   "value": 146,
+   "unit": "stores",
+   "period": "Nov 2003 - Mar 2004",
+   "source": {
+    "title": "Toys \"R\" Us press release, Exhibit 99.1 to Form 8-K (Mar 3, 2004)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1005414/000100541404000003/toyex99-1_03032004.htm",
+    "locator": "Opening paragraphs",
+    "kind": "filing"
+   },
+   "verified_by_qa": true
+  },
+  {
+   "id": "F030",
+   "claim": "On August 11, 2004 the board decided to pursue separating the global toy business from Babies \"R\" Us, including exploring a sale of the toy business.",
+   "value": "2004-08-11",
+   "unit": "date",
+   "period": "Aug 2004",
+   "source": {
+    "title": "Toys \"R\" Us press release, Exhibit 99.1 to Form 8-K (Aug 11, 2004)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001005414/000100541404000012/toyex99-1_081104.htm",
+    "locator": "First paragraph",
+    "kind": "filing"
+   },
+   "second_source": {
+    "title": "Toys \"R\" Us Form 10-Q, Q2 fiscal 2004, Subsequent events",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001005414/000100541404000017/toy10q_q2-04.htm"
+   },
+   "verified_by_qa": true
+  },
+  {
+   "id": "F031",
+   "claim": "Net earnings were $252 million in fiscal 2004, the last full year before the buyout, and a net loss of $384 million in fiscal 2005.",
+   "value": 252,
+   "unit": "USD millions (FY2004); FY2005 = -384",
+   "period": "FY2004-FY2005",
+   "source": {
+    "title": "Toys \"R\" Us, Inc. Form 10-K for fiscal 2005 (filed 2006)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001005414/000119312506093096/d10k.htm",
+    "kind": "filing",
+    "locator": "Item 6 Selected Financial Data"
+   },
+   "verified_by_qa": true
+  },
+  {
+   "id": "F032",
+   "claim": "In November 2004 the CEO said: \"Maintaining an exceptionally strong balance sheet, ample liquidity and significant financial flexibility continue to be\" priorities for the company.",
+   "value": "quote",
+   "unit": "text",
+   "period": "Nov 22, 2004",
+   "source": {
+    "title": "Toys \"R\" Us press release, Exhibit 99.1 to Form 8-K (Nov 22, 2004)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001005414/000100541404000029/toyex99-1_112204.htm",
+    "locator": "CEO quote, third-quarter results",
+    "kind": "filing"
+   },
+   "verified_by_qa": true
+  },
+  {
+   "id": "F033",
+   "claim": "The company's own filing said mass merchandisers, primarily Wal-Mart and Target, had expanded their toy market share and used aggressive pricing and enlarged holiday toy areas to build traffic for other store departments.",
+   "value": "qualitative",
+   "unit": "text",
+   "period": "FY2005 10-K",
+   "source": {
+    "title": "Toys \"R\" Us, Inc. Form 10-K for fiscal 2005 (filed 2006)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001005414/000119312506093096/d10k.htm",
+    "locator": "Item 1, Market and Competition",
+    "kind": "filing"
+   },
+   "verified_by_qa": true
+  },
+  {
+   "id": "F034",
+   "claim": "Lazarus began selling toys after customers asked for them, and concluded that toys were a more lucrative business than furniture.",
+   "value": "qualitative",
+   "unit": "text",
+   "period": "1950s",
+   "source": {
+    "title": "AP via Albuquerque Journal, 'Toys R Us founder was a superhero in toy biz' (Mar 25, 2018)",
+    "url": "https://www.pressreader.com/usa/albuquerque-journal/20180325/282492889241327",
+    "locator": "Paragraph on how he began selling toys",
+    "kind": "news"
+   },
+   "second_source": {
+    "title": "Gale, Business Leader Profiles for Students: Charles Lazarus (encyclopedia.com)",
+    "url": "https://www.encyclopedia.com/education/economics-magazines/lazarus-charles"
+   },
+   "verified_by_qa": true
+  },
+  {
+   "id": "F035",
+   "claim": "In May 2010 Toys \"R\" Us filed to go public again, registering up to $800 million of shares and saying it intended to use the proceeds primarily to repay existing debt; long-term debt was $5,034 million at January 30, 2010.",
+   "value": 800,
+   "unit": "USD millions (maximum offering); long-term debt 5,034",
+   "period": "May 2010",
+   "source": {
+    "title": "Toys \"R\" Us, Inc. Form S-1 Registration Statement (filed May 27, 2010)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001005414/000095013010000277/ds1.htm",
+    "locator": "Fee table; Prospectus summary, The Offering (Use of proceeds); Summary Historical Financial and Other Data",
+    "kind": "filing"
+   },
+   "verified_by_qa": true
+  },
+  {
+   "id": "F036",
+   "claim": "On March 29, 2013, almost three years after filing, Toys \"R\" Us withdrew its IPO registration.",
+   "value": "2013-03-29",
+   "unit": "date",
+   "period": "May 2010 - Mar 2013",
+   "source": {
+    "title": "Fortune, 'Toys R Us cancels IPO' (Mar 29, 2013)",
+    "url": "https://fortune.com/2013/03/29/toys-r-us-cancels-ipo/",
+    "locator": "Opening paragraphs",
+    "kind": "news"
+   },
+   "second_source": {
+    "title": "The Toy Book, 'Toys R Us Withdraws Proposal for IPO' (2013)",
+    "url": "https://toybook.com/toys-r-us-withdraws-proposal-for-ipo"
+   },
+   "verified_by_qa": true
+  },
+  {
+   "id": "F037",
+   "claim": "The 2000 Amazon alliance was a 10-year deal. Toys \"R\" Us sued to protect its exclusive rights in toys, games and baby products on Amazon.com, claiming Amazon let other sellers offer those products; Amazon said Toys \"R\" Us had failed to keep items in stock.",
+   "value": "10",
+   "unit": "years (agreement term)",
+   "period": "2000-2004",
+   "source": {
+    "title": "Toys \"R\" Us Form 10-Q, Q1 fiscal 2004, Recent Developments",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001005414/000100541404000009/toy10q_q1-04.htm",
+    "locator": "Recent Developments (supports the exclusivity point only; other elements from the second source)",
+    "kind": "filing"
+   },
+   "second_source": {
+    "title": "Courthouse News, 'Amazon to Pay $51M to Settle Toys R Us Dispute' (story from Jun 2009)",
+    "url": "https://courthousenews.com/amazon-to-pay-51m-to-settle-toys-r-us-dispute/"
+   },
+   "verified_by_qa": true
+  },
+  {
+   "id": "F038",
+   "claim": "In fiscal 1998 the company recorded restructuring and other charges of $698 million; that year it reported a net loss of $132 million.",
+   "value": 698,
+   "unit": "USD millions",
+   "period": "FY1998",
+   "source": {
+    "title": "Toys \"R\" Us, Inc. 2002 Annual Report (Exhibit 13 to Form 10-K filed 2003)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1005414/000089109203000881/e14603ex13.txt",
+    "locator": "MD&A: 'recorded related restructuring and other charges of $698 million in 1998 and $396 million in 1995'",
+    "kind": "filing"
+   },
+   "verified_by_qa": true
+  },
+  {
+   "id": "F039",
+   "claim": "Fiscal 2016 Other income, net (included in operating earnings of $460 million) rose to $149 million, mainly due to a $45 million gain on the sale of the FAO Schwarz brand.",
+   "value": 45,
+   "unit": "USD millions",
+   "period": "FY2016",
+   "source": {
+    "title": "Toys \"R\" Us, Inc. Form 10-K for fiscal year ended January 28, 2017",
+    "url": "https://sec.gov/Archives/edgar/data/1005414/000100541417000011/tru201610k.htm",
+    "locator": "Item 7 MD&A, Other income, net: increase of $61 million primarily due to a $45 million gain on the sale of the FAO Schwarz brand; Consolidated Statements of Operations: Other income, net (149) above Operating earnings 460",
+    "kind": "filing"
+   },
+   "verified_by_qa": true
+  },
+  {
+   "id": "F040",
+   "claim": "The company reported Adjusted EBITDA (a non-GAAP measure it defines) of $792 million for fiscal 2016; EBITDA was $770 million.",
+   "value": 792,
+   "unit": "USD millions",
+   "period": "FY2016",
+   "source": {
+    "title": "Toys \"R\" Us, Inc. Form 10-K for fiscal year ended January 28, 2017",
+    "url": "https://sec.gov/Archives/edgar/data/1005414/000100541417000011/tru201610k.htm",
+    "locator": "Item 1, Overview: 'Adjusted EBITDA of $792 million'; Item 6 reconciliation: EBITDA 770, Adjusted EBITDA 792",
+    "kind": "filing"
+   },
+   "verified_by_qa": true
+  },
+  {
+   "id": "F041",
+   "claim": "Bed Bath & Beyond Inc. and certain subsidiaries filed voluntary Chapter 11 petitions on April 23, 2023, in the U.S. Bankruptcy Court for the District of New Jersey; its common stock was then delisted from Nasdaq.",
+   "value": "2023-04-23",
+   "unit": "date",
+   "period": "2023-04-23",
+   "source": {
+    "title": "Bed Bath & Beyond Inc. Form 8-K filed April 25, 2023 (Items 3.01, 8.01)",
+    "url": "https://sec.gov/Archives/edgar/data/886158/000119312523115523/0001193125-23-115523-index.html",
+    "locator": "Item 3.01: 'on April 23, 2023 ... filed a voluntary petition for relief ... under Chapter 11 ... District of New Jersey'; Nasdaq delisting notice of April 24, 2023",
+    "kind": "filing"
+   },
+   "second_source": {
+    "title": "Bed Bath & Beyond Inc. Form 8-K filed September 20, 2023 (Item 1.03)",
+    "url": "https://sec.gov/Archives/edgar/data/886158/000119312523238592/0001193125-23-238592-index.html"
+   },
+   "verified_by_qa": false
+  },
+  {
+   "id": "F042",
+   "claim": "From 2004 through the end of fiscal 2022, Bed Bath & Beyond repurchased approximately $11.731 billion of its common stock through share repurchase programs (approximately $11.685 billion through the end of fiscal 2021).",
+   "value": 11.731,
+   "unit": "USD billions",
+   "period": "2004-FY2022",
+   "source": {
+    "title": "Bed Bath & Beyond Inc. Form 10-K for fiscal 2021 (period ended February 26, 2022)",
+    "url": "https://www.sec.gov/Archives/edgar/data/886158/000088615822000047/bbby-20220226.htm",
+    "locator": "Item 5, Issuer purchases of equity securities: 'Since 2004 through the end of Fiscal 2021, we have repurchased approximately $11.685 billion of our common stock through share repurchase programs.'",
+    "kind": "filing"
+   },
+   "second_source": {
+    "title": "Bed Bath & Beyond Inc. Form 10-K for fiscal 2022 (filed June 14, 2023), Item 5 and share repurchase note: approximately $11.731 billion since 2004 through the end of Fiscal 2022",
+    "url": "https://fintel.io/doc/sec-bed-bath-beyond-inc-886158-10k-2023-june-14-19522-8328"
+   },
+   "verified_by_qa": false
+  }
+ ]
 }
