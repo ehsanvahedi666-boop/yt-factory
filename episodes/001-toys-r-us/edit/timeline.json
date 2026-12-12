@@ -1655,8 +1655,8 @@
    "cue": "and remember",
    "cue_time": 485.036,
    "start": 484.886,
-   "pid": "P19",
-   "desc": "Aerial view at golden hour: a huge big-box store and car park, blank roof",
+   "pid": "R2_8.1_storefront",
+   "desc": "REAL (CC BY 2.0, Mike Mozart, 2014): an operating store front",
    "callout": {
     "text": "Not a dying corner store"
    },
@@ -2344,9 +2344,9 @@
    "cue": "on the",
    "cue_time": 698.113,
    "start": 697.963,
-   "pid": "P26",
-   "desc": "Inside a closed toy superstore: bare shelves, one empty cart, half the lights off",
-   "ai": true,
+   "pid": "R3_11.1_waterbury",
+   "desc": "REAL (CC BY 4.0, JJBers, Feb 2018): an open store during Chapter 11",
+   "ai": false,
    "callout": {
     "kicker": "Sept 18, 2017",
     "text": "Chapter 11"
@@ -2396,7 +2396,7 @@
    "cue": "it didn't work",
    "cue_time": 715.913,
    "start": 715.813,
-   "pid": "R4",
+   "pid": "R4_11.3_closingsale",
    "desc": "REAL (CC BY 2.0, Phillip Pessar, Apr 2018): store entrance with going-out-of-business banners. QA 2026-12-12: starts on 'it didn't work', not before",
    "overlay": "It didn’t work.",
    "end": 717.173,
@@ -2476,8 +2476,8 @@
    "cue": "the lesson",
    "cue_time": 744.006,
    "start": 743.856,
-   "pid": "P28",
-   "desc": "The toy aisle from far away, ceiling lights switching off row by row",
+   "pid": "R7_12.1_emptyaisle",
+   "desc": "REAL (CC BY 2.0, Talor Berthelson, June 2018): an emptied toy aisle",
    "end": 749.906,
    "dur": 6.05
   },

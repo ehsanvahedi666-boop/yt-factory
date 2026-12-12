@@ -10,7 +10,8 @@
   "w": 5200,
   "h": 3455,
   "bytes": 13708470,
-  "desc": "Toys 'R Us at Times Square"
+  "desc": "Toys 'R Us at Times Square",
+  "sha1_local": "ccaf166f04a98cc0ff71e2ac5faf8322f4a8e582"
  },
  "R2": {
   "title": "File:Toys R Us (13140654405).jpg",
@@ -23,7 +24,8 @@
   "w": 2572,
   "h": 1748,
   "bytes": 2587603,
-  "desc": "Toys R Us Facade, Store, Exterior, Store front, logo,"
+  "desc": "Toys R Us Facade, Store, Exterior, Store front, logo,",
+  "sha1_local": "1530892bc90ff3e97d113c53912175bc4a6d1c29"
  },
  "R3": {
   "title": "File:Toys R Us, Waterbury, CT.jpg",
@@ -36,7 +38,8 @@
   "w": 5152,
   "h": 3864,
   "bytes": 6468694,
-  "desc": "The Toys \"R\" Us in Waterbury, Connecticut. It was one of the locations to close back in January, but was removed."
+  "desc": "The Toys \"R\" Us in Waterbury, Connecticut. It was one of the locations to close back in January, but was removed.",
+  "sha1_local": "df69847351c6e1d41c38ed3187bd4bd8c826b1c4"
  },
  "R4": {
   "title": "File:Toys R Us Hialeah Florida Closing Sale (26581532387).jpg",
@@ -49,7 +52,8 @@
   "w": 4032,
   "h": 3024,
   "bytes": 2106579,
-  "desc": "Toys R Us Hialeah Florida Closing Sale"
+  "desc": "Toys R Us Hialeah Florida Closing Sale",
+  "sha1_local": "193e19b7605cf853eedda9ae1ae6aea9fc42d363"
  },
  "R5": {
   "title": "File:Toys R Us, South Miami, FL.jpg",
@@ -62,7 +66,8 @@
   "w": 4032,
   "h": 3024,
   "bytes": 2398025,
-  "desc": "A closing Toys \"R\" Us in South Miami, Florida."
+  "desc": "A closing Toys \"R\" Us in South Miami, Florida.",
+  "sha1_local": "78508e73a0873c2d24f806b5d87920d8180a6fe2"
  },
  "R6": {
   "title": "File:Toys \"R\" Us Store Closing 01.jpg",
@@ -75,7 +80,8 @@
   "w": 4032,
   "h": 3024,
   "bytes": 3116236,
-  "desc": "Photos from the Toys \"R\" Us liquidation sale at the Muncie, Indiana location."
+  "desc": "Photos from the Toys \"R\" Us liquidation sale at the Muncie, Indiana location.",
+  "sha1_local": "020017a1c50c69103342fb19cec303d0c633fa6f"
  },
  "R7": {
   "title": "File:Toys \"R\" Us Store Closing 05.jpg",
@@ -88,7 +94,8 @@
   "w": 4032,
   "h": 3024,
   "bytes": 2856322,
-  "desc": "Photos from the Toys \"R\" Us liquidation sale at the Muncie, Indiana location."
+  "desc": "Photos from the Toys \"R\" Us liquidation sale at the Muncie, Indiana location.",
+  "sha1_local": "ee73e0e669469254914c7f6d304b8ec154ba499e"
  },
  "R8": {
   "title": "File:Times Square, New York (3618422587).jpg",
@@ -101,6 +108,8 @@
   "w": 3008,
   "h": 2000,
   "bytes": 3759797,
-  "desc": "Times Square, New York"
+  "desc": "Times Square, New York",
+  "sha1_local": "e94df5b295f79288ad895cda79b5f0061839cb2c",
+  "status": "dropped: soft at 1080p, crowd faces, third-party billboards"
  }
 }

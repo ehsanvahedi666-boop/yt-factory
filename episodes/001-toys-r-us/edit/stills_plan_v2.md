@@ -53,7 +53,7 @@ Times are from `timeline.json` (v3.6 narration). "Split" = the long shot becomes
 | 11.4 (plate) | 12:02 | first ~3 s | on the 15th of March 2018 | R5 store front "GOING OUT OF BUSINESS", 30 Mar 2018, dimmed under the motion graphic | REAL |
 | 11.6 (plate) | 12:18 | 6.3 + silence | human card | R6 liquidation aisle with caution tape, June 2018, darkened ~60 %, slow push | REAL |
 | 12.1 | 12:24 | 6.0 | the lesson | R7 emptied toy aisle, June 2018 | REAL (replaces P28) |
-| 12.4 + 12.4b | 12:58 | 13.2 split | now your turn | P03, then R8 Times Square store front, 2009 | AI + REAL |
+| 12.4 + 12.4b | 12:58 | 13.2 split | now your turn | P03, then R1b (second crop of R1: the Ferris wheel and logo) | AI + REAL |
 
 ## Real photos: licence check
 
@@ -92,7 +92,6 @@ Photos (Wikimedia Commons, cropped and colour-graded):
 "Toys R Us Hialeah Florida Closing Sale" by Phillip Pessar, CC BY 2.0
 "Toys R Us, South Miami, FL" by Phillip Pessar, CC BY 2.0
 "Toys "R" Us Store Closing 01" and "05" by Talor Berthelson, CC BY 2.0
-"Times Square, New York" by Rob Young, CC BY 2.0
 Licences: creativecommons.org/licenses/by/2.0, /by/3.0, /by/4.0
 Other images are AI-generated illustrations; charts are our own.
 ```
@@ -118,3 +117,18 @@ QA re-check (7d9ad28): PASS with fixes. Done: 11.3 now starts on "it didn't work
 (e.g. Wanamaker Great Neck toy display, 1951; Grand Union East Paterson, 1952).
 Both the LOC and Commons search APIs returned HTTP 429 all afternoon; retry later at a slow pace.
 If found and digitized, 3.5 becomes "a real 1950s supermarket" then P06; P05 can stay AI.
+
+## Download and processing (2026-12-12, 17:0x)
+
+- The owner downloaded the 8 originals (Commons blocked automated downloads with HTTP 429). All 8 match
+  the Commons byte size and pixel size exactly; SHA-1 stored in `stills_plan_v2.json`.
+- R8 dropped after the full-size check (as QA allowed): the store front crop is only 1408 px wide and soft,
+  shows a dense crowd with recognisable faces and fills the frame with third-party billboards.
+  12.4b uses R1b, a second crop of R1. R8 is removed from the credits. 7 photos are used.
+- `edit/build_real_plates.py` makes graded 2560x1440 plates in `visuals/real_cc/plates/` (no upscaling):
+  16:9 crop, chroma 82 % (R2 62 %: its original is HDR-processed), gentle S-curve, light grain.
+  Two recognisable faces behind the R4 doors are pixelated and blurred. Other people are too small to identify.
+- Wired into `shots_spec.py`: 8.1 = R2, 11.1 = R3, 11.3 = R4, 12.1 = R7.
+  To wire at assembly: 3.9 = R1 (card becomes a still with the callout), 11.4 = R5 plate under the counter,
+  11.6 = R6 plate under the human card, 12.4b = R1b.
+- Still open: re-read R6's licence on Commons once the 429 clears (same Flickr set as R7, which QA confirmed).
