@@ -185,6 +185,7 @@ SHOTS = [
  ("11.3b", "11", "N", ["the", "2017", "holiday"], dict(big="Holiday 2017", sub="below the company’s worst-case projections", source="Court motion, Mar 15, 2018", facts=["F018"])),
  ("11.4", "11", "M", ["and", "on", "the"], dict(diagram="counter", frm=735, to=0, label="U.S. stores: plan to liquidate all 735", source="Court motion, Mar 15, 2018", facts=["F018"])),
  ("11.5", "11", "N", ["the", "motion", "put"], dict(big="≈ 30,000 jobs", sub="store and warehouse workers", source="Court motion, Mar 15, 2018", facts=["F019"])),
+ ("11.6", "11", "N", ["at", "stake"], dict(lead=-1.0, style="statement", big="No severance.", sub="Nov 2018: KKR and Bain Capital set up a $20M fund for former workers.", source="KKR / Bain Capital release, Nov 20, 2018; AP", facts=["F044"])),
  # ---------------- 12 Lesson
  ("12.1", "12", "S", ["the", "lesson"], dict(pid="P28", desc="The toy aisle from far away, ceiling lights switching off row by row")),
  ("12.2", "12", "N", ["it's", "simpler"], dict(style="checklist", rows=[["A strong competitor", "survivable"], ["A fixed bill", "survivable"], ["Both at once", "fatal"]])),

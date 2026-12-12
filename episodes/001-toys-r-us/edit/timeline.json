@@ -1,6 +1,6 @@
 {
  "fps": 30,
- "total": 802.83,
+ "total": 807.33,
  "shots": [
   {
    "id": "1.1",
@@ -2433,19 +2433,36 @@
    "facts": [
     "F019"
    ],
-   "end": 739.356,
-   "dur": 6.823
+   "end": 737.593,
+   "dur": 5.06
+  },
+  {
+   "id": "11.6",
+   "scene": "11",
+   "type": "N",
+   "cue": "at stake",
+   "cue_time": 736.593,
+   "start": 737.593,
+   "style": "statement",
+   "big": "No severance.",
+   "sub": "Nov 2018: KKR and Bain Capital set up a $20M fund for former workers.",
+   "source": "KKR / Bain Capital release, Nov 20, 2018; AP",
+   "facts": [
+    "F044"
+   ],
+   "end": 743.856,
+   "dur": 6.263
   },
   {
    "id": "12.1",
    "scene": "12",
    "type": "S",
    "cue": "the lesson",
-   "cue_time": 739.506,
-   "start": 739.356,
+   "cue_time": 744.006,
+   "start": 743.856,
    "pid": "P28",
    "desc": "The toy aisle from far away, ceiling lights switching off row by row",
-   "end": 745.406,
+   "end": 749.906,
    "dur": 6.05
   },
   {
@@ -2453,8 +2470,8 @@
    "scene": "12",
    "type": "N",
    "cue": "it's simpler",
-   "cue_time": 745.506,
-   "start": 745.406,
+   "cue_time": 750.006,
+   "start": 749.906,
    "style": "checklist",
    "rows": [
     [
@@ -2470,7 +2487,7 @@
      "fatal"
     ]
    ],
-   "end": 757.786,
+   "end": 762.286,
    "dur": 12.38
   },
   {
@@ -2478,8 +2495,8 @@
    "scene": "12",
    "type": "C",
    "cue": "toys r us had",
-   "cue_time": 757.886,
-   "start": 757.786,
+   "cue_time": 762.386,
+   "start": 762.286,
    "chart": "share",
    "series": [
     [
@@ -2509,7 +2526,7 @@
    "facts": [
     "F028"
    ],
-   "end": 762.826,
+   "end": 767.326,
    "dur": 5.04
   },
   {
@@ -2517,8 +2534,8 @@
    "scene": "12",
    "type": "C",
    "cue": "what it couldn't",
-   "cue_time": 762.926,
-   "start": 762.826,
+   "cue_time": 767.426,
+   "start": 767.326,
    "chart": "compare",
    "bars": [
     [
@@ -2539,7 +2556,7 @@
     "F006",
     "F007"
    ],
-   "end": 773.046,
+   "end": 777.546,
    "dur": 10.22
   },
   {
@@ -2547,14 +2564,14 @@
    "scene": "12",
    "type": "S",
    "cue": "now your turn",
-   "cue_time": 773.146,
-   "start": 773.046,
+   "cue_time": 777.646,
+   "start": 777.546,
    "img": "visuals/stills/P03_b.png",
    "pid": "P03",
    "endscreen": true,
    "question": "Which Toys “R” Us was yours?",
    "question2": "The city, and the last thing you bought there",
-   "end": 786.266,
+   "end": 790.766,
    "dur": 13.22
   },
   {
@@ -2562,8 +2579,8 @@
    "scene": "12",
    "type": "N",
    "cue": "next week",
-   "cue_time": 786.366,
-   "start": 786.266,
+   "cue_time": 790.866,
+   "start": 790.766,
    "style": "endscreen",
    "big": "Next: Bed Bath & Beyond",
    "sub": "Public 1992–2023 · ≈ $11.7B of buybacks since 2004 · Chapter 11, Apr 2023",
@@ -2573,7 +2590,7 @@
     "F042",
     "F043"
    ],
-   "end": 802.83,
+   "end": 807.33,
    "dur": 16.564
   }
  ]

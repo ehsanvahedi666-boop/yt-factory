@@ -655,6 +655,24 @@
     "url": "https://www.sec.gov/Archives/edgar/data/886158/000088615822000047/bbby-20220226.htm"
    },
    "verified_by_qa": true
+  },
+  {
+   "id": "F044",
+   "claim": "Toys \"R\" Us U.S. workers were told they would not receive severance when the chain liquidated in June 2018; on November 20, 2018, KKR and Bain Capital each committed $10 million (total $20 million) to the TRU Financial Assistance Fund for certain former U.S. employees.",
+   "value": 20,
+   "unit": "USD millions",
+   "period": "2018-11-20",
+   "source": {
+    "title": "KKR and Bain Capital press release, 'KKR and Bain Capital Establish $20 Million TRU Financial Assistance Fund', November 20, 2018",
+    "url": "https://www.baincapital.com/news/kkr-and-bain-capital-establish-20-million-tru-financial-assistance-fund",
+    "locator": "Paragraph 1: 'KKR and Bain Capital have each committed $10 million to the Fund'",
+    "kind": "company_report"
+   },
+   "second_source": {
+    "title": "Associated Press, 'Former Toys R Us workers to get $20 million in hardship fund', November 20, 2018 (via ABC13): 'workers were informed they would not get severance'",
+    "url": "https://abc13.com/amp/post/former-toys-r-us-workers-to-get-$20-million-hardship-fund/4742686/"
+   },
+   "verified_by_qa": false
   }
  ]
 }

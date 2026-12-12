@@ -6,7 +6,7 @@ import json, os, subprocess, tempfile
 EP = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(EP, "audio", "narration_v3")
 LEAD = 0.4
-GAPS = {"01": 0.8, "02": 1.2, "03": 0.7, "04": 1.2, "05": 0.8, "06": 1.2, "07": 0.8, "08": 0.8, "09": 1.0, "10": 1.2, "11": 2.0, "12": 4.0}
+GAPS = {"01": 0.8, "02": 1.2, "03": 0.7, "04": 1.2, "05": 0.8, "06": 1.2, "07": 0.8, "08": 0.8, "09": 1.0, "10": 1.2, "11": 6.5, "12": 4.0}
 tmp = tempfile.mkdtemp()
 def run(*a): subprocess.run(a, check=True, capture_output=True)
 def dur(f): return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f], capture_output=True, text=True).stdout)
