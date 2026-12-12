@@ -1,10 +1,10 @@
-# Script: 001-toys-r-us (v3.6 draft, awaiting QA gate 1; v3.5 PASS 2026-12-11)
+# Script: 001-toys-r-us (v3.6, QA gate 1 PASS 2026-12-12)
 
 Title: Toys R Us: $460M Operating Profit. $457M Interest Bill. (2026-12-11, QA-fixed wording; chosen after the competitor review: the "not Amazon, the buyout" angle is already common; backup title: Amazon Didn't Kill Toys R Us Alone. This Number Did the Rest.)
 Thumbnail: "$4.9B IN DEBT" over a closing store. Promise rule: $4.9B on screen by about 0:10 (spoken about 0:16); $460M / $457M on screen by about 0:20 (spoken about 0:26 / 0:34). Gate 2 checks this against the real audio.
 Target length: about 13.5 minutes (about 2,215 narration words at about 166 wpm overall, with designed pauses; v3.5 cut ran 12:52). Owner rule: never pad to reach a length.
 Narrator: AI voice "Brian". Editor: Ehsan. No raven in this episode.
-Visuals: `storyboard.md` v2 (2026-12-11) is the shot list (v3.6 shots are added in `edit/shots_spec.py`). Where it differs from a "Visual" line below (it adds photoreal AI scenes with no people, logos or readable text), the storyboard wins. Narration and facts are unchanged.
+Visuals: `storyboard.md` v2 (2026-12-11) is the shot list (v3.6 shots are added in `edit/shots_spec.py`). Where it differs from a "Visual" line below (it adds photoreal AI scenes with no people, logos or readable text), the storyboard wins.
 
 Every number carries its fact id in square brackets. Numbers marked "our arithmetic" are
 calculated only from the cited facts; the calculation is shown on screen.

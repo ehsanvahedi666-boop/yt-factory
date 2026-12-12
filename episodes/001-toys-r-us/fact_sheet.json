@@ -647,14 +647,18 @@
    "source": {
     "title": "Bed Bath & Beyond Inc. Form 10-K for fiscal 2012",
     "url": "https://www.sec.gov/Archives/edgar/data/886158/000110465913035115/a13-8110_110k.htm",
-    "locator": "Item 5: common stock traded since its 1992 initial public offering",
+    "locator": "Item 5: 'has not paid cash dividends on its common stock since its 1992 initial public offering'",
     "kind": "filing"
    },
    "second_source": {
     "title": "Bed Bath & Beyond Inc. Form 10-K for fiscal 2021, Item 5 ('traded on The Nasdaq Global Select Market under the symbol BBBY'); Form 8-K filed April 25, 2023, Item 3.01 (Nasdaq delisting after the Chapter 11 filing)",
     "url": "https://www.sec.gov/Archives/edgar/data/886158/000088615822000047/bbby-20220226.htm"
    },
-   "verified_by_qa": true
+   "verified_by_qa": true,
+   "third_source": {
+    "title": "Bed Bath & Beyond Inc. Form 8-K filed April 25, 2023, Item 3.01 (Nasdaq delisting notice)",
+    "url": "https://www.sec.gov/Archives/edgar/data/886158/000119312523115523/d89202d8k.htm"
+   }
   }
  ]
 }
