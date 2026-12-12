@@ -2370,8 +2370,24 @@
    "facts": [
     "F017"
    ],
+   "end": 712.933,
+   "dur": 8.18
+  },
+  {
+   "id": "11.2b",
+   "scene": "11",
+   "type": "N",
+   "cue": "the plan was",
+   "cue_time": 713.033,
+   "start": 712.933,
+   "big": "The plan:",
+   "sub": "restructure and keep going",
+   "source": "Chapter 11 filing, Sept 18, 2017",
+   "facts": [
+    "F017"
+   ],
    "end": 715.813,
-   "dur": 11.06
+   "dur": 2.88
   },
   {
    "id": "11.3",

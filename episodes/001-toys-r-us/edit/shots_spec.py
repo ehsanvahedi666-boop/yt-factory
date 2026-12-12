@@ -180,6 +180,7 @@ SHOTS = [
  ("11.1", "11", "S", ["on", "the"], dict(pid="P26", desc="Inside a closed toy superstore: bare shelves, one empty cart, half the lights off", ai=True,
    callout=dict(kicker="Sept 18, 2017", text="Chapter 11"), facts=["F017"])),
  ("11.2", "11", "N", ["at", "the", "time"], dict(big="$4.9B of debt", sub="$1.7B due in 2019", source="CNBC, Sept 18, 2017", facts=["F017"])),
+ ("11.2b", "11", "N", ["the", "plan", "was"], dict(big="The plan:", sub="restructure and keep going", source="Chapter 11 filing, Sept 18, 2017", facts=["F017"])),
  ("11.3", "11", "S", ["it", "didn't", "work"], dict(pid="R4", desc="REAL (CC BY 2.0, Phillip Pessar, Apr 2018): store entrance with going-out-of-business banners. QA 2026-12-12: starts on 'it didn't work', not before",
    overlay="It didn’t work.")),
  ("11.3b", "11", "N", ["the", "2017", "holiday"], dict(big="Holiday 2017", sub="below the company’s worst-case projections", source="Court motion, Mar 15, 2018", facts=["F018"])),
