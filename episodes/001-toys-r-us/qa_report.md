@@ -1,3 +1,62 @@
+# QA re-check: human-layer card + stills plan v2 (2026-12-12)
+
+QA agent: independent. Commits 9e83c56 and 0bcd3d0. `validate.py`: **OK**. QA edited only this file.
+
+## 1. Human-layer card: **PASS**
+
+- **Card text is identical in all three places:** the `script.md` scene 11 Visual line, `edit/shots_spec.py` shot 11.6 and the F044 claim. The card reads "Told: no severance." / "Nov 2018: KKR and Bain Capital pledged $20M for eligible former workers."
+- **Sources:**
+  - KKR/Bain release, Nov 20, 2018: $10M each; "certain former … employees", with eligibility rules.
+  - AP, Nov 20, 2018: "workers were informed they would not get severance".
+- **Fit:** 15 words, so it can be read in about 5.5 s of the 6.5 s silence. "No music sting." now closes the Visual line. The contradiction about "two seconds" is gone.
+- **F044:** the claim changed only by the added note on the June 2019 $2M severance settlement. QA had already confirmed that settlement in Retail Dive (Jun 28, 2019), so the fact still holds and `verified_by_qa` stays true.
+- **Not blocking:**
+  - Add the settlement's source URL to F044 (https://www.retaildive.com/news/ex-toys-r-us-employees-win-2m-severance-agreement/557888/).
+  - The Visual line still says "Then: the US store counter…". The counter (11.4) actually comes before the card (11.6). `shots_spec.py` has the right order, so this is wording only.
+
+## 2. Stills plan v2 (real CC BY photos): **PASS with 3 required fixes before picture lock**
+
+**Licences.**
+- QA re-read the Commons metadata (API) for six files, and every one matches the plan:
+  - R1 CC BY 3.0, TomasEE, 11 Mar 2012
+  - R2 CC BY 2.0, Mike Mozart, 12 Mar 2014
+  - R3 CC BY 4.0, JJBers, 24 Feb 2018
+  - R4 CC BY 2.0, Phillip Pessar, 14 Apr 2018
+  - R5 CC BY 2.0, Phillip Pessar, 30 Mar 2018
+  - R7 CC BY 2.0, Talor Berthelson, 17 Jun 2018
+- No file has a Restrictions field.
+- R6 and R8 could not be re-read: Commons returned "too many requests".
+
+**Content.** QA viewed R1, R3, R4, R6, R7 and R8 at 500 px.
+
+| Shot | Photo | Narration at that moment | Result |
+| --- | --- | --- | --- |
+| 3.9 | R1, flagship interior with Ferris wheel, 2012 | "For a generation of kids… the destination" | OK. There is no date on screen and the narration makes no date claim. |
+| 8.1 | R2, store front, 2014 | "this wasn't a dying corner store" (early 2017) | OK (not viewed; the plan's preview check stands). |
+| 11.1 | R3, open Toys/Babies "R" Us, Feb 2018 | Chapter 11, Sept 2017 | OK. It is an ordinary trading store during Chapter 11, with no closing signs. |
+| 11.3 | R4, "GOING OUT OF BUSINESS", Apr 2018 | "The plan was to restructure and keep going. It didn't work." | **Fix 1.** The shot starts on "the plan was", so the liquidation banners are on screen under "keep going". |
+| 11.4 plate | R5, closing store, 30 Mar 2018 | the Mar 15, 2018 motion | OK. The photo is from after the motion. |
+| 11.6 plate | R6, emptied aisle with caution tape, Jun 2018 | the severance card | OK. The month matches F044 (June liquidation). |
+| 12.1 | R7, emptied aisle, Jun 2018 | "The lesson…" | OK. |
+| 12.4b | R8, Times Square, 2009 | "Which Toys "R" Us was yours?" | **Fix 2.** The store is only in the lower right. The frame is dominated by other brands' billboards (Pepsi, LG and others). |
+
+**Credit block.**
+- Complete for author, title, licence and changes made.
+- Not yet complete for CC BY: the source link per file is missing (fix 3).
+
+## Required fixes
+
+1. **Shot 11.3.** Put R4 on screen no earlier than "It didn't work". For example, start 11.3 at `["it", "didn't", "work"]` and let shot 11.2 hold over "The plan was to restructure and keep going".
+2. **Shot 12.4b.**
+   - Crop R8 to the Toys "R" Us façade so that no other brand dominates the frame.
+   - Check the crop resolution at full size. If it is too soft for 1080p, use R1 again or P03 instead.
+   - Blur any identifiable faces, as the plan already says.
+3. **Credit block.**
+   - Add each file's Commons page URL to its line in the description. The URLs are in `stills_plan_v2.json`.
+   - Re-confirm R6 and R8 as CC BY 2.0 at download. QA was rate-limited. R6 is from the same Flickr set as R7, which QA did confirm.
+
+---
+
 # QA gate 1, v3.6 human-layer card (2026-12-12)
 
 Result: **FAIL** (one wording fix to the card, and one line removed from the Visual line). F044 is verified.
