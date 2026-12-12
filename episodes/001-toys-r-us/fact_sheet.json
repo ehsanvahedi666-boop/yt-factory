@@ -633,10 +633,28 @@
     "kind": "filing"
    },
    "second_source": {
-    "title": "Bed Bath & Beyond Inc. Form 10-K for fiscal 2022 (filed June 14, 2023), Item 5 and share repurchase note: approximately $11.731 billion since 2004 through the end of Fiscal 2022",
-    "url": "https://fintel.io/doc/sec-bed-bath-beyond-inc-886158-10k-2023-june-14-19522-8328"
+    "title": "Bed Bath & Beyond Inc. Form 10-K for fiscal 2022 (period ended February 25, 2023), Items 5 and 7: approximately $11.731 billion since 2004 through the end of Fiscal 2022",
+    "url": "https://www.sec.gov/Archives/edgar/data/886158/000088615823000059/bbby-20230225.htm"
    },
    "verified_by_qa": true
+  },
+  {
+   "id": "F043",
+   "claim": "Bed Bath & Beyond was a public company from its 1992 initial public offering until Nasdaq delisted it after its April 2023 Chapter 11 filing; it was never taken private.",
+   "value": "1992-2023",
+   "unit": "period",
+   "period": "1992-2023",
+   "source": {
+    "title": "Bed Bath & Beyond Inc. Form 10-K for fiscal 2012",
+    "url": "https://www.sec.gov/Archives/edgar/data/886158/000110465913035115/a13-8110_110k.htm",
+    "locator": "Item 5: common stock traded since its 1992 initial public offering",
+    "kind": "filing"
+   },
+   "second_source": {
+    "title": "Bed Bath & Beyond Inc. Form 10-K for fiscal 2021, Item 5 ('traded on The Nasdaq Global Select Market under the symbol BBBY'); Form 8-K filed April 25, 2023, Item 3.01 (Nasdaq delisting after the Chapter 11 filing)",
+    "url": "https://www.sec.gov/Archives/edgar/data/886158/000088615822000047/bbby-20220226.htm"
+   },
+   "verified_by_qa": false
   }
  ]
 }

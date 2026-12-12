@@ -28,8 +28,8 @@ Amazon hurt it. [short pause]
 This is the story of how a company that STILL made an operating profit ran out of road.
 [steady] It's a story about one decision in 2005.
 And about a bill that arrived every single year after it. [short pause]
-[determined] And we won't take anyone's word for it.
-We'll go through the company's own filings… line by line. [short pause]
+[determined] And we won't take the usual story on trust.
+We'll check it against the company's own filings… line by line. [short pause]
 [intrigued] And there's a twist.
 Years before Amazon became the enemy, Toys R Us made a deal with Amazon that mattered too.
 We'll get to that.
@@ -132,7 +132,7 @@ This is our model, not history.
 The extra three hundred and twenty-seven million could have more than DOUBLED its investment that year.
 From two hundred and fifty-two million… to about five hundred and eighty million. [short pause]
 [measured] That's what the bill cost.
-And the company paying it was far bigger than most people think.
+And the company paying it was still a GIANT.
 
 ## 08 Still a giant
 And remember, this wasn't a dying corner store.
@@ -185,7 +185,7 @@ And then had to build its own just as the buyout financing had substantially inc
 [measured] Two decisions, five years apart.
 The first left it without a store of its own in the early years of online shopping.
 The second took much of the money it needed to catch up. [short pause]
-[ominous] And in the autumn of 2017… the clock ran out.
+[ominous] In 2017… the clock ran out.
 
 ## 11 The end
 On the eighteenth of September 2017, Toys R Us filed for Chapter eleven bankruptcy protection.
@@ -209,5 +209,5 @@ Tell us the city, and the last thing you bought there.
 And if there's a company you think failed for a different reason than the one everyone repeats, name it, and we might pull its numbers next. [short pause]
 [intrigued] Next week: Bed Bath and Beyond.
 It never carried a buyout bill like this one.
-Instead, it spent nearly TWELVE billion dollars buying back its own shares. [short pause]
+Instead, it spent nearly twelve billion dollars buying back its own shares. [short pause]
 And it still went bankrupt.

@@ -2,9 +2,9 @@
 
 Title: Toys R Us: $460M Operating Profit. $457M Interest Bill. (2026-12-11, QA-fixed wording; chosen after the competitor review: the "not Amazon, the buyout" angle is already common; backup title: Amazon Didn't Kill Toys R Us Alone. This Number Did the Rest.)
 Thumbnail: "$4.9B IN DEBT" over a closing store. Promise rule: $4.9B on screen by about 0:10 (spoken about 0:16); $460M / $457M on screen by about 0:20 (spoken about 0:26 / 0:34). Gate 2 checks this against the real audio.
-Target length: about 16 minutes (about 2131 narration words at 145 wpm, plus about 1.5 minutes of chart pauses). Owner rule: never pad to reach a length.
+Target length: about 13.5 minutes (about 2,215 narration words at about 166 wpm overall, with designed pauses; v3.5 cut ran 12:52). Owner rule: never pad to reach a length.
 Narrator: AI voice "Brian". Editor: Ehsan. No raven in this episode.
-Visuals: `storyboard.md` v1 (2026-12-11) is the shot list. Where it differs from a "Visual" line below (it adds photoreal AI scenes with no people, logos or readable text), the storyboard wins. Narration and facts are unchanged.
+Visuals: `storyboard.md` v2 (2026-12-11) is the shot list (v3.6 shots are added in `edit/shots_spec.py`). Where it differs from a "Visual" line below (it adds photoreal AI scenes with no people, logos or readable text), the storyboard wins. Narration and facts are unchanged.
 
 Every number carries its fact id in square brackets. Numbers marked "our arithmetic" are
 calculated only from the cited facts; the calculation is shown on screen.
@@ -31,7 +31,7 @@ scene 05 extended with the 2004 strategic review, scene 03 of v2 moved to scene 
 - **Narration:**
   This is the story of how a company that still made an operating profit ran out of road.
   It's a story about one decision in 2005, and about a bill that arrived every single year after it.
-  And we won't take anyone's word for it. We'll go through the company's own filings, line by line.
+  And we won't take the usual story on trust. We'll check it against the company's own filings, line by line.
   And there's a twist. Years before Amazon became the enemy, Toys "R" Us made a deal with Amazon that mattered too. We'll get to that.
 - **Visual:** timeline from 1948 to 2018 with three unlabelled amber markers: 2000, 2005, 2017. The 2000 marker pulses and fades.
 - **Facts:** none
@@ -78,7 +78,7 @@ scene 05 extended with the 2004 strategic review, scene 03 of v2 moved to scene 
   A 2005 company filing put it plainly: because of how the deal would be financed, Toys "R" Us would increase substantially the amount of its debt [F004].
   You can see it in the next year's numbers. Interest expense went from one hundred and thirty million dollars in fiscal 2004 to three hundred and ninety-four million in fiscal 2005 [F020]. The company itself put the jump down mainly to the borrowing for the merger [F020].
   There are two fair ways to read this deal. In one, a chain under pressure got twelve more years under new owners. (Our arithmetic from [F003] and [F017].) In the other, the debt took much of the money it needed to change. We can't judge anyone's motives. But we can follow the bill. And within five years, the company went looking for a way out. (Our arithmetic from [F003] and [F035].)
-- **Visual:** a calendar page "Aug 11, 2004 · Strategic review", then the CEO quote as a typed card showing the full sentence, ending "among Toys "R" Us Inc.'s highest priorities" (text only, no photo of the person), source "Form 8-K, Nov 2004". Card: "FY2004 · interest expense $130M". Illustration of a storefront with two coin stacks, "Buyers' money" and "Borrowed", drawn without implied scale; the borrowed stack slides onto the store. Card: "$26.75 per share · $6.6B · closed July 21, 2005", source "Form 8-K, 2005". Then two bars: interest expense FY2004 $130M, FY2005 $394M.
+- **Visual:** a calendar page "Aug 11, 2004 · Strategic review", then the CEO quote as a typed card showing the full sentence, ending "among Toys "R" Us Inc.'s highest priorities" (text only, no photo of the person), source "Form 8-K, Nov 2004". Card: "FY2004 · interest expense $130M". Illustration of a storefront with two coin stacks, "Buyers' money" and "Borrowed", drawn without implied scale; the borrowed stack slides onto the store. Card: "$26.75 per share · $6.6B · closed July 21, 2005", source "Form 8-K, 2005". Then two bars: interest expense FY2004 $130M, FY2005 $394M. Last, card: "Deal closed Jul 21, 2005 → IPO filing May 27, 2010: under 5 years", source "Form 8-K 2005; Form S-1 2010".
 - **Facts:** F030, F032, F020, F001, F002, F003, F004, F017, F035
 
 ## Scene 06 (7:21) The way out that never opened
@@ -105,7 +105,7 @@ scene 05 extended with the 2004 strategic review, scene 03 of v2 moved to scene 
   And that four hundred and sixty million included a one-time gain of forty-five million dollars from selling the FAO Schwarz brand [F039]. Without it, the business earned less than its interest bill. (Our arithmetic from [F006], [F039] and [F007].)
   After taxes and everything else, it reported a net loss of thirty-six million dollars [F008].
   Now imagine the same business, but with the interest bill it carried before the buyout, about one hundred and thirty million dollars a year [F020]. This is our model, not history. The extra three hundred and twenty-seven million could have more than doubled its investment that year, from two hundred and fifty-two million to about five hundred and eighty million. (Our arithmetic from [F007], [F009] and [F020].)
-  That's what the bill cost. And the company paying it was far bigger than most people think.
+  That's what the bill cost. And the company paying it was still a giant.
 - **Visual:** bar chart of interest expense FY2011–FY2016, bars rise one by one (footnote: "FY2012 was a 53-week year"). A bracket over FY2011-FY2013: "≈ $1.4B". The six bars stack into one amber column "≈ $2.8B". Then amber "Interest expense $457M" vs blue "Capital expenditure $252M". Then "Operating profit $460M − $45M FAO Schwarz gain (one-time) = $415M", beside amber "Interest expense $457M". Last, a dashed bar "Our model: $579M", labelled "Hypothetical", footnote "assumes the pre-buyout interest level (FY2004)".
 - **Facts:** F013, F007, F009, F006, F039, F008, F020
 
@@ -143,7 +143,7 @@ scene 05 extended with the 2004 strategic review, scene 03 of v2 moved to scene 
   It was meant to last ten years [F037]. It didn't end well. In May 2004, Toys "R" Us sued Amazon [F015]. Its complaint was about exclusivity: it believed it had the sole right to sell toys, games and baby products on Amazon's site, and said Amazon was letting other sellers in [F037]. Amazon's answer was that Toys "R" Us hadn't kept enough of the right toys in stock [F037]. In March 2006, a New Jersey court ruled for Toys "R" Us: it ended the alliance and rejected Amazon's counterclaim [F015]. In 2009, Amazon agreed to pay fifty-one million dollars to settle the dispute [F016].
   So did that decision kill Toys "R" Us? No. But it meant the company spent the early years of online shopping inside someone else's store, and then had to build its own just as the buyout financing had substantially increased its debt [F003] [F004].
   Two decisions, five years apart. The first left it without a store of its own in the early years of online shopping [F014]. The second took much of the money it needed to catch up [F007].
-  And in the autumn of 2017, the clock ran out [F017].
+  In 2017, the clock ran out [F017].
 - **Visual:** timeline: 2000 "Alliance with Amazon", 2004 "Lawsuit filed", 2006 "Court ends alliance", 2009 "$51M settlement". The 2005 buyout marker lights up in amber between them.
 - **Facts:** F014, F037, F015, F016, F003, F004, F007, F017
 
@@ -163,6 +163,6 @@ scene 05 extended with the 2004 strategic review, scene 03 of v2 moved to scene 
   It's simpler. A business can survive a strong competitor. It can survive a fixed bill. What it struggles to survive is both at once, because the bill takes the money it needs to fight.
   Toys "R" Us had already lost its crown to Walmart in 1998 [F028]. It survived that. What it couldn't survive was fighting on with a four hundred and fifty-seven million dollar interest bill [F007], against four hundred and sixty million of operating profit [F006].
   Now, your turn. Which Toys "R" Us was yours? Tell us the city, and the last thing you bought there. And if there's a company you think failed for a different reason than the one everyone repeats, name it, and we might pull its numbers next.
-  Next week: Bed Bath and Beyond. It never carried a buyout bill like this one. Instead, it spent nearly twelve billion dollars buying back its own shares [F042]. And it still went bankrupt [F041].
-- **Visual:** the hook chart returns, smaller. End screen with the next-episode card and subscribe button. Description credit: "Edited by Ehsan."
-- **Facts:** F028, F007, F006, F041, F042
+  Next week: Bed Bath and Beyond. It never carried a buyout bill like this one [F043]. Instead, it spent nearly twelve billion dollars buying back its own shares [F042]. And it still went bankrupt [F041].
+- **Visual:** the hook chart returns, smaller. Next-episode card: "Bed Bath & Beyond · public 1992-2023 · ≈ $11.7B buybacks since 2004 · Chapter 11 Apr 2023", source "10-K FY2012, FY2022; 8-K Apr 2023". End screen with the next-episode card and subscribe button. Description credit: "Edited by Ehsan."
+- **Facts:** F028, F007, F006, F041, F042, F043
