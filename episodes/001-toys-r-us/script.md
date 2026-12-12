@@ -153,7 +153,7 @@ scene 05 extended with the 2004 strategic review, scene 03 of v2 moved to scene 
   On the eighteenth of September 2017, Toys "R" Us filed for Chapter 11 bankruptcy protection. At the time, it carried about four point nine billion dollars of debt, with one point seven billion due in 2019 [F017].
   The plan was to restructure and keep going. It didn't work. The 2017 holiday season came in below the company's worst-case projections, and on the fifteenth of March 2018, it asked the court to wind down its American business and liquidate all seven hundred and thirty-five of its remaining US stores [F018].
   The motion put the jobs of about thirty thousand store and warehouse workers at stake [F019].
-- **Visual:** quiet. In the silence after the job number (held 6.5 s), a silent card: "No severance. Nov 2018: KKR and Bain Capital set up a $20M fund for former workers." [F044] Then: the US store counter shows 879 (Jan 2017), then 735 (Mar 2018, "remaining US stores"), then 0, captioned "Plan: liquidate all 735". Cards: "Chapter 11 · Sept 18, 2017 · debt ≈ $4.9B", "Wind-down motion · Mar 15, 2018". No music sting; two seconds of silence after the job number.
+- **Visual:** quiet. In the silence after the job number (held 6.5 s), a silent card: "Told: no severance. Nov 2018: KKR and Bain Capital pledged $20M for eligible former workers." [F044] Then: the US store counter shows 879 (Jan 2017), then 735 (Mar 2018, "remaining US stores"), then 0, captioned "Plan: liquidate all 735". Cards: "Chapter 11 · Sept 18, 2017 · debt ≈ $4.9B", "Wind-down motion · Mar 15, 2018". No music sting.
 - **Facts:** F017, F018, F019, F044
 
 ## Scene 12 (15:06) Lesson, question, bridge
