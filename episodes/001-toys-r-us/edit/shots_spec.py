@@ -24,6 +24,7 @@ SHOTS = [
  # ---------------- 02 Thesis
  ("2.1", "02", "S", ["this", "is", "the", "story"], dict(img=ST+"P03_c.png", pid="P03", dim=0.35)),
  ("2.2", "02", "M", ["it's", "a", "story"], dict(diagram="timeline", years=[1948, 2018], marks=[[2005, "one decision", "amber"], [2017, "the bill", "cream"]])),
+ ("2.3b", "02", "D", ["and", "we", "won't"], dict(label="Our method", style="fields", lines=[[["Check the usual story against ", False], ["the company’s own filings", True]], [["line by line", False]]], source="10-K, 8-K, S-1 filings · SEC EDGAR")),
  ("2.3", "02", "M", ["and", "there's", "a", "twist"], dict(diagram="timeline", years=[1948, 2018], marks=[[2000, "?", "pulse"], [2005, "one decision", "amber"], [2017, "the bill", "cream"]])),
  # ---------------- 03 The rise
  ("2.4", "02", "N", ["years", "before"], dict(big="Years before Amazon was the enemy…", sub="a deal with Amazon that mattered", style="statement")),
@@ -94,7 +95,8 @@ SHOTS = [
  ("5.12", "05", "S", ["there", "are", "two"], dict(pid="P15", desc="A fork in an empty country road at dusk", overlay="Two fair ways to read this deal")),
  ("5.13", "05", "N", ["in", "one"], dict(style="split", left="A chain under pressure got 12 more years", right="The debt took the money it needed to change",
    source="Our arithmetic: July 2005 to Sept 2017", facts=["F003", "F017"])),
- ("5.14", "05", "N", ["this", "video"], dict(big="We can’t judge motives.", style="statement")),
+ ("5.14", "05", "N", ["we", "can't", "judge"], dict(big="We can’t judge motives.", sub="But we can follow the bill.", style="statement")),
+ ("5.15", "05", "M", ["and", "within", "five"], dict(diagram="timeline", years=[2005, 2011], marks=[[2005, "Deal closed · Jul 21", "amber"], [2010, "IPO filing · May 27", "cream"]], source="Form 8-K 2005; Form S-1 2010", facts=["F003", "F035"])),
  # ---------------- 06 The way out
  ("6.1", "06", "S", ["the", "debt", "was"], dict(pid="P16", desc="Trading floor from the back, rows of screens with abstract lines only",
    callout=dict(kicker="The classic way out", text="Sell shares, pay down debt"))),
@@ -126,6 +128,7 @@ SHOTS = [
  ("7.10", "07", "N", ["this", "is", "our", "model"], dict(style="stamp", big="OUR MODEL", sub="not history")),
  ("7.11", "07", "C", ["the", "extra"], dict(chart="bars", bars=[["Actual capex FY2016", 252, "blue"], ["Hypothetical", 579, "dashed", "≈ $580M"]], unit="$M",
    footnote="Assumes the fiscal 2004 interest level ($130M)", source="Our model from the 10-Ks", facts=["F007", "F009", "F020"])),
+ ("7.12", "07", "N", ["that's", "what", "the"], dict(big="That’s what the bill cost.", sub="And the company paying it was still a giant.", style="statement")),
  # ---------------- 08 Still a giant
  ("8.1", "08", "S", ["and", "remember"], dict(pid="P19", desc="Aerial view at golden hour: a huge big-box store and car park, blank roof",
    callout=dict(text="Not a dying corner store"))),
@@ -172,6 +175,7 @@ SHOTS = [
  ("10.11", "10", "S", ["but", "it", "meant"], dict(pid="P23", desc="Same 2000-era computer, dimmer (reused)", callout=dict(text="Online, inside someone else’s store"))),
  ("10.11b", "10", "N", ["and", "then", "had"], dict(big="Then build its own store…", sub="just as the buyout debt arrived", style="statement", facts=["F003", "F004"])),
  ("10.12", "10", "M", ["two", "decisions"], dict(diagram="timeline", years=[1998, 2018], marks=[[2000, "Amazon alliance", "amber"], [2005, "Buyout debt", "amber"]], facts=["F014", "F003"])),
+ ("10.13", "10", "N", ["in", "2017"], dict(style="stamp", big="2017", sub="the clock ran out", facts=["F017"])),
  # ---------------- 11 The end
  ("11.1", "11", "S", ["on", "the"], dict(pid="P26", desc="Inside a closed toy superstore: bare shelves, one empty cart, half the lights off", ai=True,
    callout=dict(kicker="Sept 18, 2017", text="Chapter 11"), facts=["F017"])),
@@ -188,5 +192,5 @@ SHOTS = [
  ("12.3b", "12", "C", ["what", "it", "couldn't"], dict(chart="compare", bars=[["Operating profit", 460, "cream"], ["Interest expense", 457, "amber"]],
    unit="$M", title="Fiscal 2016", source=SRC_10K16, facts=["F006", "F007"])),
  ("12.4", "12", "S", ["now", "your", "turn"], dict(img=ST+"P03_b.png", pid="P03", endscreen=True, question="Which Toys “R” Us was yours?", question2="The city, and the last thing you bought there")),
- ("12.5", "12", "N", ["next", "week"], dict(style="endscreen", big="Next: Bed Bath & Beyond", sub="a very different collapse")),
+ ("12.5", "12", "N", ["next", "week"], dict(style="endscreen", big="Next: Bed Bath & Beyond", sub="Public 1992–2023 · ≈ $11.7B of buybacks since 2004 · Chapter 11, Apr 2023", source="10-K FY2012, FY2022; 8-K Apr 2023", facts=["F041", "F042", "F043"])),
 ]
