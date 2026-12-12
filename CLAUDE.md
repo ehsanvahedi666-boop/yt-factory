@@ -5,6 +5,7 @@ business and strategy case studies. Every video is built on primary-source compa
 numbers and shown with original animated charts.
 
 The channel bible is `docs/channel-bible.md`. Read it before writing anything for an episode.
+The algorithm and retention playbook is `docs/algorithm-playbook.md`. Every episode must pass its pre-publish checklist (section 9).
 
 ## Non-negotiable rules
 
