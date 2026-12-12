@@ -127,7 +127,8 @@ def callout(d, c):
 def r_still(s):
     im = cover(s["img"], s.get("dim", 0.0)) if s.get("img") else placeholder(s)
     d = ImageDraw.Draw(im, "RGBA")
-    if s.get("img"): ai_tag(d)
+    if s.get("img") and not str(s.get("pid", "")).startswith("R"): ai_tag(d)
+    if s.get("credit"): d.text((W - 24, H - 22), s["credit"], font=F("med", 14), fill=hexa(C["muted"], 200), anchor="rs")
     if s.get("callout"): callout(d, s["callout"])
     if s.get("overlay"):
         f, ls = fit(d, s["overlay"], "lora_b", 56, 1000, 2)

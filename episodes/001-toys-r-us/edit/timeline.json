@@ -316,6 +316,7 @@
    "cue": "then customers",
    "cue_time": 85.622,
    "start": 85.522,
+   "img": "visuals/stills/ai_2560/P05.png",
    "pid": "P05",
    "desc": "1950s shop interior: a wooden crib beside a small stack of toy boxes",
    "callout": {
@@ -350,6 +351,7 @@
    "cue": "in 1957",
    "cue_time": 92.602,
    "start": 92.502,
+   "img": "visuals/stills/ai_2560/P06.png",
    "pid": "P06",
    "desc": "1957: a toy store laid out like a supermarket, long aisles, carts",
    "ai": true,
@@ -449,7 +451,8 @@
    "cue": "but by the time",
    "cue_time": 123.522,
    "start": 123.422,
-   "pid": "P08",
+   "img": "visuals/stills/ai_2560/P08L.png",
+   "pid": "P08L",
    "desc": "Low angle: a thin crack across a polished store floor, toy shelves blurred behind",
    "end": 128.939,
    "dur": 5.517
@@ -461,7 +464,8 @@
    "cue": "the threat",
    "cue_time": 129.089,
    "start": 128.939,
-   "pid": "P09",
+   "img": "visuals/stills/ai_2560/P09L.png",
+   "pid": "P09L",
    "desc": "A giant discount store at night, car park full of cars, blank sign",
    "callout": {
     "text": "The threat came from down the road"
@@ -711,7 +715,8 @@
    "cue": "the company started",
    "cue_time": 202.949,
    "start": 202.849,
-   "pid": "P11",
+   "img": "visuals/stills/ai_2560/P11L.png",
+   "pid": "P11L",
    "desc": "A small children's store in a strip mall, metal shutter half down",
    "callout": {
     "text": "The company started cutting"
@@ -796,6 +801,7 @@
    "cue": "by the summer",
    "cue_time": 235.64,
    "start": 235.49,
+   "img": "visuals/stills/ai_2560/P12.png",
    "pid": "P12",
    "desc": "Boardroom at dusk: long table, contracts and a fountain pen, skyline",
    "callout": {
@@ -887,6 +893,7 @@
    "cue": "then in march",
    "cue_time": 265.38,
    "start": 265.28,
+   "img": "visuals/stills/ai_2560/P13.png",
    "pid": "P13",
    "desc": "Close-up: a fountain pen on a signed contract, warm lamp, nothing readable",
    "callout": {
@@ -959,6 +966,7 @@
    "cue": "on the",
    "cue_time": 287.26,
    "start": 287.16,
+   "img": "visuals/stills/ai_2560/P14.png",
    "pid": "P14",
    "desc": "A glass office tower at dawn, looking up from the street",
    "callout": {
@@ -969,8 +977,21 @@
    "facts": [
     "F003"
    ],
+   "end": 291.3,
+   "dur": 4.14
+  },
+  {
+   "id": "5.6b",
+   "scene": "05",
+   "type": "S",
+   "cue": "the three investors",
+   "cue_time": 291.4,
+   "start": 291.3,
+   "img": "visuals/stills/ai_2560/P31.png",
+   "pid": "P31",
+   "desc": "Three identical closed folders on a boardroom table",
    "end": 295.46,
-   "dur": 8.3
+   "dur": 4.16
   },
   {
    "id": "5.7",
@@ -1097,6 +1118,7 @@
    "cue": "there are two",
    "cue_time": 334.6,
    "start": 334.5,
+   "img": "visuals/stills/ai_2560/P15.png",
    "pid": "P15",
    "desc": "A fork in an empty country road at dusk",
    "overlay": "Two fair ways to read this deal",
@@ -1173,6 +1195,7 @@
    "cue": "the debt was",
    "cue_time": 356.133,
    "start": 355.983,
+   "img": "visuals/stills/ai_2560/P16.png",
    "pid": "P16",
    "desc": "Trading floor from the back, rows of screens with abstract lines only",
    "callout": {
@@ -1292,6 +1315,7 @@
    "cue": "the exit was",
    "cue_time": 392.153,
    "start": 392.053,
+   "img": "visuals/stills/ai_2560/P17.png",
    "pid": "P17",
    "desc": "A locked glass door at night, chain and padlock, rain on the glass",
    "overlay": "The bill kept coming.",
@@ -1409,6 +1433,7 @@
    "cue": "now put that",
    "cue_time": 415.511,
    "start": 415.411,
+   "img": "visuals/stills/ai_2560/P18.png",
    "pid": "P18",
    "desc": "A dim stockroom, half-empty racks, a single work lamp",
    "callout": {
@@ -1656,6 +1681,8 @@
    "cue": "and remember",
    "cue_time": 485.036,
    "start": 484.886,
+   "img": "visuals/real_cc/plates/R2_8.1_storefront.jpg",
+   "credit": "Photo: Mike Mozart, CC BY 2.0",
    "pid": "R2_8.1_storefront",
    "desc": "REAL (CC BY 2.0, Mike Mozart, 2014): an operating store front",
    "callout": {
@@ -1765,6 +1792,7 @@
    "cue": "a slip like",
    "cue_time": 525.176,
    "start": 525.076,
+   "img": "visuals/stills/ai_2560/P20.png",
    "pid": "P20",
    "desc": "Close-up: a heavy padlock on a rolled-down shop shutter",
    "end": 529.836,
@@ -1802,7 +1830,8 @@
    "cue": "here's the myth",
    "cue_time": 538.394,
    "start": 538.294,
-   "pid": "P21",
+   "img": "visuals/stills/ai_2560/P21L.png",
+   "pid": "P21L",
    "desc": "A plain cardboard box on a suburban doorstep at night, rain, porch light",
    "callout": {
     "kicker": "The myth",
@@ -1918,6 +1947,7 @@
    "cue": "and there's a second",
    "cue_time": 567.874,
    "start": 567.774,
+   "img": "visuals/stills/ai_2560/P22.png",
    "pid": "P22",
    "desc": "A paper wall calendar with one date circled in red, out of focus",
    "end": 571.774,
@@ -2003,6 +2033,7 @@
    "cue": "a company whose",
    "cue_time": 596.294,
    "start": 596.194,
+   "img": "visuals/stills/ai_2560/P14.png",
    "pid": "P14",
    "desc": "Glass office tower (lenders), reused",
    "callout": {
@@ -2075,6 +2106,7 @@
    "cue": "in 2000",
    "cue_time": 616.025,
    "start": 615.925,
+   "img": "visuals/stills/ai_2560/P23.png",
    "pid": "P23",
    "desc": "A beige 2000-era computer with a CRT monitor at night, abstract web page, no words",
    "ai": true,
@@ -2086,8 +2118,21 @@
    "facts": [
     "F014"
    ],
+   "end": 621.425,
+   "dur": 5.5
+  },
+  {
+   "id": "10.2b",
+   "scene": "10",
+   "type": "S",
+   "cue": "and launched",
+   "cue_time": 621.525,
+   "start": 621.425,
+   "img": "visuals/stills/ai_2560/P29.png",
+   "pid": "P29",
+   "desc": "Plain shipping boxes on a 2000-era packing table",
    "end": 624.445,
-   "dur": 8.52
+   "dur": 3.02
   },
   {
    "id": "10.3",
@@ -2142,6 +2187,7 @@
    "cue": "in may",
    "cue_time": 634.505,
    "start": 634.405,
+   "img": "visuals/stills/ai_2560/P24.png",
    "pid": "P24",
    "desc": "Courthouse exterior with columns, overcast, blank frieze",
    "callout": {
@@ -2217,6 +2263,7 @@
    "cue": "in march",
    "cue_time": 653.545,
    "start": 653.445,
+   "img": "visuals/stills/ai_2560/P25.png",
    "pid": "P25",
    "desc": "Close-up of a wooden gavel on a desk",
    "callout": {
@@ -2227,8 +2274,21 @@
    "facts": [
     "F015"
    ],
+   "end": 657.865,
+   "dur": 4.42
+  },
+  {
+   "id": "10.8b",
+   "scene": "10",
+   "type": "S",
+   "cue": "it ended the",
+   "cue_time": 657.965,
+   "start": 657.865,
+   "img": "visuals/stills/ai_2560/P30.png",
+   "pid": "P30",
+   "desc": "A stack of legal papers tied with string",
    "end": 661.345,
-   "dur": 7.9
+   "dur": 3.48
   },
   {
    "id": "10.9",
@@ -2266,6 +2326,7 @@
    "cue": "but it meant",
    "cue_time": 671.225,
    "start": 671.125,
+   "img": "visuals/stills/ai_2560/P23.png",
    "pid": "P23",
    "desc": "Same 2000-era computer, dimmer (reused)",
    "callout": {
@@ -2345,6 +2406,8 @@
    "cue": "on the",
    "cue_time": 698.113,
    "start": 697.963,
+   "img": "visuals/real_cc/plates/R3_11.1_waterbury.jpg",
+   "credit": "Photo: JJBers, CC BY 4.0",
    "pid": "R3_11.1_waterbury",
    "desc": "REAL (CC BY 4.0, JJBers, Feb 2018): an open store during Chapter 11",
    "ai": false,
@@ -2397,6 +2460,8 @@
    "cue": "it didn't work",
    "cue_time": 715.913,
    "start": 715.813,
+   "img": "visuals/real_cc/plates/R4_11.3_closingsale.jpg",
+   "credit": "Photo: Phillip Pessar, CC BY 2.0",
    "pid": "R4_11.3_closingsale",
    "desc": "REAL (CC BY 2.0, Phillip Pessar, Apr 2018): store entrance with going-out-of-business banners. QA 2026-12-12: starts on 'it didn't work', not before",
    "overlay": "It didn’t work.",
@@ -2477,6 +2542,8 @@
    "cue": "the lesson",
    "cue_time": 744.006,
    "start": 743.856,
+   "img": "visuals/real_cc/plates/R7_12.1_emptyaisle.jpg",
+   "credit": "Photo: Talor Berthelson, CC BY 2.0",
    "pid": "R7_12.1_emptyaisle",
    "desc": "REAL (CC BY 2.0, Talor Berthelson, June 2018): an emptied toy aisle",
    "end": 749.906,
