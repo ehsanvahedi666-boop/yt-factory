@@ -1,3 +1,38 @@
+# QA gate 1, v3.6 human-layer card (2026-12-12)
+
+Result: **FAIL** (one wording fix to the card, and one line removed from the Visual line). F044 is verified.
+
+- QA agent: independent. Checked: `git diff 8b7bbb4 8a9be41` on `script.md`, `edit/shots_spec.py` shot 11.6, and F044.
+- `validate.py`: **OK**. `check_performance.py`: **OK**, 12/12. The narration is unchanged.
+- QA edited only this file and F044's `verified_by_qa` flag.
+
+**F044: verified, set true.**
+- **KKR/Bain Capital release (Nov 20, 2018).** "KKR and Bain Capital have each committed $10 million to the Fund", for "certain former Toys "R" Us employees in the U.S. business who lost their jobs". Eligibility: at least one year of tenure, and annual income of $5,000-110,000. Independent administrators run it (Feinberg, Biros).
+- **AP (Nov 20, 2018).** During the June liquidation, "workers were informed they would not get severance".
+- The claim says exactly what the sources say.
+
+**Card: FAIL.**
+- **"No severance." is not accurate as a flat statement.**
+  - On about June 27, 2019, the bankruptcy court approved a **$2 million settlement of the workers' severance claims** against the wind-down entity: $60 per full-time worker and $34 per part-time worker. Sources: Bloomberg and Retail Dive, Jun 27-28, 2019.
+  - What the sources support is that workers were *told* there would be no severance.
+  - Stating the fact the sources give is neutral. A flat "No severance." is also contradicted by the 2019 payments.
+- **"for former workers"** reads as all of them, and the fund had eligibility rules. Say "eligible former workers". AP's "for the 30,000 workers" is AP's summary; the release itself says "certain".
+- **Balance.** The card states one fact against the workers and one in the firms' favour, and assigns no motive. That is neutral.
+
+## Required fixes
+
+1. **Card text** (script Visual line, scene 11, and `shots_spec.py` shot 11.6). 15 words, readable in about 5.5 s.
+   - big: **"Told: no severance."**
+   - sub: **"Nov 2018: KKR and Bain Capital pledged $20M for eligible former workers."**
+   - Keep the source line "KKR / Bain Capital release, Nov 20, 2018; AP" and the tag [F044].
+2. **Scene 11 Visual line.** Delete "two seconds of silence after the job number". It contradicts "held 6.5 s" earlier in the same line. The line should end "No music sting."
+
+Not blocking:
+- Line 1 of the script header says "QA gate 1 PASS 2026-12-12". That will be true again only once the two fixes above are in.
+- Optionally, the research agent can add the June 2019 $2M severance settlement to F044's notes, so that future copy does not drop the word "told".
+
+---
+
 # QA gate 1, script v3.6 re-check (2026-12-12)
 
 Result: **PASS**
