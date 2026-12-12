@@ -49,7 +49,7 @@ Times are from `timeline.json` (v3.6 narration). "Split" = the long shot becomes
 | 10.8 + 10.8b | 10:53 | 7.9 split | in March 2006 (court) | P25, then P30 (new) | AI |
 | 10.11 | 11:11 | 5.0 | but it meant | P23 (reuse) | AI |
 | 11.1 | 11:38 | 6.8 | on the 18th of September 2017 | R3 store front, Feb 2018 (during Chapter 11) | REAL (replaces P26) |
-| 11.3 | 11:53 | 4.2 | the plan was … it didn't work | R4 entrance with "going out of business" banners, Apr 2018 | REAL (replaces P27) |
+| 11.3 | ~11:55 | ~2 | it didn't work (QA: not on "the plan was") | R4 entrance with "going out of business" banners, Apr 2018 | REAL (replaces P27) |
 | 11.4 (plate) | 12:02 | first ~3 s | on the 15th of March 2018 | R5 store front "GOING OUT OF BUSINESS", 30 Mar 2018, dimmed under the motion graphic | REAL |
 | 11.6 (plate) | 12:18 | 6.3 + silence | human card | R6 liquidation aisle with caution tape, June 2018, darkened ~60 %, slow push | REAL |
 | 12.1 | 12:24 | 6.0 | the lesson | R7 emptied toy aisle, June 2018 | REAL (replaces P28) |
@@ -96,7 +96,20 @@ Photos (Wikimedia Commons, cropped and colour-graded):
 Licences: creativecommons.org/licenses/by/2.0, /by/3.0, /by/4.0
 Other images are AI-generated illustrations; charts are our own.
 ```
-(Add each file's Commons URL in the final description; the URLs are in `stills_plan_v2.json`.)
+Source pages (put in the description under the credit block):
+
+```
+R1: https://commons.wikimedia.org/wiki/File:Toys_%27R_Us_at_Times_Square_-_panoramio.jpg
+R2: https://commons.wikimedia.org/wiki/File:Toys_R_Us_(13140654405).jpg
+R3: https://commons.wikimedia.org/wiki/File:Toys_R_Us,_Waterbury,_CT.jpg
+R4: https://commons.wikimedia.org/wiki/File:Toys_R_Us_Hialeah_Florida_Closing_Sale_(26581532387).jpg
+R5: https://commons.wikimedia.org/wiki/File:Toys_R_Us,_South_Miami,_FL.jpg
+R6: https://commons.wikimedia.org/wiki/File:Toys_%22R%22_Us_Store_Closing_01.jpg
+R7: https://commons.wikimedia.org/wiki/File:Toys_%22R%22_Us_Store_Closing_05.jpg
+R8: https://commons.wikimedia.org/wiki/File:Times_Square,_New_York_(3618422587).jpg
+```
+
+QA re-check (7d9ad28): PASS with fixes. Done: 11.3 now starts on "it didn't work". Still to do at download: crop R8 to the store front and check sharpness at 1080p (fallback R1 or P03); blur any identifiable face; re-confirm R6 and R8 are CC BY 2.0 on their pages.
 
 ## Open upgrade (optional)
 

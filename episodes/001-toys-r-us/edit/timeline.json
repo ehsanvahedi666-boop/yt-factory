@@ -2370,21 +2370,21 @@
    "facts": [
     "F017"
    ],
-   "end": 712.933,
-   "dur": 8.18
+   "end": 715.813,
+   "dur": 11.06
   },
   {
    "id": "11.3",
    "scene": "11",
    "type": "S",
-   "cue": "the plan was",
-   "cue_time": 713.033,
-   "start": 712.933,
-   "pid": "P27",
-   "desc": "A winter street at night, light snow, a dark store front",
+   "cue": "it didn't work",
+   "cue_time": 715.913,
+   "start": 715.813,
+   "pid": "R4",
+   "desc": "REAL (CC BY 2.0, Phillip Pessar, Apr 2018): store entrance with going-out-of-business banners. QA 2026-12-12: starts on 'it didn't work', not before",
    "overlay": "It didn’t work.",
    "end": 717.173,
-   "dur": 4.24
+   "dur": 1.36
   },
   {
    "id": "11.3b",
