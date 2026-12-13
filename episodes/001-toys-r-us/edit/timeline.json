@@ -453,6 +453,8 @@
    "start": 123.422,
    "img": "visuals/stills/ai_2560/P08L.png",
    "pid": "P08L",
+   "video": "visuals/clips/V1-P08L.mp4",
+   "tail_hold": 0.5,
    "desc": "Low angle: a thin crack across a polished store floor, toy shelves blurred behind",
    "end": 128.939,
    "dur": 5.517
@@ -1317,6 +1319,7 @@
    "start": 392.053,
    "img": "visuals/stills/ai_2560/P17.png",
    "pid": "P17",
+   "video": "visuals/clips/V2-P17.mp4",
    "desc": "A locked glass door at night, chain and padlock, rain on the glass",
    "overlay": "The bill kept coming.",
    "end": 396.341,
@@ -1832,6 +1835,8 @@
    "start": 538.294,
    "img": "visuals/stills/ai_2560/P21L.png",
    "pid": "P21L",
+   "video": "visuals/clips/V3-P21L.mp4",
+   "tail_hold": 1.8,
    "desc": "A plain cardboard box on a suburban doorstep at night, rain, porch light",
    "callout": {
     "kicker": "The myth",
@@ -1949,6 +1954,7 @@
    "start": 567.774,
    "img": "visuals/stills/ai_2560/P22.png",
    "pid": "P22",
+   "video": "visuals/clips/V4-P22.mp4",
    "desc": "A paper wall calendar with one date circled in red, out of focus",
    "end": 571.774,
    "dur": 4.0

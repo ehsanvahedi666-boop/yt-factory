@@ -42,7 +42,7 @@ SHOTS = [
  ("3.8", "03", "S", ["picture", "it"], dict(img=ST+"P03_b.png", pid="P03", ai=True,
    callout=dict(kicker="Peak · early 2000", text="710 Toys “R” Us stores in the U.S.", source="2002 Annual Report"), facts=["F025"])),
  ("3.9", "03", "N", ["for", "a", "generation"], dict(big="It was the destination.", bgimg="visuals/real_cc/plates/R1_3.9_flagship.jpg", style="overlay", credit="Photo: TomasEE, CC BY 3.0")),
- ("3.10", "03", "S", ["but", "by", "the", "time"], dict(img="visuals/stills/ai_2560/P08L.png", pid="P08L", desc="Low angle: a thin crack across a polished store floor, toy shelves blurred behind")),
+ ("3.10", "03", "S", ["but", "by", "the", "time"], dict(img="visuals/stills/ai_2560/P08L.png", pid="P08L", video="visuals/clips/V1-P08L.mp4", tail_hold=0.5, desc="Low angle: a thin crack across a polished store floor, toy shelves blurred behind")),
  # ---------------- 04 The cracks
  ("4.1", "04", "S", ["the", "threat"], dict(img="visuals/stills/ai_2560/P09L.png", pid="P09L", desc="A giant discount store at night, car park full of cars, blank sign",
    callout=dict(text="The threat came from down the road"))),
@@ -108,7 +108,7 @@ SHOTS = [
  ("6.3", "06", "C", ["million", "against"], dict(lead=0.9, chart="compare", bars=[["IPO, at most", 0.8, "cream"], ["Long-term debt", 5.0, "amber"]], unit="$B",
    source="Form S-1, May 2010", facts=["F035"])),
  ("6.4", "06", "M", ["it", "never", "happened"], dict(diagram="stamp", text="WITHDRAWN", sub="March 29, 2013", source="Fortune, Mar 29, 2013", facts=["F036"])),
- ("6.5", "06", "S", ["the", "exit", "was"], dict(img="visuals/stills/ai_2560/P17.png", pid="P17", desc="A locked glass door at night, chain and padlock, rain on the glass", overlay="The bill kept coming.")),
+ ("6.5", "06", "S", ["the", "exit", "was"], dict(img="visuals/stills/ai_2560/P17.png", pid="P17", video="visuals/clips/V2-P17.mp4", desc="A locked glass door at night, chain and padlock, rain on the glass", overlay="The bill kept coming.")),
  # ---------------- 07 Let's do the math
  ("7.1", "07", "N", ["so", "what", "did"], dict(big="Let’s do the math.", style="title")),
  ("7.2", "07", "C", ["in", "fiscal"], dict(chart="bars", bars=[["FY11", 442], ["FY12", 480], ["FY13", 524], ["FY14", 451], ["FY15", 429], ["FY16", 457]], unit="$M interest expense",
@@ -143,7 +143,7 @@ SHOTS = [
  ("8.6", "08", "N", ["what", "they", "struggle"], dict(big="A slip + a fixed bill", style="statement")),
  # ---------------- 09 Myth vs number
  ("9.1", "09", "N", ["so", "did", "amazon"], dict(style="sting", big="THE MYTH", sub="vs THE NUMBER")),
- ("9.2", "09", "S", ["here's", "the", "myth"], dict(img="visuals/stills/ai_2560/P21L.png", pid="P21L", desc="A plain cardboard box on a suburban doorstep at night, rain, porch light",
+ ("9.2", "09", "S", ["here's", "the", "myth"], dict(img="visuals/stills/ai_2560/P21L.png", pid="P21L", video="visuals/clips/V3-P21L.mp4", tail_hold=1.8, desc="A plain cardboard box on a suburban doorstep at night, rain, porch light",
    callout=dict(kicker="The myth", text="Amazon killed Toys “R” Us"))),
  ("9.3", "09", "N", ["part", "of", "that"], dict(big="True: sales fell", sub="−6.6% in two years", source=SRC_10K16, facts=["F005"])),
  ("9.4", "09", "C", ["but", "here", "is"], dict(chart="bars", bars=[["FY14", 191, "cream"], ["FY15", 378, "cream"], ["FY16", 460, "cream"]], unit="$M operating profit",
@@ -151,7 +151,7 @@ SHOTS = [
  ("9.4b", "09", "N", ["competition", "squeezed"], dict(big="It squeezed sales.", sub="It didn’t erase the profit.", style="statement")),
  ("9.5", "09", "C", ["what", "matched"], dict(chart="grouped", groups=[["FY14", 191, 451], ["FY15", 378, 429], ["FY16", 460, 457]], names=["Operating profit", "Interest expense"],
    unit="$M", source=SRC_10K16, facts=["F006", "F007"])),
- ("9.6", "09", "S", ["and", "there's", "a", "second"], dict(img="visuals/stills/ai_2560/P22.png", pid="P22", desc="A paper wall calendar with one date circled in red, out of focus")),
+ ("9.6", "09", "S", ["and", "there's", "a", "second"], dict(img="visuals/stills/ai_2560/P22.png", pid="P22", video="visuals/clips/V4-P22.mp4", desc="A paper wall calendar with one date circled in red, out of focus")),
  ("9.7", "09", "C", ["in", "early"], dict(chart="debtbar", total=4.76, due=2.15, unit="$B", label="≈ $4.8B of debt · $2.15B due in fiscal 2018–19", source=SRC_10K16, facts=["F010", "F011"])),
  ("9.8", "09", "N", ["even", "by"], dict(big="$792M", sub="adjusted EBITDA, fiscal 2016 · the company’s own non-GAAP measure", source=SRC_10K16, facts=["F040"])),
  ("9.8b", "09", "C", ["take", "out"], dict(chart="waterfall", steps=[["Adj. EBITDA", 792], ["Interest", -457], ["Capex", -252], ["Left", 83]], unit="$M",
