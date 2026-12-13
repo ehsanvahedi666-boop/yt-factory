@@ -428,7 +428,6 @@ const Lc: React.FC = () => {
   const seg = prog(g, 3250, 3284, inOut);
   const p2 = spring({frame: g - 3284, fps: 30, config: {damping: 10, mass: 0.5}});
   const n1 = Math.round(581 * prog(g, 3134, 3150, Easing.out(Easing.cubic)));
-  const n2 = Math.round(581 + (710 - 581) * seg);
   const cam = lerp(g, 3065, 3338, 1.0, 1.06);
   return (
     <AbsoluteFill>
@@ -449,7 +448,8 @@ const Lc: React.FC = () => {
         <div style={{position: 'absolute', left: X0 - 10, top: yv(581) + 40, fontFamily: sans, fontWeight: 900, fontSize: 84, color: C.cream, opacity: prog(g, 3134, 3142), fontVariantNumeric: 'tabular-nums'}}>{n1}</div>
         <div style={{position: 'absolute', left: X0 - 10, top: yv(581) + 140, fontFamily: sans, fontWeight: 700, fontSize: 26, letterSpacing: '0.14em', color: C.muted, opacity: prog(g, 3082, 3100)}}>EARLY 1994</div>
         <div style={{position: 'absolute', left: X1 - 24, top: yv(710) - 24, width: 48, height: 48, borderRadius: 24, background: C.amber, transform: `scale(${p2})`, boxShadow: '0 0 50px rgba(239,159,39,0.7)'}} />
-        <div style={{position: 'absolute', left: X1 - 120, top: yv(710) - 170, fontFamily: sans, fontWeight: 900, fontSize: 130, color: C.amber, opacity: prog(g, 3250, 3256), fontVariantNumeric: 'tabular-nums', transform: `scale(${g > 3284 ? 1 + 0.08 * (1 - p2) : 1})`}}>{n2}</div>
+        {/* no in-between numbers: only the two sourced values are ever shown */}
+        <div style={{position: 'absolute', left: X1 - 120, top: yv(710) - 170, fontFamily: sans, fontWeight: 900, fontSize: 130, color: C.amber, opacity: prog(g, 3280, 3288), fontVariantNumeric: 'tabular-nums', transform: `scale(${1.25 - 0.25 * p2})`, transformOrigin: 'left bottom'}}>710</div>
         <div style={{position: 'absolute', left: X1 - 120, top: yv(710) + 50, fontFamily: sans, fontWeight: 700, fontSize: 26, letterSpacing: '0.14em', color: C.muted, opacity: prog(g, 3242, 3260)}}>EARLY 2000</div>
         <div style={{position: 'absolute', left: X1 - 300, top: yv(710) - 230, padding: '8px 18px', borderRadius: 8, background: C.amber, color: C.night, fontFamily: sans, fontWeight: 900, fontSize: 30, letterSpacing: '0.1em',
           opacity: prog(g, 3292, 3304), transform: `scale(${0.8 + 0.2 * prog(g, 3292, 3306, ease)})`}}>PEAK</div>
